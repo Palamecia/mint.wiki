@@ -48,4 +48,4 @@ Test for inequality between `expected` and `result`. If given values are equal, 
 
 `def run(self)`
 
-Run test members.
+Run test members. To initialize the set of test members to run, [discover](#discover) must be called first. This member should be called using [[Test.Suite.run|Test.Suite#run]].
