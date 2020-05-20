@@ -15,8 +15,12 @@ This singleton schedule tests implemented in classes derived from [[Test.Case]].
 
 ## instance
 
-`def instance()` Return the global [[Test.Suite]] instance.
+`def instance()`
+
+Return the global [[Test.Suite]] instance.
 
 ## run
 
-`def run(self)` Run attached [[Test.Case]]s.
+`def run(self)`
+
+Run attached [[Test.Case]]s.
