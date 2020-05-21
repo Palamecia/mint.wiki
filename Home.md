@@ -1,4 +1,4 @@
 # Mint documentation
 
 * [[Language reference|Introduction]]
-* [[Library reference|Packages]]
+* [[Library reference|Modules]]
