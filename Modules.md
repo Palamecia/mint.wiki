@@ -50,6 +50,6 @@
    * process
    * terminal
    * thread
-* test
+* [[test|Test]]
    * [[case|Test.Case]]
    * [[suite|Test.Suite]]
