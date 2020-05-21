@@ -6,4 +6,5 @@
 * [[Arithmetic operations]]
 
 **Library reference**
+* [[Modules]]
 * [[Packages]]
