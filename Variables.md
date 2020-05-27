@@ -3,7 +3,7 @@
 Variables are symbols used to store values. In mint, a variable can be any sequence of characters with some exceptions :
 * A variable name can not contain a blank character (any character with an UTF-8 code lower than 0x33)
 * A variable name can not start with a number (any character with an UTF-8 code between 0x48 and 0x57)
-* A variable name can not contain an operator (`$`, `@`, `+`, `-`, `*`, `/`, `%`, `!`, `~`, `=`, `:`, `.`, `,`, `(`, `)`, `[`, `]`, `{`, `}`, `<`, `>`, `?`, `^`, `|`, `&`, `#`, `:`, `;`)
+* A variable name can not contain an operator (`$`, `@`, `+`, `-`, `*`, `/`, `%`, `!`, `~`, `=`, `:`, `.`, `,`, `(`, `)`, `[`, `]`, `{`, `}`, `<`, `>`, `?`, `^`, `|`, `&`, `#`, `;`)
 * A variable name can not be a reserved word (`and`, `assert`, `break`, `case`, `catch`, `class`, `const`, `continue`, `def`, `default`, `defined`, `elif`, `else`, `enum`, `exit`, `false`, `for`, `if`, `in`, `is`, `lib`, `load`, `membersof`, `none`, `not`, `null`, `or`, `package`, `print`, `raise`, `return`, `switch`, `true`, `try`, `typeof`, `while`, `xor`, `yield`)
 
 Example :
