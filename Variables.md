@@ -81,3 +81,12 @@ foo := 20 // ok
 bar = 10  // ok
 bar := 20 // error: invalid modification of constant value
 ```
+
+When a variable with the **constant value** modifier is assigned to an other variable, the value referenced by the first variable is copied to the second. This prevent the modification of the value.
+
+Example :
+```mint
+foo = %bar = 5
+foo is bar // give false
+foo := 10  // foo give now 10, bar give 5
+```
