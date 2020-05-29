@@ -40,6 +40,19 @@ There is only one instance of `null`, so `var is null` always evaluate to `true`
 
 # boolean
 
+This type represent a truth value. It can only take two vales : `false` and `true`. This type is typically used by the [[control structures|Control structures]].
+
+Most of the [[arithmetic operators|Arithmetic operations]] are applicable to this type.
+
+Unlike the `none` and `null` types, it is possible to create as many instances of `boolean` as there are variables using it. So `var is false` can not be used instead of `var == false` and will always evaluate to `false`.
+
+Example :
+```mint
+foo = true
+bar = true
+foo := false // foo now give false, bar still give true
+```
+
 # number
 
 # string
