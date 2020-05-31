@@ -90,3 +90,5 @@ foo = %bar = 5
 foo is bar // give false
 foo := 10  // foo give now 10, bar give 5
 ```
+
+# Variable symbols
