@@ -92,3 +92,12 @@ foo := 10  // foo give now 10, bar give 5
 ```
 
 # Variable symbols
+
+Variables can also store variable names. To retrieve the variable referenced by a variable name, an expression can be written between `$(` and `)`. The value given by the expression is used as a variable name. This syntax can also be used to create variables that does not respect the variable name rules.
+
+Example :
+```mint
+$('foo') is foo // give true
+bar = 'foo'
+$(bar) is foo   // give true
+```
