@@ -55,6 +55,17 @@ foo := false // foo now give false, bar still give true
 
 # number
 
+This type represent a number. It can be created by any of the following literals syntax :
+* Decimal integer : `7357`
+* Hexadecimal integer : `0x1CBD`
+* Octal integer : `0o16275`
+* Binary integer : `0b1110010111101`
+* Float : `735.7`
+
+Most of the [[arithmetic operators|Arithmetic operations]] are applicable to this type. The operator `[]` is also applicable to this type and give the digit at the given index in the number.
+
+Numbers are signed. The minimum and maximum value representable by a number depend on the system. To use unsigned numbers or numbers with fixed sizes see [[inttypes]].
+
 # string
 
 # regex
