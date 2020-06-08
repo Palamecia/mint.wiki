@@ -68,6 +68,88 @@ Numbers are signed. The minimum and maximum value representable by a number depe
 
 # string
 
+This type represent a sequence of UTF-8 characters. It can be created by any sequence of characters between two `"` or `'` characters. The delimiter used only change the character that must be escaped in the string to avoid the string termination. Unlike some other languages, a new line can be inserted in a string without an escape sequence.
+
+The following escape sequences can be used in a string :
+| Escape sequence | Meaning |
+|-----------------|---------|
+| `\0` | Force the string termination |
+| `\a` | Insert an alert character (UTF-8 code 0x07) |
+| `\b` | Insert a backspace character (UTF-8 code 0x08) |
+| `\e` | Insert an escape character (UTF-8 code 0x1B) |
+| `\f` | Insert a page break character (UTF-8 code 0x0C) |
+| `\n` | Insert a line feed character (UTF-8 code 0x0A) |
+| `\r` | Insert a carriage return character (UTF-8 code 0x0D) |
+| `\t` | Insert a horizontal tab character (UTF-8 code 0x09) |
+| `\v` | Insert a vertical tab character (UTF-8 code 0x0B) |
+| `\x[0-9A-Fa-f]+` | Insert the character correspond to the UTF-8 code (hexadecimal) |
+| `\[0-9]+` | Insert the character correspond to the UTF-8 code (decimal) |
+| `\\` | Insert a backslash character (UTF-8 code 0x5C) |
+| `\"` | Insert a double quote character (UTF-8 code 0x22) |
+| `\'` | Insert a single quote character (UTF-8 code 0x27) |
+
+Example :
+```mint
+'This string contains "double quotes"'
+"This string contains 'single quotes'"
+"This string contains both 'single quotes' and \"double quotes\""
+'This
+string
+contains
+multiple
+lines'
+```
+
+## string.!
+`def !(self)`
+
+Returns `true` if the string has no characters; otherwise returns `false`.
+
+See [String.isEmpty](#string.isEmpty).
+
+## string.!=
+## string.!~
+## string.%
+## string.&&
+## string.*
+## string.+
+## string.:=
+## string.<
+## string.<<
+## string.<=
+## string.==
+## string.=~
+## string.>
+## string.>=
+## string.[]
+## string.[]=
+## string.^
+## string.clear
+## string.contains
+## string.each
+## string.endsWith
+## string.in
+`def in(self)`
+
+Return an [iterator](#iterator) on each character of the string.
+
+`def in(self, other)`
+
+Return `true` if `self` contains the sub-string `other`; otherwise returns `false`.
+
+## string.indexOf
+## string.isEmpty
+`def isEmpty(self)`
+
+Returns `true` if the string has no characters; otherwise returns `false`.
+
+## string.lastIndexOf
+## string.replace
+## string.size
+## string.split
+## string.startsWith
+## string.||
+
 # regex
 
 # array
