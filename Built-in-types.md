@@ -105,7 +105,7 @@ lines'
 
 Returns `true` if the string has no characters; otherwise returns `false`.
 
-See [String.isEmpty](#string.isEmpty).
+See [string.isEmpty](#string.isEmpty).
 
 ## string.!=
 ## string.!~
