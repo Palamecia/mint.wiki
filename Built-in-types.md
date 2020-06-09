@@ -108,19 +108,16 @@ Returns `true` if the string has no characters; otherwise returns `false`.
 See [string.isEmpty](#stringisEmpty).
 
 ## string.!=
-
 `def !=(self, other)`
 
 Returns `true` if the string is not equal to `other`; otherwise returns `false`.
 
 ## string.!~
-
 `def !~(self, expr)`
 
 Returns `true` if the string dose not match the [regex](#regex) `expr`; otherwise returns `false`.
 
 ## string.%
-
 `def %(self, values)`
 
 Return a new string with format specifiers replaced with the values in the `values` [iterator](#iterator). If `values` contains more values than specifiers in the string, extra values are ignored. If the string contains more format specifiers than the number of elements in `values`, extra format specifiers are not replaced.
@@ -171,6 +168,12 @@ A format specifier follow this prototype : `%[flags][width][.precision][length]s
 | `*` | The precision is read from the next element |
 
 ## string.&&
+`def &&(self, other)`
+
+Returns `true` if the string is not empty **and** `other` condition is `true`; otherwise returns `false`.
+
+See [string.isEmpty](#stringisEmpty).
+
 ## string.*
 ## string.+
 ## string.:=
@@ -178,13 +181,11 @@ A format specifier follow this prototype : `%[flags][width][.precision][length]s
 ## string.<<
 ## string.<=
 ## string.==
-
 `def ==(self, other)`
 
 Returns `true` if the string is equal to `other`; otherwise returns `false`.
 
 ## string.=~
-
 `def =~(self, expr)`
 
 Returns `true` if the string match the [regex](#regex) `expr`; otherwise returns `false`.
@@ -219,6 +220,11 @@ Returns `true` if the string has no characters; otherwise returns `false`.
 ## string.split
 ## string.startsWith
 ## string.||
+`def ||(self, other)`
+
+Returns `true` if the string is not empty **or** `other` condition is `true`; otherwise returns `false`.
+
+See [string.isEmpty](#stringisEmpty).
 
 # regex
 
