@@ -120,7 +120,7 @@ Returns `true` if the string dose not match the [regex](#regex) `expr`; otherwis
 ## string.%
 `def %(self, values)`
 
-Return a new string with format specifiers replaced with the values in the `values` [iterator](#iterator). If `values` contains more values than specifiers in the string, extra values are ignored. If the string contains more format specifiers than the number of elements in `values`, extra format specifiers are not replaced.
+Returns a copy of the string with format specifiers replaced with the values in the `values` [iterator](#iterator). If `values` contains more values than specifiers in the string, extra values are ignored. If the string contains more format specifiers than the number of elements in `values`, extra format specifiers are not replaced.
 
 A format specifier follow this prototype : `%[flags][width][.precision][length]specifier`
 
@@ -175,11 +175,35 @@ Returns `true` if the string is not empty **and** `other` condition is `true`; o
 See [string.isEmpty](#stringisEmpty).
 
 ## string.*
+`def *(self, count)`
+
+Returns a copy of the string repeated `count` times.
+
 ## string.+
+`def +(self, other)`
+
+Returns a string which is the result of concatenating `self` and `other`.
+
 ## string.:=
+`def :=(self, other)`
+
+Assigns `other` to the string and returns `self`.
+
 ## string.<
+`def <(self, other)`
+
+Returns `true` if the string is lexically less than `other`; otherwise returns `false`.
+
 ## string.<<
+`def <<(self, other)`
+
+Assigns the result of concatenating `self` and `other` to the string and returns `self`.
+
 ## string.<=
+`def <=(self, other)`
+
+Returns `true` if the string is lexically less than or equal to `other`; otherwise returns `false`.
+
 ## string.==
 `def ==(self, other)`
 
@@ -191,14 +215,52 @@ Returns `true` if the string is equal to `other`; otherwise returns `false`.
 Returns `true` if the string match the [regex](#regex) `expr`; otherwise returns `false`.
 
 ## string.>
+`def >(self, other)`
+
+Returns `true` if the string is lexically greater than `other`; otherwise returns `false`.
+
 ## string.>=
+`def >=(self, other)`
+
+Returns `true` if the string is lexically greater than or equal to `other`; otherwise returns `false`.
+
 ## string.[]
+`def [](self, index)`
+
+Returns the UTF-8 character at the specified `index` in the string. If `index` is negative, the character position is relative to the end of the string.
+
 ## string.[]=
+`def []=(self, index, value)`
+
+Replace the UTF-8 character at the specified `index` in the string with the string `value` and returns `value`. If `index` is negative, the character position is relative to the end of the string.
+
 ## string.^
+`def ^(self, other)`
+
+Returns `true` if the string is not empty **xor** `other` condition is `true`; otherwise returns `false`.
+
+See [string.isEmpty](#stringisEmpty).
+
 ## string.clear
+`def clear(self)`
+
+Clears the contents of the string.
+
 ## string.contains
+`def contains(self, other)`
+
+Returns `true` if `self` contains the sub-string or a match to the [regex](#regex) `other`; otherwise returns `false`.
+
 ## string.each
+`def each(self, func)`
+
+Apply the `func` [function](#function) to each character of the string.
+
 ## string.endsWith
+`def endsWith(self, other)`
+
+Returns `true` if `self` ends with the sub-string or a match to the [regex](#regex) `other`; otherwise returns `false`.
+
 ## string.in
 `def in(self)`
 
@@ -206,19 +268,53 @@ Return an [iterator](#iterator) on each character of the string.
 
 `def in(self, other)`
 
-Return `true` if `self` contains the sub-string `other`; otherwise returns `false`.
+Returns `true` if `self` contains the sub-string or a match to the [regex](#regex) `other`; otherwise returns `false`.
+
+See [string.isEmpty](#stringcontains).
 
 ## string.indexOf
+`def indexOf(self, other)`
+
+Returns the index corresponding to the sub-string or the [regex](#regex) `other` if contained in `self`; otherwise returns `none`. Searching forward from index position `0`.
+
+`def indexOf(self, other, from)`
+
+Returns the index corresponding to the sub-string or the [regex](#regex) `other` if contained in `self`; otherwise returns `none`. Searching forward from index position `from`.
+
 ## string.isEmpty
 `def isEmpty(self)`
 
 Returns `true` if the string has no characters; otherwise returns `false`.
 
 ## string.lastIndexOf
+`def lastIndexOf(self, other)`
+
+Returns the index corresponding to the sub-string or the [regex](#regex) `other` if contained in `self`; otherwise returns `none`. Searching backward from the end of the string.
+
+`def lastIndexOf(self, other, from)`
+
+Returns the index corresponding to the sub-string or the [regex](#regex) `other` if contained in `self`; otherwise returns `none`. Searching backward from index position `from`.
+
 ## string.replace
+`def replace(self, pattern, value)`
+
+Replaces the occurrences of the sub-string or the matches of the [regex](#regex) `pattern` in the string with `value` and returns `self`.
+
 ## string.size
+`def size(self)`
+
+Returns the UTF-8 length of the string.
+
 ## string.split
+`def split(self, sep)`
+
+Splits the string into sub-strings wherever `sep` occurs, and returns an [array](#array) of those strings.
+
 ## string.startsWith
+`def endsWith(self, other)`
+
+Returns `true` if `self` starts with the sub-string or a match to the [regex](#regex) `other`; otherwise returns `false`.
+
 ## string.||
 `def ||(self, other)`
 
