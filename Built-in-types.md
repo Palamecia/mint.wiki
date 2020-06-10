@@ -270,7 +270,7 @@ Return an [iterator](#iterator) on each character of the string.
 
 Returns `true` if `self` contains the sub-string or a match to the [regex](#regex) `other`; otherwise returns `false`.
 
-See [string.isEmpty](#stringcontains).
+See [string.contains](#stringcontains).
 
 ## string.indexOf
 `def indexOf(self, other)`
@@ -324,11 +324,56 @@ See [string.isEmpty](#stringisEmpty).
 
 # regex
 
+## regex.!~
+## regex.:=
+## regex.=~
+
 # array
+
+## array.!=
+## array.&
+## array.*
+## array.+
+## array.-
+## array.:=
+## array.<<
+## array.==
+## array.[]
+## array.[]=
+## array.clear
+## array.contains
+## array.each
+## array.in
+## array.indexOf
+## array.isEmpty
+## array.join
+## array.lastIndexOf
+## array.remove
+## array.size
 
 # hash
 
+## hash.!=
+## hash.()
+## hash.+
+## hash.:=
+## hash.==
+## hash.[]
+## hash.[]=
+## hash.clear
+## hash.each
+## hash.in
+## hash.isEmpty
+## hash.remove
+## hash.size
+
 # iterator
+
+## iterator.:=
+## iterator.each
+## iterator.isEmpty
+## iterator.next
+## iterator.value
 
 # package
 
@@ -336,4 +381,9 @@ See [string.isEmpty](#stringisEmpty).
 
 # library
 
+## library.call
+## library.new
+
 # libobject
+
+## libobject.delete
