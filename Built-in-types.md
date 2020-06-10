@@ -327,6 +327,9 @@ See [string.isEmpty](#stringisEmpty).
 ## regex.!~
 ## regex.:=
 ## regex.=~
+## regex.getFlags
+## regex.match
+## regex.search
 
 # array
 
