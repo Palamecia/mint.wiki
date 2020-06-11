@@ -354,11 +354,34 @@ The **flags** can be any combination of the following characters including none.
 | `c` | The regular expression is locale sensitive |
 
 ## regex.!~
+`def !~(self, str)`
+
+Returns `true` if `str` dose not match the regular expression; otherwise returns `false`.
+
 ## regex.:=
+`def :=(self, other)`
+
+Assigns other to the regular expression and returns self.
+
 ## regex.=~
+`def =~(self, str)`
+
+Returns `true` if `str` has at least one match for the regular expression; otherwise returns `false`.
+
 ## regex.getFlags
+`def getFlags(self)`
+
+Returns a [string](#string) corresponding to the flags part of the regular expression.
+
 ## regex.match
+`def match(self, str)`
+
+If `str` match **exactly** the regular expression, returns an [iterator](#iterator) of [iterator](#iterator)s corresponding to the [string](#string), the index and the length of each capturing groups. The first result is the full match followed by each subsequent matches. If `str` does not match the regular expression, `none` is returned.
+
 ## regex.search
+`def search(self, str)`
+
+If `str` match the regular expression, returns an [iterator](#iterator) of [iterator](#iterator)s corresponding to the [string](#string), the index and the length of each capturing groups. The first result is the full match followed by each subsequent matches. If `str` does not match the regular expression, `none` is returned.
 
 # array
 
