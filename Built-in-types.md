@@ -90,10 +90,10 @@ The following escape sequences can be used in a string :
 
 Example :
 ```mint
-'This string contains "double quotes"'
-"This string contains 'single quotes'"
-"This string contains both 'single quotes' and \"double quotes\""
-'This
+str = 'This string contains "double quotes"'
+str = "This string contains 'single quotes'"
+str = "This string contains both 'single quotes' and \"double quotes\""
+str = 'This
 string
 contains
 multiple
@@ -227,12 +227,30 @@ Returns `true` if the string is lexically greater than or equal to `other`; othe
 ## string.[]
 `def [](self, index)`
 
-Returns the UTF-8 character at the specified `index` in the string. If `index` is negative, the character position is relative to the end of the string.
+Returns the UTF-8 sub-string at the specified `index` in the string. If `index` is negative, the character position is relative to the end of the string.
+
+The `index` parameter can either be a [number](#number) or an [iterator](#iterator). This operator can then be used with a range to extract a sub-string between two positions.
+
+Example :
+```mint
+str = 'looking for this word'
+str[12..15] // give 'this'
+```
 
 ## string.[]=
 `def []=(self, index, value)`
 
-Replace the UTF-8 character at the specified `index` in the string with the string `value` and returns `value`. If `index` is negative, the character position is relative to the end of the string.
+Replace the UTF-8 sub-string at the specified `index` in the string with the string `value`. If `index` is negative, the character position is relative to the end of the string.
+
+The `index` parameter can either be a [number](#number) or an [iterator](#iterator). This operator can then be used with a range to replace a sub-string between two positions.
+
+Example :
+```mint
+str = 'replace this word'
+str[8..11] = 'that' // str now give 'replace that word'
+```
+
+Returns `value` if `index` is a [number](#number); otherwise returns `self`.
 
 ## string.^
 `def ^(self, other)`
