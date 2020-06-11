@@ -342,6 +342,17 @@ See [string.isEmpty](#stringisEmpty).
 
 # regex
 
+This type represent a regular expression. It can be created by a literal following this prototype `/pattern/flags'.
+
+The **pattern** is the content of the regular expression.
+
+The **flags** can be any combination of the following characters including none.
+
+| Flag | Meaning |
+|------|---------|
+| `i` | The regular expression is case insensitive |
+| `c` | The regular expression is locale sensitive |
+
 ## regex.!~
 ## regex.:=
 ## regex.=~
