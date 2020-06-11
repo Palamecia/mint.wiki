@@ -26,3 +26,7 @@ A mint script is a sequence of instructions separated with the line feed charact
 Mint use UTF-8 as character encoding, therefore a mint script can only contain ASCII or UTF-8 characters.
 
 Mint use a C++ like comment syntax. A comment can be stared with `//` and continue until the end of the line or be started with `/*` and ended with `*/`. A line starting with `#!` is also a comment (useful to add a shebang).
+
+# Garbage collector
+
+
