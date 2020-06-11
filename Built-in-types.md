@@ -342,7 +342,7 @@ See [string.isEmpty](#stringisEmpty).
 
 # regex
 
-This type represent a regular expression. It can be created by a literal following this prototype `/pattern/flags'.
+This type represent a regular expression. It can be created by a literal following this prototype `/pattern/flags`.
 
 The **pattern** is the content of the regular expression.
 
