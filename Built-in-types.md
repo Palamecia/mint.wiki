@@ -441,7 +441,34 @@ Assigns the result of concatenating `self` and `other` to the array and returns 
 Returns `true` if `other` is equal to the array; otherwise returns `false`. The `!=` operator is used to compare each element of the array.
 
 ## array.[]
+`def [](self, index)`
+
+Returns the elements at the specified `index` in the array. If `index` is negative, the position is relative to the end of the array.
+
+The `index` parameter can either be a [number](#number) or an [iterator](#iterator). This operator can then be used with a range to extract a sub-set of elements between two positions.
+
+Example :
+```mint
+a = [1, 2, 3, 4, 5]
+a[1..3] // give '[2, 3, 4]'
+```
+
 ## array.[]=
+`def []=(self, index, value)`
+
+Replace the elements at the specified `index` in the array with the elements of `value`. If `index` is negative, the position is relative to the end of the array.
+
+The `index` parameter can either be a [number](#number) or an [iterator](#iterator). This operator can then be used with a range to replace a sub-set of elements between two positions.
+
+Example :
+```mint
+a = [1, 2, 3, 4, 5]
+a[0] = 0         // a now give '[0, 2, 3, 4, 5]'
+a[1..3] = [2, 4] // a now give '[0, 2, 4, 5]'
+```
+
+Returns `value` if `index` is a [number](#number); otherwise returns `self`.
+
 ## array.clear
 ## array.contains
 ## array.each
