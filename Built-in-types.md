@@ -361,7 +361,7 @@ Returns `true` if `str` dose not match the regular expression; otherwise returns
 ## regex.:=
 `def :=(self, other)`
 
-Assigns other to the regular expression and returns self.
+Assigns `other` to the regular expression and returns `self`.
 
 ## regex.=~
 `def =~(self, str)`
@@ -376,12 +376,12 @@ Returns a [string](#string) corresponding to the flags part of the regular expre
 ## regex.match
 `def match(self, str)`
 
-If `str` match **exactly** the regular expression, returns an [iterator](#iterator) of [iterator](#iterator)s corresponding to the [string](#string), the index and the length of each capturing groups. The first result is the full match followed by each subsequent matches. If `str` does not match the regular expression, `none` is returned.
+If `str` match **exactly** the regular expression, returns an [iterator](#iterator) of [iterator](#iterator)s corresponding to the [string](#string), the index and the length of the captured texts. The first result is the full match followed by each subsequent matches corresponding to the capturing groups of the regular expression if any. If `str` does not match the regular expression, `none` is returned.
 
 ## regex.search
 `def search(self, str)`
 
-If `str` match the regular expression, returns an [iterator](#iterator) of [iterator](#iterator)s corresponding to the [string](#string), the index and the length of each capturing groups. The first result is the full match followed by each subsequent matches. If `str` does not match the regular expression, `none` is returned.
+If `str` match the regular expression, returns an [iterator](#iterator) of [iterator](#iterator)s corresponding to the [string](#string), the index and the length of the captured texts. The first result is the full match followed by each subsequent matches corresponding to the capturing groups of the regular expression if any. If `str` does not match the regular expression, `none` is returned.
 
 # array
 
