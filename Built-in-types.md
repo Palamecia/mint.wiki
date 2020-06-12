@@ -385,14 +385,61 @@ If `str` match the regular expression, returns an [iterator](#iterator) of [iter
 
 # array
 
+This type represent an ordered list of values. It can be created by a list of expression between `[` and `]`. An array can contains values of multiple types.
+
+Example :
+```mint
+a = [1, 2, 3]
+b = ['a', ['b', 'c']]
+c = ['mint', 5, false]
+```
+
 ## array.!=
+`def !=(self, other)`
+
+Returns `true` if `other` is not equal to the array; otherwise returns `false`. The `!=` operator is used to compare each element of the array.
+
 ## array.&
+`def &(self, other)`
+
+Returns an array corresponding to the intersection `self` and `other`.
+
+Example :
+```mint
+[ 1, 1, 3, 5 ] & [ 3, 2, 1 ]               // give [ 1, 3 ]
+[ 'a', 'b', 'b', 'z' ] & [ 'a', 'b', 'c' ] // give [ 'a', 'b' ]
+```
+
 ## array.*
+`def *(self, count)`
+
+Returns a copy of the array repeated `count` times.
+
 ## array.+
+`def +(self, other)`
+
+Returns an array which is the result of concatenating `self` and `other`.
+
 ## array.-
+`def -(self, other)`
+
+Returns an array which is the result of removing each element of `other` from `self`.
+
 ## array.:=
+`def :=(self, other)`
+
+Assigns `other` to the array and returns `self`.
+
 ## array.<<
+`def <<(self, other)`
+
+Assigns the result of concatenating `self` and `other` to the array and returns `self`.
+
 ## array.==
+`def ==(self, other)`
+
+Returns `true` if `other` is equal to the array; otherwise returns `false`. The `!=` operator is used to compare each element of the array.
+
 ## array.[]
 ## array.[]=
 ## array.clear
