@@ -394,6 +394,8 @@ b = ['a', ['b', 'c']]
 c = ['mint', 5, false]
 ```
 
+For an extendible version of this type see [[List]].
+
 ## array.!=
 `def !=(self, other)`
 
@@ -470,15 +472,78 @@ a[1..3] = [2, 4] // a now give '[0, 2, 4, 5]'
 Returns `value` if `index` is a [number](#number); otherwise returns `self`.
 
 ## array.clear
+`def clear(self)`
+
+Clears the contents of the array.
+
 ## array.contains
+`def contains(self, other)`
+
+Returns `true` if `self` contains the element `other`; otherwise returns `false`. The `==` operator is used to compare each element of the array. 
+
 ## array.each
+`def each(self, func)`
+
+Apply the `func` [function](#function) to each element of the array.
+
 ## array.in
+`def in(self)`
+
+Return an [iterator](#iterator) on each element of the array.
+
+`def in(self, other)`
+
+Returns `true` if `self` contains the element `other`; otherwise returns `false`.
+
+See [array.contains](#arraycontains).
+
 ## array.indexOf
+`def indexOf(self, other)`
+
+Returns the index corresponding to the element `other` if contained in `self`; otherwise returns `none`. Searching forward from index position `0`.
+
+See [array.contains](#arraycontains).
+
+`def indexOf(self, other, from)`
+
+Returns the index corresponding to the element `other` if contained in `self`; otherwise returns `none`. Searching forward from index position `from`.
+
+See [array.contains](#arraycontains).
+
 ## array.isEmpty
+`def isEmpty(self)`
+
+Returns `true` if the array has no elements; otherwise returns `false`.
+
 ## array.join
+`def join(self, sep)`
+
+Returns a [string](#string) corresponding to the concatenation of each elements of the array separated with `sep`.
+
 ## array.lastIndexOf
+`def lastIndexOf(self, other)`
+
+Returns the index corresponding to the element `other` if contained in `self`; otherwise returns `none`. Searching backward from the end of the string.
+
+See [array.contains](#arraycontains).
+
+`def lastIndexOf(self, other, from)`
+
+Returns the index corresponding to the element `other` if contained in `self`; otherwise returns `none`. Searching backward from index position `from`.
+
+See [array.contains](#arraycontains).
+
 ## array.remove
+`def remove(self, index)`
+
+Remove the elements at the specified `index` in the array. If `index` is negative, the position is relative to the end of the array.
+
+The `index` parameter can either be a [number](#number) or an [iterator](#iterator). This methode can then be used with a range to remove a sub-set of elements between two positions.
+
 ## array.size
+`def size(self)`
+
+Returns the number of elements in the array.
 
 # hash
 
