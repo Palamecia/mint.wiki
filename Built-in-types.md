@@ -552,7 +552,7 @@ This type represent an associative list of values. It can be created by a list o
 Example :
 ```mint
 a = {1 : 'foo', 2 : 'bar'}
-b = {'foo' : 1, 'bar' : [2, 3]]
+b = {'foo' : 1, 'bar' : [2, 3]}
 c = {'foo' : 1, 2 : 'bar'}
 ```
 
@@ -629,11 +629,63 @@ Returns the number of elements in the hash.
 
 # iterator
 
+This type allow access to several variables with an iteration context. It can be created in several ways :
+* With an iterator literal corresponding to a list of variables or expressions between the `(` and `)` operators
+* With a generator [function](#function) using the `yield` keyword
+* With the range operators `..` and `...`
+
+Example :
+```mint
+// Using an iterator literal
+i = (0, 1, 2)
+
+// Using a generator function
+i = my_generator()
+
+// Using a range operator
+i = 0..5
+```
+
+> **Note** : To prevent ambiguities with the `(` and `)` operators used for expressions priority, an iterator literal with only on element is written as `(0,)`.
+
+An iterator can only move its context forward. Once an element is discarded, it is no longer accessible. However, an iterator can be cast to an other type like [array](#array) (with the [[mint.type]] module for example) without changing the iteration context.
+
 ## iterator.:=
+`def :=(self, other)`
+
+Walk over the `other` iterator and move the value of the elements to the variable at the same position in `self`. If `other` contains less variables than `self`, extra variables of `self` remain unchanged. If `self` contains less variables than `other`, the walk over `other` is interrupted where `self` has no more element.
+
+Example :
+```mint
+(a, b, c) := (1, 2, 3) // a give 1, b give 2 and c give 3
+```
+
+As an alias, the `=` operator can be used with a list of variables on the left part. It will automatically create a temporary iterator and use the `:=` operator instead. This is useful to initialize multiple variables on a single line or with an iterator.
+
+Example :
+```mint
+a, b, c = (1, 2, 3) // a give 1, b give 2 and c give 3
+```
+
 ## iterator.each
+`def each(self, func)`
+
+Apply the `func` [function](#function) to each element of the iterator.
+
 ## iterator.isEmpty
+`def isEmpty(self)`
+
+Returns `true` if the iterator has no more element; otherwise returns `false`.
+
 ## iterator.next
+`def next(self)`
+
+Returns the current element of the iterator and move the iteration context forward.
+
 ## iterator.value
+`def value(self)`
+
+Returns the current element of the iterator.
 
 # package
 
