@@ -452,7 +452,7 @@ The `index` parameter can either be a [number](#number) or an [iterator](#iterat
 Example :
 ```mint
 a = [1, 2, 3, 4, 5]
-a[1..3] // give '[2, 3, 4]'
+a[1..3] // give [2, 3, 4]
 ```
 
 ## array.[]=
@@ -465,8 +465,8 @@ The `index` parameter can either be a [number](#number) or an [iterator](#iterat
 Example :
 ```mint
 a = [1, 2, 3, 4, 5]
-a[0] = 0         // a now give '[0, 2, 3, 4, 5]'
-a[1..3] = [2, 4] // a now give '[0, 2, 4, 5]'
+a[0] = 0         // a now give [0, 2, 3, 4, 5]
+a[1..3] = [2, 4] // a now give [0, 2, 4, 5]
 ```
 
 Returns `value` if `index` is a [number](#number); otherwise returns `self`.
@@ -547,19 +547,85 @@ Returns the number of elements in the array.
 
 # hash
 
+This type represent an associative list of values. It can be created by a list of pair of expressions between `{` and `}`. The pair is separated by the `:` operator. The left part of the pair is used as the key ans the right part as the value. An hash can not contain the same key twice. The key comparison is based on the type and the value of the keys. If two keys have different types, they are considered as different. Otherwise, the values of the keys are compared. For a user defined types, the comparison of the values has the same effect as the `is` operator. An hash can also contains values of multiple types.
+
+Example :
+```mint
+a = {1 : 'foo', 2 : 'bar'}
+b = {'foo' : 1, 'bar' : [2, 3]]
+c = {'foo' : 1, 2 : 'bar'}
+```
+
+For an extendible version of this type see [[Map]].
+
 ## hash.!=
+`def !=(self, other)`
+
+Returns `true` if `other` is not equal to the hash; otherwise returns `false`. The [`in`](#hashin) operator is used to compare the keys of the hash. The `!=` operator is used to compare each value of the hash.
+
 ## hash.()
+`def ()(self, key, ...)`
+
+Call the [function](#function) value associated with the `key` as a member of `self` and returns the result. Extra arguments are passed to the called [function](#function).
+
 ## hash.+
+`def +(self, other)`
+
+Returns an hash which is the result of concatenating `self` and `other`.
+
 ## hash.:=
+`def :=(self, other)`
+
+Assigns `other` to the hash and returns `self`.
+
 ## hash.==
+`def ==(self, other)`
+
+Returns `true` if `other` is equal to the hash; otherwise returns `false`. The [`in`](#hashin) operator is used to compare the keys of the hash. The `!=` operator is used to compare each value of the hash.
+
 ## hash.[]
+`def [](self, key)`
+
+Returns the value associated with the specified `key` in the hash. If the hash dose not contains `key`, `none` is returned.
+
 ## hash.[]=
+`def []=(self, key, value)`
+
+Replace the value associated with the specified `key` in the hash with `value`. If the hash dose not contains `key`, a new entry is inserted.
+
 ## hash.clear
+`def clear(self)`
+
+Clears the contents of the hash.
+
 ## hash.each
+`def each(self, func)`
+
+Apply the `func` [function](#function) to each element of the hash. If `func` take two parameters, the first parameter is the key and the second parameter is the value. Otherwise, the parameter is an [iterator](#iterator) with the key as first element and the value as second element.
+
 ## hash.in
+`def in(self)`
+
+Return an [iterator](#iterator) on each element of the hash. The elements are provided by an [iterator](#iterator) with the key as first element and the value as second element.
+
+`def in(self, key)`
+
+Returns `true` if `self` contains the `key`; otherwise returns `false`.
+
 ## hash.isEmpty
+`def isEmpty(self)`
+
+Returns `true` if the hash has no elements; otherwise returns `false`.
+
 ## hash.remove
+`def remove(self, key)`
+
+Remove the elements associated with the specified `key` in the hash and returns `self`. If the hash dose not contains `key`, no change is applied.
+
 ## hash.size
+`def size(self)`
+
+Returns the number of elements in the hash.
 
 # iterator
 
