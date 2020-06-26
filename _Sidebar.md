@@ -9,6 +9,7 @@
 * [[Control structures]]
 * [[Function definition]]
 * [[User defined types]]
+* [[Work with modules]]
 
 **Library reference**
 * [[Modules]]
