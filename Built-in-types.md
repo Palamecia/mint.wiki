@@ -670,7 +670,7 @@ a, b, c = (1, 2, 3) // a give 1, b give 2 and c give 3
 ## iterator.each
 `def each(self, func)`
 
-Apply the `func` [function](#function) to each element of the iterator.
+Walk over the iterator and apply the `func` [function](#function) to each element.
 
 ## iterator.isEmpty
 `def isEmpty(self)`
@@ -688,6 +688,63 @@ Returns the current element of the iterator and move the iteration context forwa
 Returns the current element of the iterator.
 
 # package
+
+This type create a unique group of variables and user defined types. It has two main purposes :
+* Create a unique group of symbols to prevent name conflicts
+* Create a group of features that can work together to resolve a same requirement
+
+It can be created with the `package` keyword. A package is identified by a name and store each user defined types and global variables. The content of a package is defined between the `{` and `}` operators.
+
+Example :
+```mint
+package Example {
+    const @value = 5
+}
+```
+
+A package is a user defined type and can therefore be stored in an other package.
+
+Example :
+```mint
+package Example {
+    package Values {
+        const @value = 5
+    }
+}
+```
+
+Packages are global and can therefore be used from anywhere in a script once declared. A symbol defined in a package is accessible using the `.` operator. 
+
+Example :
+```mint
+package Example {
+    package Values {
+        const @value = 5
+    }
+}
+
+Example.Values.value // give 5
+```
+
+> *Note* : A package can also be aliased with the `=` operator to create a local alias name like `EV = Example.Values`.
+
+A package is expandable by reopening it.
+
+Example :
+```mint
+package Example {
+    const @value_1 = 5
+}
+
+package Example {
+    const @value_2 = 10
+}
+
+Example.Values.value_1 // give 5
+Example.Values.value_2 // give 10
+```
+
+Packages are also useful to create [[user defined types|User defined types]] to access other types private data.
 
 # function
 
