@@ -6,6 +6,9 @@
 * [[Variables]]
 * [[Built-in types]]
 * [[Arithmetic operations]]
+* [[Control structures]]
+* [[Function definition]]
+* [[User defined types]]
 
 **Library reference**
 * [[Modules]]
