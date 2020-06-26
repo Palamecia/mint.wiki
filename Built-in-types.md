@@ -702,7 +702,7 @@ package Example {
 }
 ```
 
-A package is a user defined type and can therefore be stored in an other package.
+A package instance work like a mix between a user defined type and a global variable. It can therefore be stored in an other package.
 
 Example :
 ```mint
