@@ -726,7 +726,7 @@ package Example {
 Example.Values.value // give 5
 ```
 
-> *Note* : A package can also be aliased with the `=` operator to create a local alias name like `EV = Example.Values`.
+> **Note** : A package can also be aliased with the `=` operator to create a local alias name like `EV = Example.Values`.
 
 A package is expandable by reopening it.
 
@@ -748,11 +748,84 @@ Packages are also useful to create [[user defined types|User defined types]] to 
 
 # function
 
+This type store a reusable piece of script. It can be created with the `def` keyword. See [[this section|Function definition]] for details on how to define a function. The most basic function definition is `def {}`. A function can store several pieces of script as long as they have a different number of parameters.
+
+Only 3 operators are applicable to a function :
+
+* The `+` operator create a new function witch is the concatenation of two functions with a different number of parameters.
+
+Example :
+```mint
+min = def (a, b) {
+    return a < b ? a : b
+}
+
+bound = def (min, val, max) {
+    return min < val ? (max > val ? val : max) : min
+}
+
+limit = min + bound
+```
+
+* The `()` operator call the function. A list of expressions can be passed between the `(` and `)` operators as parameters. This operator give the result of the function or `none` if the function does not return a value.
+
+Example :
+```mint
+f = def (a, b) {
+    return a + b
+}
+
+f(5, 2) // give 7
+```
+
+* The `[]` operator give the sub-function witch take the number of parameter passed between the `[` and `]` operators. If the function does not contain a sub-function witch take this number of parameters, `none` is returned. A variadic function can be retrieved with a negative number corresponding to the minimum number of parameters of the function.
+
+Example :
+```mint
+limit[2] // give a function equivalent to min
+```
+
+> **Note** : a variable name can be inserted after the `def` keyword to create a global constant variable storing this function.
+
 # library
 
+This type give access to a binary shared library to call C++ functions defined with the `MINT_FUNCTION` macro. It can be created with the `lib` keyword. The shared library path is passed as a [string](#string) parameter of the keyword. See [library.new](#librarynew) for more informations on how to initialize the library.
+
 ## library.call
+`def call(self, func, ...)`
+
+Call the function defined with the `MINT_FUNCTION` macro of the library whose names match the `func` [string](#string). The additional parameters of this method are passed to the C++ function. The result of the C++ function is then returned.
+
+The function must exist in the library.
+
 ## library.new
+`def new(self, path)`
+
+This method is called by the `lib` keyword. The `path` parameter is the path to the shared library to use. It use the `'.'` character as directory separator and has not file extension.
+
+This path must be relative to :
+* A path provided by the `MINT_LIBRARY_PATH` environment variable
+* The path to the [[main module|Work with modules]]'s directory
+* The mint libraries installation directory
+
+If the specified library can not be found, `none` is returned.
 
 # libobject
 
+This type store a C++ object pointer. It can not be created directly and is mean to be used by the [library](#library) type.
+
+No operator is applicable to this type.
+
 ## libobject.delete
+`def delete = none`
+
+This member is an optional callback to use when the object is deleted. It allow to free the memory used by the pointer.
+
+Example :
+```mint
+test_lib = lib('test_lib')
+obj = test_lib.call('create_object', 1)
+obj.delete = def [test_lib] (self) {
+   test_lib.call('free_object', self)
+}
+```
