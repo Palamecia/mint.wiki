@@ -20,7 +20,7 @@ Mint support 13 built-in types :
    * [`library`](#library)
    * [`libobject`](#libobject)
 
-Mint also support user defined types corresponding to the meta-types `class` and `object`.
+Mint also support [[user defined types|User defined types]] corresponding to the meta-types `class` and `object`.
 
 # none
 
@@ -547,7 +547,7 @@ Returns the number of elements in the array.
 
 # hash
 
-This type represent an associative list of values. It can be created by a list of pair of expressions between `{` and `}`. The pair is separated by the `:` operator. The left part of the pair is used as the key ans the right part as the value. An hash can not contain the same key twice. The key comparison is based on the type and the value of the keys. If two keys have different types, they are considered as different. Otherwise, the values of the keys are compared. For a user defined types, the comparison of the values has the same effect as the `is` operator. An hash can also contains values of multiple types.
+This type represent an associative list of values. It can be created by a list of pair of expressions between `{` and `}`. The pair is separated by the `:` operator. The left part of the pair is used as the key ans the right part as the value. An hash can not contain the same key twice. The key comparison is based on the type and the value of the keys. If two keys have different types, they are considered as different. Otherwise, the values of the keys are compared. For a [[user defined type|User defined types]], the comparison of the values has the same effect as the `is` operator. An hash can also contains values of multiple types.
 
 Example :
 ```mint
@@ -689,11 +689,11 @@ Returns the current element of the iterator.
 
 # package
 
-This type create a unique group of variables and user defined types. It has two main purposes :
+This type create a unique group of variables and [[user defined types|User defined types]]. It has two main purposes :
 * Create a unique group of symbols to prevent name conflicts
 * Create a group of features that can work together to resolve a same requirement
 
-It can be created with the `package` keyword. A package is identified by a name and store each user defined types and global variables. The content of a package is defined between the `{` and `}` operators.
+It can be created with the `package` keyword. A package is identified by a name and store each [[user defined types|User defined types]] and global variables. The content of a package is defined between the `{` and `}` operators.
 
 Example :
 ```mint
