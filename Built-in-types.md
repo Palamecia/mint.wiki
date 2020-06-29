@@ -24,17 +24,17 @@ Mint also support [[user defined types|User defined types]] corresponding to the
 
 # none
 
-This is the type of a variable that is not defined yet. As long as a variable use this type, it can still be initialized. The `none` type cause the `defined` operator to give `false`.
+This is the type of a [[variable|Variables]] that is not defined yet. As long as a [[variable|Variables]] use this type, it can still be initialized. The `none` type cause the `defined` operator to give `false`.
 
-A variable using `none` can not be used in an operation. It can however be used to represent an optional value not provided.
+A [[variable|Variables]] using `none` can not be used in an operation. It can however be used to represent an optional value not provided.
 
 There is only one instance of `none`, so `var is none` always evaluate to `true` if `var` is not defined.
 
 # null
 
-This type represent a variable without a value. It can be used instead of a user type that can not be initialized yet.
+This type represent a [[variable|Variables]] without a value. It can be used instead of a user type that can not be initialized yet.
 
-If a variable using `null` is used in an operation, it will `raise` itself.
+If a [[variable|Variables]] using `null` is used in an operation, it will `raise` itself.
 
 There is only one instance of `null`, so `var is null` always evaluate to `true` if `var` was initialized to `null`.
 
@@ -44,7 +44,7 @@ This type represent a truth value. It can only take two vales : `false` and `tru
 
 Most of the [[arithmetic operators|Arithmetic operations]] are applicable to this type.
 
-Unlike the `none` and `null` types, it is possible to create as many instances of `boolean` as there are variables using it. So `var is false` can not be used instead of `var == false` and will always evaluate to `false`.
+Unlike the `none` and `null` types, it is possible to create as many instances of `boolean` as there are [[variables|Variables]] using it. So `var is false` can not be used instead of `var == false` and will always evaluate to `false`.
 
 Example :
 ```mint
@@ -629,8 +629,8 @@ Returns the number of elements in the hash.
 
 # iterator
 
-This type allow access to several variables with an iteration context. It can be created in several ways :
-* With an iterator literal corresponding to a list of variables or expressions between the `(` and `)` operators
+This type allow access to several [[variables|Variables]] with an iteration context. It can be created in several ways :
+* With an iterator literal corresponding to a list of [[variables|Variables]] or expressions between the `(` and `)` operators
 * With a generator [function](#function) using the `yield` keyword
 * With the range operators `..` and `...`
 
@@ -653,14 +653,14 @@ An iterator can only move its context forward. Once an element is discarded, it 
 ## iterator.:=
 `def :=(self, other)`
 
-Walk over the `other` iterator and move the value of the elements to the variable at the same position in `self`. If `other` contains less variables than `self`, extra variables of `self` remain unchanged. If `self` contains less variables than `other`, the walk over `other` is interrupted where `self` has no more element.
+Walk over the `other` iterator and move the value of the elements to the [[variable|Variables]] at the same position in `self`. If `other` contains less [[variables|Variables]] than `self`, extra [[variables|Variables]] of `self` remain unchanged. If `self` contains less [[variables|Variables]] than `other`, the walk over `other` is interrupted where `self` has no more element.
 
 Example :
 ```mint
 (a, b, c) := (1, 2, 3) // a give 1, b give 2 and c give 3
 ```
 
-As an alias, the `=` operator can be used with a list of variables on the left part. It will automatically create a temporary iterator and use the `:=` operator instead. This is useful to initialize multiple variables on a single line or with an iterator.
+As an alias, the `=` operator can be used with a list of [[variables|Variables]] on the left part. It will automatically create a temporary iterator and use the `:=` operator instead. This is useful to initialize multiple [[variables|Variables]] on a single line or with an iterator.
 
 Example :
 ```mint
@@ -689,11 +689,11 @@ Returns the current element of the iterator.
 
 # package
 
-This type create a unique group of variables and [[user defined types|User defined types]]. It has two main purposes :
+This type create a unique group of [[variables|Variables]] and [[user defined types|User defined types]]. It has two main purposes :
 * Create a unique group of symbols to prevent name conflicts
 * Create a group of features that can work together to resolve a same requirement
 
-It can be created with the `package` keyword. A package is identified by a name and store each [[user defined types|User defined types]] and global variables. The content of a package is defined between the `{` and `}` operators.
+It can be created with the `package` keyword. A package is identified by a name and store each [[user defined types|User defined types]] and global [[variables|Variables]]. The content of a package is defined between the `{` and `}` operators.
 
 Example :
 ```mint
@@ -702,7 +702,7 @@ package Example {
 }
 ```
 
-A package instance work like a mix between a user defined type and a global variable. It can therefore be stored in an other package.
+A package instance work like a mix between a [[user defined type|User defined types]] and a [[global variable|Variables]]. It can therefore be stored in an other package.
 
 Example :
 ```mint
@@ -785,7 +785,7 @@ Example :
 limit[2] // give a function equivalent to min
 ```
 
-> **Note** : a variable name can be inserted after the `def` keyword to create a global constant variable storing this function.
+> **Note** : a [[variable|Variables]] name can be inserted after the `def` keyword to create a global constant [[variable|Variables]] storing this function.
 
 # library
 
@@ -817,7 +817,7 @@ This type store a C++ object pointer. It can not be created directly and is mean
 No operator is applicable to this type.
 
 ## libobject.delete
-`def delete = none`
+`delete = none`
 
 This member is an optional callback to use when the object is deleted. It allow to free the memory used by the pointer.
 
