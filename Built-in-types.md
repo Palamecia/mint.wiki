@@ -693,7 +693,7 @@ This type create a unique group of [[variables|Variables]] and [[user defined ty
 * Create a unique group of symbols to prevent name conflicts
 * Create a group of features that can work together to resolve a same requirement
 
-It can be created with the `package` keyword. A package is identified by a name and store each [[user defined types|User defined types]] and global [[variables|Variables]]. The content of a package is defined between the `{` and `}` operators.
+It can be created with the `package` keyword. A package is identified by a name and store each [[user defined types|User defined types]] and [[global variables|Variables]]. The content of a package is defined between the `{` and `}` operators.
 
 Example :
 ```mint
@@ -785,7 +785,7 @@ Example :
 limit[2] // give a function equivalent to min
 ```
 
-> **Note** : a [[variable|Variables]] name can be inserted after the `def` keyword to create a global constant [[variable|Variables]] storing this function.
+> **Note** : a [[variable|Variables]] name can be inserted after the `def` keyword to create a [[global constant variable|Variables]] storing this function.
 
 # library
 
