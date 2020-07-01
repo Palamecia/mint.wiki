@@ -73,4 +73,14 @@ This operator is applicable to the following types :
 
 > **Note** : if the function call operator is used alongside the `.` operator, the value on the left of this operator is added as the first parameter of the list unless the called value is global. The type and package of this value are also associated to the new context created by the operator.
 
+# Unpack operator
+
+The unary `*` operator can be used as a prefix of a built-in compound type value ([[array|Built-in types#array]], [[hash|Built-in types#hash]] or [[iterator|Built-in types#iterator]]) in a parameter list passed to the [function call operator](#function-call) to expand each element contained in the value as an individual parameter.
+
+Example :
+```mint
+list = [0, 1, 2]
+sum(*list) // is equivalent to sum(0, 1, 2)
+```
+
 # Arithmetic operators
