@@ -27,16 +27,18 @@ Each operator have a priority level and a grouping order. It allow to write a fu
 
 # Move assignment
 
+The move assignment operators assign a value to a variable. It is used to initialize a variable or to change its value. Those operators dose not work with types and can therefore not be overridden.
+
 | Operator | Description | Override |
 |----------|-------------|----------|
-| `=` |  | No |
-| `+=` |  | No |
-| `-=` |  | No |
-| `*=` |  | No |
-| `/=` |  | No |
-| `%=` |  | No |
-| `<<=` |  | No |
-| `>>=` |  | No |
-| `&=` |  | No |
-| `\|=` |  | No |
-| `^=` |  | No |
+| `=` | Move the value of the right part to the variable on the left part | No |
+| `+=` | Move by sum : alias for `a = a + b` | No |
+| `-=` | Move by difference : alias for `a = a - b` | No |
+| `*=` | Move by product : alias for `a = a * b` | No |
+| `/=` | Move by quotient : alias for `a = a / b` | No |
+| `%=` | Move by remainder : alias for `a = a % b` | No |
+| `<<=` | Move by bitwise left shift : alias for `a = a << b` | No |
+| `>>=` | Move by bitwise right shift : alias for `a = a >> b` | No |
+| `&=` | Move by bitwise AND : alias for `a = a & b` | No |
+| `\|=` | Move by bitwise OR : alias for `a = a \| b` | No |
+| `^=` | Move by bitwise XOR : alias for `a = a ^ b` | No |
