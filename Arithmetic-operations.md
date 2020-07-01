@@ -56,3 +56,5 @@ This operator can be overridden by [[user defined types|User defined types]] to 
 | `:=` | Copy the value of the right part to the value of the variable on the left part | Yes |
 
 This operator is not applicable to the type [[package|Built-in types#package]] and to variables with constant value.
+
+# Function call
