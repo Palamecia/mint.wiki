@@ -27,7 +27,7 @@ Each operator have a priority level and a grouping order. It allow to write a fu
 
 # Move assignment
 
-The move assignment operators assign a value to a variable. It is used to initialize a variable or to change its value. Those operators dose not work with types and can therefore not be overridden.
+The move assignment operators assign a value to a [[variable|Variables]]. It is used to initialize a variable or to change its value. Those operators dose not work with types and can therefore not be overridden.
 
 | Operator | Description | Override |
 |----------|-------------|----------|
@@ -42,3 +42,17 @@ The move assignment operators assign a value to a variable. It is used to initia
 | `&=` | Move by bitwise AND : alias for `a = a & b` | No |
 | `\|=` | Move by bitwise OR : alias for `a = a \| b` | No |
 | `^=` | Move by bitwise XOR : alias for `a = a ^ b` | No |
+
+Those operators are not applicable to variables with constant reference.
+
+# Copy assignment
+
+The copy assignment operator [[cast|Type casting]] a value to the type of the value referenced by a [[variable|Variables]] and replace the current value of the variable. Once replaced, any variables referencing this value will give the new value.
+
+This operator can be overridden by [[user defined types|User defined types]] to define how to [[cast|Type casting]] the expression and change its value. If the type dose not override this operator, it will only be applicable to values of the same type (because no [[cast|Type casting]] method is defined) and will clone the value of each member of the object recursively.
+
+| Operator | Description | Override |
+|----------|-------------|----------|
+| `:=` | Copy the value of the right part to the value of the variable on the left part | Yes |
+
+This operator is not applicable to the type [[package|Built-in types#package]] and to variables with constant value.
