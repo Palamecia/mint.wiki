@@ -31,7 +31,6 @@ Each operator have a priority level and a grouping order. It allow to write a fu
 |----------|-------------|----------|
 | `=` |  | No |
 | `:=` |  | No |
-| `[]=` |  | Yes |
 | `+=` |  | No |
 | `-=` |  | No |
 | `*=` |  | No |
