@@ -27,4 +27,18 @@ Each operator have a priority level and a grouping order. It allow to write a fu
 
 # Move assignment
 
-
+| Operator | Description | Override |
+|----------|-------------|----------|
+| `=` |  | No |
+| `:=` |  | No |
+| `[]=` |  | Yes |
+| `+=` |  | No |
+| `-=` |  | No |
+| `*=` |  | No |
+| `/=` |  | No |
+| `%=` |  | No |
+| `<<=` |  | No |
+| `>>=` |  | No |
+| `&=` |  | No |
+| `\|=` |  | No |
+| `^=` |  | No |
