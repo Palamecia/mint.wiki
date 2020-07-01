@@ -72,3 +72,5 @@ This operator is applicable to the following types :
 * [[class|User defined types]] : Create a new instance and call the `new` member with the parameters
 
 > **Note** : if the function call operator is used alongside the `.` operator, the value on the left of this operator is added as the first parameter of the list unless the called value is global. The type and package of this value are also associated to the new context created by the operator.
+
+# Arithmetic operators
