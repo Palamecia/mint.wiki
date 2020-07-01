@@ -58,3 +58,17 @@ This operator can be overridden by [[user defined types|User defined types]] to 
 This operator is not applicable to the type [[package|Built-in types#package]] and to variables with constant value.
 
 # Function call
+
+The function call operator is mainly used to call [[functions|Built-in types#function]]. An expression list can be passed between the `(` and `)` operators. The number of expressions in the list will change the behaviour of the operator and can eventually generate an error if the number is not handled. Many types can handle this operator and it can also be overridden by [[user defined types|User defined types]].
+
+| Operator | Description | Override |
+|----------|-------------|----------|
+| `()` | Call the value with optionals parameters | Yes |
+
+This operator is applicable to the following types :
+* [[number|Built-in types#number]], [[boolean|Built-in types#boolean]] : Create a constant copy of the value (take no parameters)
+* [[function|Built-in types#function]] : Call the function with the parameters
+* [[object|User defined types]] : Call the operator overload or create a constant copy of the object if not overloaded
+* [[class|User defined types]] : Create a new instance and call the `new` member with the parameters
+
+> **Note** : if the function call operator is used alongside the `.` operator, the value on the left of this operator is added as the first parameter of the list unless the called value is global. The type and package of this value are also associated to the new context created by the operator.
