@@ -146,3 +146,14 @@ true and false  // give false
 true or false   // give true
 not true        // give false
 ```
+
+# Bitwise operators
+
+| Operator | Description | Override |
+|----------|-------------|----------|
+| `&` |  | Yes |
+| `\|` |  | Yes |
+| `~` |  | Yes |
+| `^`, `xor` |  | Yes |
+| `>>` |  | Yes |
+| `<<` |  | Yes |
