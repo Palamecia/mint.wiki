@@ -84,3 +84,13 @@ sum(*list) // is equivalent to sum(0, 1, 2)
 ```
 
 # Arithmetic operators
+
+
+| Operator | Description | Override |
+|----------|-------------|----------|
+| `+` |  | Yes |
+| `-` |  | Yes |
+| `*` |  | Yes |
+| `/` |  | Yes |
+| `%` |  | Yes |
+| `**` |  | Yes |
