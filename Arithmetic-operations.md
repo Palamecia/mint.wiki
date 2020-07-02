@@ -85,6 +85,7 @@ sum(*list) // is equivalent to sum(0, 1, 2)
 
 # Arithmetic operators
 
+Arithmetic operators are used to perform mathematical operations like addition, subtraction, multiplication, etc.
 
 | Operator | Description | Override |
 |----------|-------------|----------|
@@ -94,3 +95,37 @@ sum(*list) // is equivalent to sum(0, 1, 2)
 | `/` | Divide left operand by the right one  | Yes |
 | `%` | Modulus - remainder of the division of left operand by the right | Yes |
 | `**` | Exponent - left operand raised to the power of right | Yes |
+
+Example : 
+```mint
+15 + 4   // give 19
+15 - 4   // give 11
+15 * 4   // give 60
+15 / 4   // give 3.75
+15 % 4   // give 3
+15 ** 4  // give 50625
+```
+
+# Comparison operators
+
+Comparison operators are used to compare values. It returns either `true` or `false` according to the condition. They are typically used by the [[control structures|Control structures]].
+
+| Operator | Description | Override |
+|----------|-------------|----------|
+| `>` | Greater than - `true` if left operand is greater than the right | Yes |
+| `<` | Less than - `true` if left operand is less than the right | Yes |
+| `==` | Equal to - `true` if both operands are equal | Yes |
+| `!=` | Not equal to - `true` if operands are not equal | Yes |
+| `>=` | Greater than or equal to - `true` if left operand is greater than or equal to the right | Yes |
+| `<=` | Less than or equal to - `true` if left operand is less than or equal to the right | Yes |
+| `is` | Address comparison - `true` if both operands are the same value | No |
+
+Example : 
+```mint
+10 > 12   // give false
+10 < 12   // give true
+10 == 12  // give false
+10 != 12  // give true
+10 >= 12  // give false
+10 <= 12  // give true
+```
