@@ -88,9 +88,9 @@ sum(*list) // is equivalent to sum(0, 1, 2)
 
 | Operator | Description | Override |
 |----------|-------------|----------|
-| `+` |  | Yes |
-| `-` |  | Yes |
-| `*` |  | Yes |
-| `/` |  | Yes |
-| `%` |  | Yes |
-| `**` |  | Yes |
+| `+` | Add two operands or unary plus | Yes |
+| `-` | Subtract right operand from the left or unary minus | Yes |
+| `*` | Multiply two operands | Yes |
+| `/` | Divide left operand by the right one  | Yes |
+| `%` | Modulus - remainder of the division of left operand by the right | Yes |
+| `**` | Exponent - left operand raised to the power of right | Yes |
