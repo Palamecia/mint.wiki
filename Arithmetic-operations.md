@@ -75,7 +75,7 @@ This operator is applicable to the following types :
 
 # Unpack operator
 
-The unary `*` operator can be used as a prefix of a built-in compound type value ([[array|Built-in types#array]], [[hash|Built-in types#hash]] or [[iterator|Built-in types#iterator]]) in a parameter list passed to the [function call operator](#function-call) to expand each element contained in the value as an individual parameter.
+The `*` operator can be used as an unary operator in a parameter list passed to a [function call operator](#function-call) to expand each element contained in the value as an individual parameter.
 
 Example :
 ```mint
