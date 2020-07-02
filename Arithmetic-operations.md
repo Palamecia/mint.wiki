@@ -129,3 +129,20 @@ Example :
 10 >= 12  // give false
 10 <= 12  // give true
 ```
+
+# Logical operators
+
+Logical operators are used to compare [[boolean|Built-in types#boolean]] values. They can also be overridden to apply the same behaviour to [[user defined types|User defined types]].
+
+| Operator | Description | Override |
+|----------|-------------|----------|
+| `&&`, `and` | `true` if both the operands are `true` | Yes |
+| `\|\|`, `or` | `true` if either of the operands is `true` | Yes |
+| `!`, `not` | `true` if if operand is `false` | Yes |
+
+Example : 
+```mint
+true and false  // give false
+true or false   // give true
+not true        // give false
+```
