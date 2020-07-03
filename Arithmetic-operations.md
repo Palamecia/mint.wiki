@@ -8,7 +8,7 @@ Each operator have a priority level and a grouping order. It allow to write a fu
 
 | Precedence | Operators | Associativity |
 |------------|-----------|---------------|
-| 1 (lowest) | `,` | Left-to-right |
+| 1 (lowest) | `,`, `in` | Left-to-right |
 | 2 | `\|\|`, `or` | Left-to-right |
 | 3 | `&&`, `and` | Left-to-right |
 | 4 | `\|` | Left-to-right |
