@@ -159,3 +159,20 @@ Bitwise operators act on operands as if they were strings of binary digits. They
 | `^`, `xor` | Bitwise XOR | Yes |
 | `>>` | Bitwise right shift | Yes |
 | `<<` | Bitwise left shift | Yes |
+
+# Range operators
+
+Range operators create an [[iterator|Built-in types#iterator]] on a range of values. They can also be overridden to apply the same behaviour to [[user defined types|User defined types]].
+
+| Operator | Description | Override |
+|----------|-------------|----------|
+| `..` | Create a range of values from the left operand to the right operand (included) | Yes |
+| `...` | Create a range of values from the left operand to the right operand (excluded) | Yes |
+
+Example : 
+```mint
+0..5   // give (0, 1, 2, 3, 4, 5)
+0...5  // give (0, 1, 2, 3, 4)
+```
+
+# Subscript operators
