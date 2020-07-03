@@ -176,3 +176,8 @@ Example :
 ```
 
 # Subscript operators
+
+| Operator | Description | Override |
+|----------|-------------|----------|
+| `[]` |  | Yes |
+| `[]=` |  | Yes |
