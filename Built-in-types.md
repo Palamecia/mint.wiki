@@ -42,7 +42,7 @@ There is only one instance of `null`, so `var is null` always evaluate to `true`
 
 This type represent a truth value. It can only take two vales : `false` and `true`. This type is typically used by the [[control structures|Control structures]].
 
-Most of the [[arithmetic operators|Arithmetic operations]] are applicable to this type.
+Most of the [[operators|Arithmetic operations]] are applicable to this type.
 
 Unlike the `none` and `null` types, it is possible to create as many instances of `boolean` as there are [[variables|Variables]] using it. So `var is false` can not be used instead of `var == false` and will always evaluate to `false`.
 
@@ -62,7 +62,7 @@ This type represent a number. It can be created by any of the following literals
 * Binary integer : `0b1110010111101`
 * Float : `735.7`
 
-Most of the [[arithmetic operators|Arithmetic operations]] are applicable to this type. The `[]` operator is also applicable to this type and give the digit at the given index in the number.
+Most of the [[operators|Arithmetic operations]] are applicable to this type. The `[]` operator is also applicable to this type and give the digit at the given index in the number.
 
 Numbers are signed. The minimum and maximum value representable by a number depend on the system. To use unsigned numbers or numbers with fixed sizes see [[mint.inttypes]].
 
