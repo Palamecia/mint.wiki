@@ -785,7 +785,7 @@ Example :
 limit[2] // give a function equivalent to min
 ```
 
-> **Note** : a [[variable|Variables]] name can be inserted after the `def` keyword to create a [[global variable|Variables]] storing this function.
+> **Note** : a [[variable|Variables]] name can be inserted after the `def` keyword to create a [[global variable|Variables#access-modifiers]] storing this function.
 
 # library
 
