@@ -119,7 +119,6 @@ Comparison operators are used to compare values. It returns either `true` or `fa
 | `>=` | Greater than or equal to - `true` if left operand is greater than or equal to the right | Yes |
 | `<=` | Less than or equal to - `true` if left operand is less than or equal to the right | Yes |
 | `is` | Address comparison - `true` if both operands are the same value | No |
-| `!is`, `not is` | Address comparison - `false` if both operands are the same value | No |
 
 Example : 
 ```mint
