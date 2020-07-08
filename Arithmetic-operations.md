@@ -177,12 +177,16 @@ Example :
 
 # Subscript operators
 
+Subscript operators are used to access a sub-element of a value. 
+
 | Operator | Description | Override |
 |----------|-------------|----------|
 | `[]` |  | Yes |
 | `[]=` |  | Yes |
 
 # Search operators
+
+Search operators are used to search a sub-element of a value. 
 
 | Operator | Description | Override |
 |----------|-------------|----------|
