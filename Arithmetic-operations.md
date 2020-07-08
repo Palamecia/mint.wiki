@@ -181,3 +181,11 @@ Example :
 |----------|-------------|----------|
 | `[]` |  | Yes |
 | `[]=` |  | Yes |
+
+# Search operators
+
+# Match operators
+
+# Conditional operator
+
+# Meta operators
