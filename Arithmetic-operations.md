@@ -21,7 +21,7 @@ Each operator have a priority level and a grouping order. It allow to write a fu
 | 11 | `<<`, `>>` | Left-to-right |
 | 12 | `+`, `-` | Left-to-right |
 | 13 | `*`, `/`, `%` | Left-to-right |
-| 14 | `!`, `not`, `~`, `typeof`, `membersof`, `defined` | Right-to-left |
+| 14 | `!`, `not`, `~`, `defined`, `typeof`, `membersof` | Right-to-left |
 | 15 | `++`, `--`, `**` | Left-to-right |
 | 16 (highest) | `.`, `()`, `[]`, `{}` | Left-to-right |
 
@@ -184,8 +184,27 @@ Example :
 
 # Search operators
 
+| Operator | Description | Override |
+|----------|-------------|----------|
+| `in` |  | Yes |
+
 # Match operators
+
+| Operator | Description | Override |
+|----------|-------------|----------|
+| `=~` |  | Yes |
+| `!~` |  | Yes |
 
 # Conditional operator
 
+| Operator | Description | Override |
+|----------|-------------|----------|
+| `?:` |  | No |
+
 # Meta operators
+
+| Operator | Description | Override |
+|----------|-------------|----------|
+| `defined` |  | No |
+| `typeof` |  | No |
+| `membersof` |  | No |
