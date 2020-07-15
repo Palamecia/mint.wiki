@@ -207,9 +207,9 @@ Search operators are used to search a sub-element of a value. This operator is m
 | `in` | Search element in value | Yes |
 | `!in`, `not in` | Search element not in value | No |
 
-If the `in` operator is used in a `for` structure, it will return an [[iterator|User defined types#iterator]] on each sub-element of the value. Each sub-element will be moved to the left part of the expression one after the other on each loop turn. The `!in` or `not in` operator can not be used in a `for` structure. 
+If the `in` operator is used in a `for` structure, it will return an [[iterator|Built-in types#iterator]] on each sub-element of the value. Each sub-element will be moved to the left part of the expression one after the other on each loop turn. The `!in` or `not in` operator can not be used in a `for` structure. 
 
-If the `in` operator is used in a `if` or a `while` structure, it will return a [[boolean|User defined types#boolean]] indicating whether the sub-element was found or not in the value. The `!in` or `not in` operator will invert the result of the `in` operator.
+If the `in` operator is used in a `if` or a `while` structure, it will return a [[boolean|Built-in types#boolean]] indicating whether the sub-element was found or not in the value. The `!in` or `not in` operator will invert the result of the `in` operator.
 
 Example : 
 ```mint
