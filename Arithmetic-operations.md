@@ -177,12 +177,26 @@ Example :
 
 # Subscript operators
 
-Subscript operators are used to access a sub-element of a value. 
+Subscript operators are used to access a sub-element of a value. Sub-elements can be accessed for reading or for writing. A different behaviour can be defined in both cases.
 
 | Operator | Description | Override |
 |----------|-------------|----------|
-| `[]` |  | Yes |
-| `[]=` |  | Yes |
+| `[]` | Access sub-element for reading | Yes |
+| `[]=` | Access sub-element for writing | Yes |
+
+> **Note** : the `[]=` operator will be used instead of the `[]` operator in an expression like `value[key] = 5`.
+
+Example : 
+```mint
+a = ['a', 'b', 'c']
+a[1]        // give 'b'
+a[1] = 'z'  // a give now ['a', 'z', 'c']
+```
+
+Those operators are applicable to the following types :
+* [[number|Built-in types#number]] : Access the digit at the given index
+* [[function|Built-in types#function]] : Access the sub-function with the given number of parameters
+* [[object|User defined types]] : Access the sub-element associated with de given key/index
 
 # Search operators
 
@@ -190,8 +204,8 @@ Search operators are used to search a sub-element of a value.
 
 | Operator | Description | Override |
 |----------|-------------|----------|
-| `in` |  | Yes |
-| `!in`, `not in` |  | No |
+| `in` | Search element in value | Yes |
+| `!in`, `not in` | Search element not in value | No |
 
 # Match operators
 
