@@ -240,6 +240,8 @@ Example :
 /es/ !~ 'test'  // give false
 ```
 
+> **Note** : those operators are also applicable to the type [[string|Built-in types#string]]. In this case, the right operand is [[cast|Type casting]] to a [[regex|Built-in types#regex]] and the same operator is used with `self` as right operand.
+
 # Conditional operator
 
 | Operator | Description | Override |
