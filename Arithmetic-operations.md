@@ -177,7 +177,7 @@ Example :
 
 # Subscript operators
 
-Subscript operators are used to access a sub-element of a value. Sub-elements can be accessed for reading or for writing. A different behaviour can be defined in both cases.
+Subscript operators are used to access a sub-element of a value. Sub-elements can be accessed for reading or for writing. A different behaviour can be defined in both cases. They can also be overridden to apply the same behaviour to [[user defined types|User defined types]].
 
 | Operator | Description | Override |
 |----------|-------------|----------|
@@ -200,12 +200,30 @@ Those operators are applicable to the following types :
 
 # Search operators
 
-Search operators are used to search a sub-element of a value. 
+Search operators are used to search a sub-element of a value. This operator is mean to be used with [[conditional structures|Control structures]] and his behaviour can change depending on the kind of structure. To use this operator outside of a [[conditional structures|Control structures]], it must be used as a function. The `in` operator can also be overridden to search over a [[user defined types|User defined types]].
 
 | Operator | Description | Override |
 |----------|-------------|----------|
 | `in` | Search element in value | Yes |
 | `!in`, `not in` | Search element not in value | No |
+
+If the `in` operator is used in a `for` structure, it will return an [[iterator|User defined types#iterator]] on each sub-element of the value. Each sub-element will be moved to the left part of the expression one after the other on each loop turn. The `!in` or `not in` operator can not be used in a `for` structure. 
+
+If the `in` operator is used in a `if` or a `while` structure, it will return a [[boolean|User defined types#boolean]] indicating whether the sub-element was found or not in the value. The `!in` or `not in` operator will invert the result of the `in` operator.
+
+Example : 
+```mint
+if 10 in 0..5 {
+    // will never be executed
+}
+
+for i in 0..5 {
+    // i give 0 on the first turn, then 1, 2, 3, 4 and 5
+}
+
+(0..5).in(10)  // give false
+(0..5).in()    // give (0, 1, 2, 3, 4, 5)
+```
 
 # Match operators
 
