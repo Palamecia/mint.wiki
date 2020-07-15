@@ -184,11 +184,12 @@ Subscript operators are used to access a sub-element of a value. Sub-elements ca
 | `[]` | Access sub-element for reading | Yes |
 | `[]=` | Access sub-element for writing | Yes |
 
-> **Note** : the `[]=` operator will be used instead of the `[]` operator in an expression like `value[key] = 5`.
+> **Note** : the `[]=` operator will be used instead of the `[]` operator in an expression like `value[key] = item`.
 
 Example : 
 ```mint
 a = ['a', 'b', 'c']
+
 a[1]        // give 'b'
 a[1] = 'z'  // a give now ['a', 'z', 'c']
 ```
