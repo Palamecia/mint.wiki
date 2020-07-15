@@ -227,10 +227,18 @@ for i in 0..5 {
 
 # Match operators
 
+Match operators are commonly used to test a [[regex|Built-in types#regex]] over an expression. They can also be overridden to apply the same behaviour to [[user defined types|User defined types]].
+
 | Operator | Description | Override |
 |----------|-------------|----------|
-| `=~` |  | Yes |
-| `!~` |  | Yes |
+| `=~` | At least one match - `true` if at least one match was found in the right operand | Yes |
+| `!~` | Dose not match - `false` if at least one match was found in the right operand | Yes |
+
+Example : 
+```mint
+/es/ =~ 'test'  // give true
+/es/ !~ 'test'  // give false
+```
 
 # Conditional operator
 
