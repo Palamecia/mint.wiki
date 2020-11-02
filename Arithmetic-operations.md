@@ -245,14 +245,46 @@ Example :
 
 # Conditional operator
 
+The conditional operator evaluates an expression, returning one value if that expression give `true`, and a different one if the expression give `false`.
+
 | Operator | Description | Override |
 |----------|-------------|----------|
-| `?:` |  | No |
+| `?:` | Evaluate an expression and give on result on `true` or the other on `false` | No |
+
+Example : 
+```mint
+defined a ? a : 0 // give the value of a if a is defined; otherwise give 0
+```
 
 # Meta operators
 
+Meta operators are used to get meta informations on values. 
+
 | Operator | Description | Override |
 |----------|-------------|----------|
-| `defined` |  | No |
-| `typeof` |  | No |
-| `membersof` |  | No |
+| `defined` | Defined variable - `true` if the variable is fully defined | No |
+| `typeof` | Provide the type of the value | No |
+| `membersof` | Provide the list of members of the value | No |
+
+The `defined` operator compare the value to `none` to check if the variable is defined. It can also check a full path to a member variable with only one expression.
+
+Example :
+```mint
+defined foo.bar.member // equivalent to : not (foo is none) and not (foo.bar is none) and not (foo.bar.member is none)
+```
+
+The `typeof` operator provides the type of the value as a [[string|Built-in types#string]].
+
+Example :
+```mint
+typeof 0           // give 'number'
+typeof ''          // give 'string'
+typeof System.File // give 'System.File'
+```
+
+The `membersof` operator provides he list of members of the value as an [[array|Built-in types#array]] of [[strings|Built-in types#string]].
+
+Example :
+```mint
+typeof ()          // give [':=', 'each', 'isEmpty', 'next', 'value']
+```
