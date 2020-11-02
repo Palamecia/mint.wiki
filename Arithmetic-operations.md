@@ -270,7 +270,8 @@ The `defined` operator compare the value to `none` to check if the variable is d
 
 Example :
 ```mint
-defined foo.bar.member // equivalent to : not (foo is none) and not (foo.bar is none) and not (foo.bar.member is none)
+defined foo.bar.member // equivalent to :
+                       // not (foo is none) and not (foo.bar is none) and not (foo.bar.member is none)
 ```
 
 The `typeof` operator provides the type of the value as a [[string|Built-in types#string]].
@@ -282,9 +283,9 @@ typeof ''          // give 'string'
 typeof System.File // give 'System.File'
 ```
 
-The `membersof` operator provides he list of members of the value as an [[array|Built-in types#array]] of [[strings|Built-in types#string]].
+The `membersof` operator provides the list of members of the value as an [[array|Built-in types#array]] of [[strings|Built-in types#string]].
 
 Example :
 ```mint
-typeof ()          // give [':=', 'each', 'isEmpty', 'next', 'value']
+typeof ()  // give [':=', 'each', 'isEmpty', 'next', 'value']
 ```
