@@ -25,6 +25,14 @@ The following table show the available cast mechanisms :
 | **libobject** | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |   |
 
 # Cast from none
+
+* **boolean** : create a boolean initialized to `false`
+* **string** : create an empty string
+* **regex** : create an empty regex
+* **array** : create an empty array
+* **hash** : create an empty hash
+* **iterator** : create an empty iterator
+
 # Cast from null
 # Cast from boolean
 # Cast from number
