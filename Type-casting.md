@@ -10,19 +10,19 @@ The following table show the available cast mechanisms :
 
 |  _from / to_  | none | null | boolean | number | string | regex | array | hash | iterator | package | function | library | libobject |
 |---------------|------|------|---------|--------|--------|-------|-------|------|----------|---------|----------|---------|-----------|
-| **none**      |   |   | &check; |   | &check; | &check; | &check; | &check; | &check; | ? | ? | ? | ? |
-| **null**      |   |   | ? | ? | &check; | ? | ? | ? | ? | ? | ? | ? | ? |
-| **boolean**   |   |   |   | ? | &check; | ? | ? | ? | ? | ? | ? | ? | ? |
-| **number**    |   |   | ? |   | &check; | ? | ? | ? | ? | ? | ? | ? | ? |
-| **string**    |   |   | ? | ? |   | ? | ? | ? | ? | ? | ? | ? | ? |
-| **regex**     |   |   | ? | ? | &check; |   | ? | ? | ? | ? | ? | ? | ? |
-| **array**     |   |   | ? | ? | &check; | ? |   | ? | ? | ? | ? | ? | ? |
-| **hash**      |   |   | ? | ? | &check; | ? | ? |   | ? | ? | ? | ? | ? |
-| **iterator**  |   |   | ? | ? | &check; | ? | ? | ? |   | ? | ? | ? | ? |
-| **package**   |   |   | ? | ? | ? | ? | ? | ? | ? |   | ? | ? | ? |
-| **function**  |   |   | ? | ? | ? | ? | ? | ? | ? | ? |   | ? | ? |
-| **library**   |   |   | ? | ? | ? | ? | ? | ? | ? | ? | ? |   | ? |
-| **libobject** |   |   | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |   |
+| **none**      |      |      | &check; |        | &check; | &check; | &check; | &check; | &check; | ? | ? | ? | ? |
+| **null**      |      |      | &check; |        | &check; | &check; | &check; | &check; | &check; | ? | ? | ? | ? |
+| **boolean**   |      |      |         | &check; | &check; | &check; | &check; | &check; | &check; | ? | ? | ? | ? |
+| **number**    |      |      | &check; |        | &check; | &check; | &check; | &check; | &check; | ? | ? | ? | ? |
+| **string**    |      |      | &check; | &check; |       | &check; | &check; | &check; | &check; | ? | ? | ? | ? |
+| **regex**     |      |      | ? | ? | &check; |   | ? | ? | ? | ? | ? | ? | ? |
+| **array**     |      |      | ? | ? | &check; | ? |   | ? | ? | ? | ? | ? | ? |
+| **hash**      |      |      | ? | ? | &check; | ? | ? |   | ? | ? | ? | ? | ? |
+| **iterator**  |      |      | ? | ? | &check; | ? | ? | ? |   | ? | ? | ? | ? |
+| **package**   |      |      | ? | ? | ? | ? | ? | ? | ? |   | ? | ? | ? |
+| **function**  |      |      | ? | ? | ? | ? | ? | ? | ? | ? |   | ? | ? |
+| **library**   |      |      | ? | ? | ? | ? | ? | ? | ? | ? | ? |   | ? |
+| **libobject** |      |      | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |   |
 
 # Cast from none
 
