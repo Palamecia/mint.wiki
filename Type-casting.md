@@ -54,8 +54,8 @@ The following table show the available cast mechanisms :
 # Cast from number
 
 * **boolean** : create a boolean initialized to `false` on `0` or `true` for other values
-* **string** : create a string initialized to the shortest representation of the number
-* **regex** : create a regex matching to the shortest representation of the number
+* **string** : create a string initialized to the decimal representation of the number
+* **regex** : create a regex matching to the decimal representation of the number
 * **array** : create an array containing the value
 * **hash** : create an hash containing the value mapped to `none`
 * **iterator** : create an iterator on the value
