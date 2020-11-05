@@ -15,10 +15,10 @@ The following table show the available cast mechanisms :
 | **boolean**   |      |      |         | &check; | &check; | &check; | &check; | &check; | &check; | ? | ? | ? | ? |
 | **number**    |      |      | &check; |        | &check; | &check; | &check; | &check; | &check; | ? | ? | ? | ? |
 | **string**    |      |      | &check; | &check; |       | &check; | &check; | &check; | &check; | ? | ? | ? | ? |
-| **regex**     |      |      | ? | ? | &check; |   | ? | ? | ? | ? | ? | ? | ? |
-| **array**     |      |      | ? | ? | &check; | ? |   | ? | ? | ? | ? | ? | ? |
-| **hash**      |      |      | ? | ? | &check; | ? | ? |   | ? | ? | ? | ? | ? |
-| **iterator**  |      |      | ? | ? | &check; | ? | ? | ? |   | ? | ? | ? | ? |
+| **regex**     |      |      | &check; |        | &check; |      | &check; | &check; | &check; | ? | ? | ? | ? |
+| **array**     |      |      | &check; |        | &check; | &check; |    | &check; | &check; | ? | ? | ? | ? |
+| **hash**      |      |      | &check; |        | &check; | ?    | &check; |    | &check;  | ? | ? | ? | ? |
+| **iterator**  |      |      | &check; | &check; | &check; | &check; | &check; | &check; |   | ? | ? | ? | ? |
 | **package**   |      |      | ? | ? | ? | ? | ? | ? | ? |   | ? | ? | ? |
 | **function**  |      |      | ? | ? | ? | ? | ? | ? | ? | ? |   | ? | ? |
 | **library**   |      |      | ? | ? | ? | ? | ? | ? | ? | ? | ? |   | ? |
@@ -34,13 +34,74 @@ The following table show the available cast mechanisms :
 * **iterator** : create an empty iterator
 
 # Cast from null
+
+* **boolean** : create a boolean initialized to `false`
+* **string** : create a string initialized to `'(null)'`
+* **regex** : create a regex initialized to `/(null)/`
+* **array** : create an array containing one `null` element
+* **hash** : create an hash containing one `null` element mapped to `none`
+* **iterator** : create an iterator on the value
+
 # Cast from boolean
+
+* **number** : create a number initialized to `0` on `false` or `1` on `true`
+* **string** : create a string initialized  to `'false'` on `false` or `'true'` on `true`
+* **regex** : create a regex initialized  to `/false/` on `false` or `/true/` on `true`
+* **array** : create an array containing the value
+* **hash** : create an hash containing the value mapped to `none`
+* **iterator** : create an iterator on the value
+
 # Cast from number
+
+* **boolean** : create a boolean initialized to `false` on `0` or `true` for other values
+* **string** : create a string initialized to the shortest representation of the number
+* **regex** : create a regex matching to the shortest representation of the number
+* **array** : create an array containing the value
+* **hash** : create an hash containing the value mapped to `none`
+* **iterator** : create an iterator on the value
+
 # Cast from string
+
+* **boolean** : create a boolean initialized to `true`
+* **number** : create a number initialized to the constant in the string; an error occur if the string is not a number constant
+* **regex** : create a regex matching the string's pattern
+* **array** : create an array containing the value
+* **hash** : create an hash containing the value mapped to `none`
+* **iterator** : create an iterator on each character contained in the value
+
 # Cast from regex
+
+* **boolean** : create a boolean initialized to `true`
+* **string** : create a string containing the pattern
+* **array** : create an array containing the value
+* **hash** : create an hash containing the value mapped to `none`
+* **iterator** : create an iterator on the value
+
 # Cast from array
+
+* **boolean** : create a boolean initialized to `true`
+* **string** : create a string initialized to the string representation of each element separated with `', '` between `'['` and `']'`
+* **regex** : create a regex matching the string representation's pattern
+* **hash** : create an hash containing each index of the value mapped to the element
+* **iterator** : create an iterator on each element of the value
+
 # Cast from hash
+
+* **boolean** : create a boolean initialized to `true`
+* **string** : create a string initialized to the string representation of each element separated with `', '` between `'{'` and `'}'`; key and values are separated with `' : '`
+* **regex** : create a regex matching the string representation's pattern
+* **array** : create an array containing each key of the value
+* **iterator** : create an iterator on each element of the value
+
 # Cast from iterator
+
+* **boolean** : casts the next element to boolean
+* **number** : casts the next element to number
+* **string** : casts the next element to string
+* **regex** : casts the next element to regex
+* **array** : create an array containing each next elements
+* **hash** : create an hash containing each next elements mapped to `none`
+
 # Cast from package
 # Cast from function
 # Cast from library
