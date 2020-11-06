@@ -91,7 +91,7 @@ The following table show the available cast mechanisms :
 * **string** : create a string initialized to the string representation of each element separated with `', '` between `'{'` and `'}'`; key and values are separated with `' : '`
 * **regex** : create a regex matching the string representation's pattern
 * **array** : create an array containing each key of the value
-* **iterator** : create an iterator on each element of the value
+* **iterator** : create an iterator of iterators on pairs (key, value) of each element of the value
 
 # Cast from iterator
 
