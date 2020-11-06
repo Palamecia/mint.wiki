@@ -10,19 +10,19 @@ The following table show the available cast mechanisms :
 
 |  _from / to_  | none | null | boolean | number | string | regex | array | hash | iterator | package | function | library | libobject |
 |---------------|------|------|---------|--------|--------|-------|-------|------|----------|---------|----------|---------|-----------|
-| **none**      |      |      | &check; |        | &check; | &check; | &check; | &check; | &check; |  |          |         | ? |
-| **null**      |      |      | &check; |        | &check; | &check; | &check; | &check; | &check; |  |          |         | ? |
-| **boolean**   |      |      |         | &check; | &check; | &check; | &check; | &check; | &check; | |          |         | ? |
-| **number**    |      |      | &check; |        | &check; | &check; | &check; | &check; | &check; |  |          |         | ? |
-| **string**    |      |      | &check; | &check; |       | &check; | &check; | &check; | &check; |   |          |         | ? |
-| **regex**     |      |      | &check; |        | &check; |      | &check; | &check; | &check; |     |          |         | ? |
-| **array**     |      |      | &check; |        | &check; | &check; |    | &check; | &check; |       |          |         | ? |
-| **hash**      |      |      | &check; |        | &check; | ?    | &check; |    | &check;  |         |          |         | ? |
-| **iterator**  |      |      | &check; | &check; | &check; | &check; | &check; | &check; | |         |          |         | ? |
-| **package**   |      |      | &check; |        | &check; | &check; | &check; | &check; | &check; |  |          |         | ? |
-| **function**  |      |      | &check; |        | &check; | &check; | &check; | &check; | &check; |  |          |         | ? |
-| **library**   |      |      | &check; |        | &check; | &check; | &check; | &check; | &check; |  |          |         | ? |
-| **libobject** |      |      | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |   |
+| **none**      |      |      | &check; |        | &check; | &check; | &check; | &check; | &check; |  |          |         |           |
+| **null**      |      |      | &check; |        | &check; | &check; | &check; | &check; | &check; |  |          |         |           |
+| **boolean**   |      |      |         | &check; | &check; | &check; | &check; | &check; | &check; | |          |         |           |
+| **number**    |      |      | &check; |        | &check; | &check; | &check; | &check; | &check; |  |          |         |           |
+| **string**    |      |      | &check; | &check; |       | &check; | &check; | &check; | &check; |   |          |         |           |
+| **regex**     |      |      | &check; |        | &check; |      | &check; | &check; | &check; |     |          |         |           |
+| **array**     |      |      | &check; |        | &check; | &check; |    | &check; | &check; |       |          |         |           |
+| **hash**      |      |      | &check; |        | &check; | ?    | &check; |    | &check;  |         |          |         |           |
+| **iterator**  |      |      | &check; | &check; | &check; | &check; | &check; | &check; | |         |          |         |           |
+| **package**   |      |      | &check; |        | &check; | &check; | &check; | &check; | &check; |  |          |         |           |
+| **function**  |      |      | &check; |        | &check; | &check; | &check; | &check; | &check; |  |          |         |           |
+| **library**   |      |      | &check; |        | &check; | &check; | &check; | &check; | &check; |  |          |         |           |
+| **libobject** |      |      | &check; |        | &check; | &check; | &check; | &check; | &check; |  |          |         |           |
 
 # Cast from none
 
@@ -130,3 +130,10 @@ The following table show the available cast mechanisms :
 * **iterator** : create an iterator on the library
 
 # Cast from libobject
+
+* **boolean** : create a boolean initialized to `true`
+* **string** : create a string initialized to the address of the libobject in hexadecimal
+* **regex** : create a regex matching the address of the libobject in hexadecimal
+* **array** : create an array containing the libobject
+* **hash** : create an hash containing the libobject mapped to `none`
+* **iterator** : create an iterator on the libobject
