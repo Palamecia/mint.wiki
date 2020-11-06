@@ -95,7 +95,7 @@ The following table show the available cast mechanisms :
 
 # Cast from iterator
 
-* **boolean** : casts the next element to boolean
+* **boolean** : create a boolean initialized to `false` if the iterator is empty and `true` otherwise
 * **number** : casts the next element to number
 * **string** : casts the next element to string
 * **regex** : casts the next element to regex
