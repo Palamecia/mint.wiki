@@ -10,16 +10,16 @@ The following table show the available cast mechanisms :
 
 |  _from / to_  | none | null | boolean | number | string | regex | array | hash | iterator | package | function | library | libobject |
 |---------------|------|------|---------|--------|--------|-------|-------|------|----------|---------|----------|---------|-----------|
-| **none**      |      |      | &check; |        | &check; | &check; | &check; | &check; | &check; | ? | ? | ? | ? |
-| **null**      |      |      | &check; |        | &check; | &check; | &check; | &check; | &check; | ? | ? | ? | ? |
-| **boolean**   |      |      |         | &check; | &check; | &check; | &check; | &check; | &check; | ? | ? | ? | ? |
-| **number**    |      |      | &check; |        | &check; | &check; | &check; | &check; | &check; | ? | ? | ? | ? |
-| **string**    |      |      | &check; | &check; |       | &check; | &check; | &check; | &check; | ? | ? | ? | ? |
-| **regex**     |      |      | &check; |        | &check; |      | &check; | &check; | &check; | ? | ? | ? | ? |
-| **array**     |      |      | &check; |        | &check; | &check; |    | &check; | &check; | ? | ? | ? | ? |
-| **hash**      |      |      | &check; |        | &check; | ?    | &check; |    | &check;  | ? | ? | ? | ? |
-| **iterator**  |      |      | &check; | &check; | &check; | &check; | &check; | &check; |   | ? | ? | ? | ? |
-| **package**   |      |      | ? | ? | ? | ? | ? | ? | ? |   | ? | ? | ? |
+| **none**      |      |      | &check; |        | &check; | &check; | &check; | &check; | &check; |  | ? | ? | ? |
+| **null**      |      |      | &check; |        | &check; | &check; | &check; | &check; | &check; |  | ? | ? | ? |
+| **boolean**   |      |      |         | &check; | &check; | &check; | &check; | &check; | &check; | | ? | ? | ? |
+| **number**    |      |      | &check; |        | &check; | &check; | &check; | &check; | &check; |  | ? | ? | ? |
+| **string**    |      |      | &check; | &check; |       | &check; | &check; | &check; | &check; |   | ? | ? | ? |
+| **regex**     |      |      | &check; |        | &check; |      | &check; | &check; | &check; |     | ? | ? | ? |
+| **array**     |      |      | &check; |        | &check; | &check; |    | &check; | &check; |       | ? | ? | ? |
+| **hash**      |      |      | &check; |        | &check; | ?    | &check; |    | &check;  |         | ? | ? | ? |
+| **iterator**  |      |      | &check; | &check; | &check; | &check; | &check; | &check; | |         | ? | ? | ? |
+| **package**   |      |      | &check; |        | &check; | &check; | &check; | &check; | &check; |  | ? | ? | ? |
 | **function**  |      |      | ? | ? | ? | ? | ? | ? | ? | ? |   | ? | ? |
 | **library**   |      |      | ? | ? | ? | ? | ? | ? | ? | ? | ? |   | ? |
 | **libobject** |      |      | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |   |
@@ -103,6 +103,14 @@ The following table show the available cast mechanisms :
 * **hash** : create an hash containing each next elements mapped to `none`
 
 # Cast from package
+
+* **boolean** : create a boolean initialized to `true`
+* **string** : create a string initialized to `'(package)'`
+* **regex** : create a regex initialized to `/(package)/`
+* **array** : create an array containing the package
+* **hash** : create an hash containing the package mapped to `none`
+* **iterator** : create an iterator on the package
+
 # Cast from function
 # Cast from library
 # Cast from libobject
