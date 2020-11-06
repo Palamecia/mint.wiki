@@ -19,10 +19,10 @@ The following table show the available cast mechanisms :
 | **array**     |      |      | &check; |        | &check; | &check; |    | &check; | &check; |       |          |         |           |
 | **hash**      |      |      | &check; |        | &check; | ?    | &check; |    | &check;  |         |          |         |           |
 | **iterator**  |      |      | &check; | &check; | &check; | &check; | &check; | &check; | |         |          |         |           |
-| **package**   |      |      | &check; |        | &check; | &check; | &check; | &check; | &check; |  |          |         |           |
-| **function**  |      |      | &check; |        | &check; | &check; | &check; | &check; | &check; |  |          |         |           |
-| **library**   |      |      | &check; |        | &check; | &check; | &check; | &check; | &check; |  |          |         |           |
-| **libobject** |      |      | &check; |        | &check; | &check; | &check; | &check; | &check; |  |          |         |           |
+| **package**   |      |      | &check; |        | &check; | &check; | &check; | ? | &check; |        |          |         |           |
+| **function**  |      |      | &check; |        | &check; | &check; | &check; | ? | &check; |        |          |         |           |
+| **library**   |      |      | &check; |        | &check; | &check; | &check; | ? | &check; |        |          |         |           |
+| **libobject** |      |      | &check; |        | &check; | &check; | &check; | ? | &check; |        |          |         |           |
 
 # Cast from none
 
@@ -81,7 +81,7 @@ The following table show the available cast mechanisms :
 
 * **boolean** : create a boolean initialized to `true`
 * **string** : create a string initialized to the string representation of each element separated with `', '` between `'['` and `']'`
-* **regex** : create a regex matching the string representation's pattern
+* **regex** : create a regex matching the string representation's pattern (invalid object)
 * **hash** : create an hash containing each index of the value mapped to the element
 * **iterator** : create an iterator on each element of the value
 
@@ -108,7 +108,7 @@ The following table show the available cast mechanisms :
 * **string** : create a string initialized to `'(package)'`
 * **regex** : create a regex initialized to `/(package)/`
 * **array** : create an array containing the package
-* **hash** : create an hash containing the package mapped to `none`
+* **hash** : create an hash containing the package mapped to `none` (invalid object)
 * **iterator** : create an iterator on the package
 
 # Cast from function
@@ -117,7 +117,7 @@ The following table show the available cast mechanisms :
 * **string** : create a string initialized to `'(function)'`
 * **regex** : create a regex initialized to `/(function)/`
 * **array** : create an array containing the function
-* **hash** : create an hash containing the function mapped to `none`
+* **hash** : create an hash containing the function mapped to `none` (invalid object)
 * **iterator** : create an iterator on the function
 
 # Cast from library
@@ -126,7 +126,7 @@ The following table show the available cast mechanisms :
 * **string** : create a string initialized to the address of the library in hexadecimal
 * **regex** : create a regex matching the address of the library in hexadecimal
 * **array** : create an array containing the library
-* **hash** : create an hash containing the library mapped to `none`
+* **hash** : create an hash containing the library mapped to `none` (invalid object)
 * **iterator** : create an iterator on the library
 
 # Cast from libobject
@@ -135,5 +135,5 @@ The following table show the available cast mechanisms :
 * **string** : create a string initialized to the address of the libobject in hexadecimal
 * **regex** : create a regex matching the address of the libobject in hexadecimal
 * **array** : create an array containing the libobject
-* **hash** : create an hash containing the libobject mapped to `none`
+* **hash** : create an hash containing the libobject mapped to `none` (invalid object)
 * **iterator** : create an iterator on the libobject
