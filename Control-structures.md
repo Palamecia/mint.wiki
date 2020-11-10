@@ -129,7 +129,7 @@ case 2:
 
 ## The while statement
 
-The while statement allow to reexecute a part of the script while a condition remain true. It is introduced by the `while` keyword followed by an expression. The statement open a bloc of script that is executed while the expression give `true`.
+The while statement allow to re-execute a part of the script while a condition remain true. It is introduced by the `while` keyword followed by an expression. The statement open a bloc of script that is executed while the expression give `true`.
 
 The while statement use the same kinds of expression than the [[if statement|Control structures#The if statement]].
 
@@ -149,6 +149,19 @@ while 5 not in values {
 ```
 
 ## The for statement
+
+The for statement allow to re-execute a part of the script for each elements of an object. It is introduced by the `for` keyword followed by a [[symbol name|Variables]], the `in` operator and an expression. The statement open a bloc of script that is executed for each element found in the object given by the expression on the right of the `in` operator.
+
+The symbol between the `for` keyword and the `in` operator is used to store the current element. Those elements must be provided by an iterator. If the result of the expression is not an iterator, the `in` method of the given object is called to get an iterator.
+
+> **Note** : if the object given by the expression does not overload the in method, the object is [[cast|Type casting]] to [[iterator|Built-in types#iterator]] to iterate over it. If the method exists but the value returned by the method is not an iterator, the result is also [[cast|Type casting]] to [[iterator|Built-in types#iterator]] to iterate over it.
+
+Example :
+```mint
+for i in 0...count {
+    // script to be executed with the new value of i
+}
+```
 
 ## The custom for statement
 
