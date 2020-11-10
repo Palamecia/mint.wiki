@@ -61,6 +61,70 @@ if value > 10 {
 
 ## The switch statement
 
+The switch statement allow to execute a part of the script from different points depending on the result of an expression. It is introduced by the `switch` keyword followed by an expression. The statement open a bloc containing the script and the description of the different entry points.
+
+An entry point is introduced by the `case` keyword followed by a value and finished by the `:` operator. The result of the expression is compared to the value using the `==` [[operator|Arithmetic operations#Comparison operators]]. If the result of the comparison cast to [[boolean|Built-in types#boolean]] is `true`, the execution of the part of script is started from this point.
+
+Example :
+```mint
+switch value {
+case 0:
+    // script to be executed when value == 0
+case 1:
+    // script to be executed when value == 0 or value == 1
+case 2:
+    // script to be executed when value == 0 or value == 1 or value == 2
+}
+```
+
+The `case` keyword can also be followed by the `is` operator. In this case, the result of the expression is compared to the value using the `is` [[operator|Arithmetic operations#Comparison operators]].
+
+Example :
+```mint
+switch value {
+case is none:
+    // script to be executed when value is none
+case is null:
+    // script to be executed when value is none or value is null
+case 0:
+    // script to be executed when value is none or value is null or value == 0
+}
+```
+
+A special entry point can also be introduced by the `default` keyword. This entry point is used when all the previous entry points were passed without entering a part of script.
+
+> **Note** : the default entry point must be the last entry point of the list because no more entry point will be evaluated after it.
+
+Example :
+```mint
+switch value {
+case 0:
+    // script to be executed when value == 0
+case 1:
+    // script to be executed when value == 0 or value == 1
+case 2:
+    // script to be executed when value == 0 or value == 1 or value == 2
+default:
+    // script to be executed in any case
+}
+```
+
+The execution of the part of script can be stopped with the `break` keyword. In this case, the execution will continue with the first instruction after the bloc of the switch statement.
+
+Example :
+```mint
+switch value {
+case 0:
+    // script to be executed when value == 0
+    break
+case 1:
+    // script to be executed when value == 1
+    break
+case 2:
+    // script to be executed when value == 2
+}
+```
+
 # Loop control structures
 
 ## The while statement
