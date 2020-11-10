@@ -183,7 +183,7 @@ for (pos = str.indexOf(c), pos = str.indexOf(c, pos + 1), defined pos) {
 > Example :
 > ```mint
 > for (do = true, do = not obj.isOver(), do) {
->     obj.performe()
+>     obj.perform()
 > }
 > ```
 
@@ -191,7 +191,38 @@ for (pos = str.indexOf(c), pos = str.indexOf(c, pos + 1), defined pos) {
 
 ## The print statement
 
+The print statement allow to send each value returned by a part of script to the standard output. It is introduced by the `print` keyword. The statement open a bloc of script. Each value obtained in this bloc is sent to the standard output.
+
+Example :
+```mint
+print {
+    1 + 1               // print 2 on the standard output
+    func()              // print the result of func() on the standard output
+    for line in lines {
+        line            // print the content of line on the standard output
+    }
+}
+```
+> **Note** : a custom conversion mechanism is used to convert the value to a string printable on the output. To ensure the format of the value, it is recommended to perform the conversion to string explicitly.
+
 ## The parametrized print statement
+
+The parametrized print statement allow to send each value returned by a part of script to a custom output. It is introduced by the `print` keyword followed by a custom output description. The statement open a bloc of script. Each value obtained in this bloc is sent to the custom output.
+
+A custom output description starts with a `(` and ends with a `)` and contains an expression giving the custom output object. If the value returned is a [[number|Built-in types#number]] or a [[string|Built-in types#string]], a minimal file printer is created with the given file descriptor or file path. Otherwise, the `write` method of the object is called with each value to perform the print.
+
+Example :
+```mint
+print (2) {
+    // script to be executed to print data on the error output
+}
+
+print (obj) {
+   'value'  // equivalent to obj.write('value')
+}
+```
+
+> **Note** : the module [[system.terminal]] also provides tools to perform extended print operations on a terminal.
 
 # Exception handling control structures
 
