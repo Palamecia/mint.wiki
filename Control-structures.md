@@ -165,6 +165,28 @@ for i in 0...count {
 
 ## The custom for statement
 
+The custom for statement allow to re-execute a part of the script for each elements of an object that can not be browse with an iterator. It is introduced by the `for` keyword followed by a custom range description. The statement open a bloc of script that is executed for each element found by the custom range.
+
+A custom range description starts with a `(` and ends with a `)`. It contains 3 steps separated with a `,` :
+* The initialization step, executed before the first execution of the loop
+* The update step, executed before each next execution of the loop
+* The end check step, executed after the initialization/update step to check the end of the loop
+
+Example :
+```mint
+for (pos = str.indexOf(c), pos = str.indexOf(c, pos + 1), defined pos) {
+    // script to be executed with the new value of pos
+}
+```
+> **Tips & tricks** : The custom for statement can also be used to reproduce the behaviour of the _do while_ structure of C.
+> 
+> Example :
+> ```mint
+> for (do = true, do = not obj.isOver(), do) {
+>     obj.performe()
+> }
+> ```
+
 # Print control structures
 
 ## The print statement
