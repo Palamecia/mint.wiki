@@ -14,7 +14,7 @@ The if statement can use two kind of expression :
 * a simple expression : in this case, the result of the expression is [[cast|Type casting]] to [[boolean|Built-in types#boolean]]
 * a in expression : in this case, the left part of the expression is passed to the `in` method of the object of the right part and the result is [[cast|Type casting]] to [[boolean|Built-in types#boolean]] 
 
-> **Note** : if the object on the right part of the expression of a in expression does not overload the in operator, the object is [[cast|Type casting]] to [[iterator|Built-in types#iterator]] to use iterator's operator
+> **Note** : if the object on the right part of the expression of a in expression does not overload the in method, the object is [[cast|Type casting]] to [[iterator|Built-in types#iterator]] to use iterator's method implementation
 
 Example :
 ```mint
