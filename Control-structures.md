@@ -1,4 +1,4 @@
-Control structures allow to execute some parts of the script differently depending on some conditions. Mint use four kind of control structures :
+Control structures allow to execute some parts of the script differently depending on some conditions. Mint use 4 kind of control structures :
 * The **conditional** control structures allow to execute some part of a script or another depending on some conditions
 * The **loop** control structures allow to repeat some part of a scrip depending on some conditions
 * The **print** control structures allow to execute some part of a script and send the result to an object
@@ -25,7 +25,6 @@ if value > 10 {
 if 'e' in str {
     // script to be executed when str contains 'e'
 }
-
 
 if 5 not in values {
     // script to be executed when values does not contains 5
