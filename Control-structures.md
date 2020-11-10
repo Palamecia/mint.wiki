@@ -129,7 +129,28 @@ case 2:
 
 ## The while statement
 
+The while statement allow to reexecute a part of the script while a condition remain true. It is introduced by the `while` keyword followed by an expression. The statement open a bloc of script that is executed while the expression give `true`.
+
+The while statement use the same kinds of expression than the [[if statement|Control structures#The if statement]].
+
+Example :
+```mint
+while value > 10 {
+    // script to be executed while value > 10
+}
+
+while 'e' in str {
+    // script to be executed while str contains 'e'
+}
+
+while 5 not in values {
+    // script to be executed while values does not contains 5
+}
+```
+
 ## The for statement
+
+## The custom for statement
 
 # Print control structures
 
