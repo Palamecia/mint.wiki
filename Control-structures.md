@@ -1,8 +1,8 @@
 Control structures allow to execute some parts of the script differently depending on some conditions. Mint use 4 kind of control structures :
-* The **conditional** control structures allow to execute some part of a script or another depending on some conditions
-* The **loop** control structures allow to repeat some part of a scrip depending on some conditions
-* The **print** control structures allow to execute some part of a script and send the result to an object
-* The **exception handling** control structures allow to execute some part of a script to handle errors
+* The [[conditional control structures|Control structures#Conditional control structures]] allow to execute some part of a script or another depending on some conditions
+* The [[loop control structures|Control structures#Loop control structures]] allow to repeat some part of a scrip depending on some conditions
+* The [[print control structures|Control structures#Print control structures]] allow to execute some part of a script and send the result to an object
+* The [[exception handling control structures|Control structures#Exception handling control structures]] allow to execute some part of a script to handle errors
 
 # Conditional control structures
 
@@ -127,6 +127,33 @@ case 2:
 
 # Loop control structures
 
+The loop control structures allow to create a bloc of script that can be re-execute several times depending on some conditions. Each bloc of a loop control structure provides two features :
+
+The execution of the part of script can be stopped with the `break` keyword. In this case, the execution will continue with the first instruction after the bloc of the switch statement.
+
+Example :
+```mint
+for i in values {
+    if i is none {
+        break
+    }
+    // script to be executed with the new value of i while i is not none
+}
+```
+
+The execution of the part of script can go to the next loop statement with the `continue` keyword. In this case, the execution will continue like if the end of the bloc was reached.
+
+Example :
+```mint
+while value != expected {
+    if value < 0 {
+        // fix the value of value
+        continue
+    }
+    // script to be executed while value != expected
+}
+```
+
 ## The while statement
 
 The while statement allow to re-execute a part of the script while a condition remain true. It is introduced by the `while` keyword followed by an expression. The statement open a bloc of script that is executed while the expression give `true`.
@@ -160,6 +187,15 @@ Example :
 ```mint
 for i in 0...count {
     // script to be executed with the new value of i
+}
+```
+
+The for statement can also use several symbols separated with `,`. In this case, a temporary [[iterator|Built-in types#iterator]] will be created with each symbol and the `:=` method will be used to get the element. This behaviour allow to get each sub-elements of an [[iterator|Built-in types#iterator]] element of the object stored in a different symbol. This is useful to iterate over an [[hash|Built-in types#hash]].
+
+Example :
+```mint
+for key, value in dict {
+    // script to be executed with the new values of key and value
 }
 ```
 
