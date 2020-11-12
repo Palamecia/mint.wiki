@@ -11,7 +11,6 @@
 * [[Function definition]]
 * [[User defined types]]
 * [[Work with modules]]
-* [[Exception handling]]
 
 **Library reference**
 * [[Modules]]
