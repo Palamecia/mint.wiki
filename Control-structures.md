@@ -4,6 +4,8 @@ Control structures allow to execute some parts of the script differently dependi
 * The [[print control structures|Control structures#Print control structures]] allow to execute some part of a script and send the result to an object
 * The [[exception handling control structures|Control structures#Exception handling control structures]] allow to execute some part of a script to handle errors
 
+> **Note** : insert a new line before the `{` that start the statement bloc is a syntax error. The block must follow immediately. This prevent some invalid states in the interactive mode.
+
 # Conditional control structures
 
 ## The if statement
@@ -57,7 +59,7 @@ if value > 10 {
 }
 ```
 
-> **Note** : insert a new line between the expression and the `{` or between the `}` and the `elif` or `else` keyword is a syntax error. The block or next statement must follow immediately. This prevent some invalid states in the interactive mode.
+> **Note** : insert a new line between the `}` and the `elif` or `else` keyword is a syntax error. The next statement must follow immediately. This prevent some invalid states in the interactive mode.
 
 ## The switch statement
 
@@ -147,7 +149,7 @@ Example :
 ```mint
 while value != expected {
     if value < 0 {
-        // fix the value of value
+        // script to be executed to fix the value of value
         continue
     }
     // script to be executed while value != expected
@@ -264,4 +266,43 @@ print (obj) {
 
 ## The try statement
 
+The try statement allow to specify a part of the script that will be aborted if an exception is raised. It is introduced by the `try` keyword. The statement open a bloc of script that could raise exceptions.
+
+Example :
+```mint
+try {
+    // script that could raise exceptions
+}
+```
+
+If an exception is raised in a try statement, the execution of the script will continue with the first instruction after the bloc of the statement. Exceptions raised in a [[module loading|Work with modules]] or a [[function call|Built in types#function]] are also handled.
+
+An exception is raised with the `raise` keyword followed by an expression. The expression allow to create an object that will describe the context of the exception.
+
+Example :
+```mint
+try {
+    // ...
+    if error {
+        raise ErrorException(error)
+    }
+    // ...
+}
+```
+
+If an exception is raised outside of a try statement, the context of the exception will be printed on the error output the execution of the script will be stopped like if an error occurred. To print the context of the exception, the `show` method of the context object is called. If the context object does not implement this method, the value of the object is printed instead.
+
 ## The catch statement
+
+The catch statement allow to execute a part of the script if an exception is raised in a try statement. It is introduced by the `catch` keyword followed by a [[symbol name|Variables]]. The statement open a bloc of script that is executed if an exception was raised in the previous try statement. The symbol is used to store the context of the exception.
+
+Example :
+```mint
+try {
+    // script that could raise exceptions
+} catch e {
+    // script to recover a normal state after the e exception
+}
+```
+
+> **Note** : insert a new line between the `}` and the `catch` keyword is a syntax error. The catch statement must follow immediately. This prevent some invalid states in the interactive mode.
