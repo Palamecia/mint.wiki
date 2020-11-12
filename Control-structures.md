@@ -127,9 +127,9 @@ case 2:
 
 # Loop control structures
 
-The loop control structures allow to create a bloc of script that can be re-execute several times depending on some conditions. Each bloc of a loop control structure provides two features :
+The loop control structures allow to create a bloc of script that can be re-executed several times depending on some conditions. Each bloc of a loop control structure provides two features :
 
-The execution of the part of script can be stopped with the `break` keyword. In this case, the execution will continue with the first instruction after the bloc of the switch statement.
+The execution of the part of script can be stopped with the `break` keyword. In this case, the execution will continue with the first instruction after the bloc of the statement.
 
 Example :
 ```mint
