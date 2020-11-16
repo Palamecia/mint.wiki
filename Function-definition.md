@@ -78,7 +78,7 @@ sum = def (a, b) {
 
 > **Note** : the `return` keyword also force the call to return immediately. All instructions of the function after a reached `return` will not be executed.
 
-An [[iterator|Built-in-types#iterator]] can also be generated with the `yield` keyword followed by an expression. The result of the expression is then used as an element of the iterator. When the `yield` keyword is used, the execution is then temporarily passed to the caller to allow it to used the generated value. The execution returns to the function when the next element of the iterator is requested. This is useful when the computation a single element of the result take a lot of time or memory and not all values is needed.
+An [[iterator|Built-in-types#iterator]] can also be generated with the `yield` keyword followed by an expression. The result of the expression is then used as an element of the iterator. When the `yield` keyword is used, the execution is then temporarily passed to the caller to allow it to used the generated value. The execution returns to the function when the next element of the iterator is requested. This is useful when the computation a single element of the result take a lot of time or memory and not all values are needed.
 
 Example :
 ```mint
