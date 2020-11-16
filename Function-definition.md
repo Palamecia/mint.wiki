@@ -65,7 +65,7 @@ If the list of parameters ends with the `...` operator, extra values can be init
 
 # Result
 
-All functions give a result when called. By default, the [[noneBuilt-in-types#none] value is returned when the end of the block is reached. This result can be used by the caller.
+All functions gives a result when called. By default, the [[none|Built-in-types#none] value is returned when the end of the block is reached. This result can be used by the caller.
 
 A custom result value can be used with the `return` keyword followed by an expression. The result of the expression is then used as the result of the function call.
 
