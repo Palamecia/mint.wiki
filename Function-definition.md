@@ -2,7 +2,7 @@ Functions allow to create a reusable and parametrizable part of the script. It i
 * an optional [[capture parameter list|Function definition#Capture parameter list]]
 * an optional [[call parameter list|Function definition#Call parameter list]]
 
-A function always create a block that will be executed when the function is called.
+A function always create a block that will be executed when the function is called. When the function is called, a new [[context|Function definition#Context]] is created and a [[result|Function definition#Result]] is always returned.
 
 > **Note** : a [[symbol name|Variables]] can be added after the `def` keyword to automatically store the function in a global variable.
 > 
@@ -11,6 +11,58 @@ A function always create a block that will be executed when the function is call
 > def func {} // create the global func function
 > ```
 
+# Context
+
+When a [[symbol name|Variables]] is used, a variable is created. This variable is associated with a context. When a function is called, a new context is created. This context is then empty unless a [[capture parameter list|Function definition#Capture parameter list]] is used. This prevent to change the value of a variable of the caller context if a variable with the same name is used in the function.
+
+When the function call is finished, the previous context is restored and the script can continue like if no context change was made.
+
 # Capture parameter list
+
+The capture parameter list allow to store variables of the context where the function is defined in the context of the function. It starts with a `[` and ends with a `]` and contains a list of [[symbol name|Variables]] to capture separated with `,` or the `...` operator to store the whole context.
+
+Example :
+```mint
+a = b = c = 0
+
+def [a, b] {} // the context of the function has the a and b variables
+
+def [...] {}  // the context of the function has the a, b and c variables
+```
+
+> **Note** : the definition context of a function can be different of the caller context. The captured variables come from the definition context and not from the caller context.
+
 # Call parameter list
+
+The call parameter list allow to define variables that must be initialized when the function is called. It starts with a `(` and ends with a `)` and contains a list of [[symbol name|Variables]] to use separated with `,` that can ends with the `...` operator to allow extra parameters initialisation.
+
+Example :
+```mint
+def (a, b) {}       // the a and b variables must be initialized at function call
+
+def (a, b, ...) {}  // the a and b variables must be initialized at function call and other values can be initialized to
+```
+
+A function can store several blocks of script while a different call parameter list is associated with it. A call parameter list is different if the amount of [[symbol names|Variables]] is different and if extra parameters are allowed or not. To add a block of script to a function, the `+` [[operator|Built-in-types#function]] can be used on two functions.
+
+Example :
+```mint
+def (a, b) {} + def (a, b, c) {}  // create a function with two associated blocks
+
+def (a) {} + def (a, ...) {}      // create a function with two associated blocks
+```
+
+A [[symbol names|Variables]] can be followed by the `=` operator to add a default value to the parameter. This allow to call the function without initializing this parameter. For function call, this is like creating a new block of script where the variable is initialized inside the block.
+
+Example :
+```mint
+def (a, b = 0) {} // create a function with virtually two associated blocks
+```
+
+> **Note** : only the last parameters of the list can take a default value. Once a parameter use this mechanism, all the following parameters must use it to.
+
+If the list of parameters ends with the `...` operator, extra values can be initialized at function call. All those extra values are stored in an [[iterator|Built-in-types#iterator]] associated with the `va_args` variable.
+
 # Result
+
+# Call
