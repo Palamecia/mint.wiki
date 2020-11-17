@@ -64,6 +64,13 @@ def (a, b = 0) {} // create a function with virtually two associated blocks
 
 If the list of parameters ends with the `...` operator, extra values can be initialized at function call. All those extra values are stored in an [[iterator|Built-in-types#iterator]] associated with the `va_args` variable.
 
+Example :
+```mint
+def printf(format, ...) {
+    print { format % va_args }
+}
+```
+
 # Result
 
 All functions gives a result when called. By default, the [[none|Built-in-types#none]] value is returned when the end of the block is reached. This result can be used by the caller.
