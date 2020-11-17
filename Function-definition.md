@@ -40,7 +40,8 @@ Example :
 ```mint
 def (a, b) {}       // the a and b variables must be initialized at function call
 
-def (a, b, ...) {}  // the a and b variables must be initialized at function call and other values can be initialized to
+def (a, b, ...) {}  // the a and b variables must be initialized at function call
+                    // and other values can be initialized too
 ```
 
 A function can store several blocks of script while a different call parameter list is associated with it. A call parameter list is different if the amount of [[symbol names|Variables]] is different and if extra parameters are allowed or not. To add a block of script to a function, the `+` [[operator|Built-in-types#function]] can be used on two functions.
