@@ -29,7 +29,7 @@ enum MyEnum {
 
 # Classes
 
-Classes describe a list of member [[symbols|Variables]] that will be associated with each instance of the class. Each member have a [[visibility|User defined types#Members visibility]] and a [[value|User defined types#Members value]]. A class definition is introduced by the `class` keyword followed by name corresponding to the type name. The `:` operator can be optionally added to introduce a list of [[base classes|User defined types#Inheritance]]. The definition open a bloc of members definitions.
+Classes describe a list of member [[symbols|Variables]] that will be associated with each instance of the class. Each member have a [[visibility|User defined types#Members visibility]] and a [[value|User defined types#Members value]]. A class definition is introduced by the `class` keyword followed by a name corresponding to the type name. The `:` operator can be optionally added to introduce a list of [[base classes|User defined types#Inheritance]]. The definition open a bloc of members definitions.
 
 Example :
 ```mint
@@ -38,6 +38,30 @@ class MyClass {
 ```
 
 ## Members visibility
+
+Members visibility modifiers can be added next to [[access modifiers|Variables#access-modifiers]]. They change the accessibility of the member depending on the [[context|Function-definition#context]]. By default, each member can be accessed from anywhere.
+
+The following visibility modifiers can by added on any member :
+
+* `+` (**public**) : the member can be accessed from anywhere. This is the default.
+* `#` (**protected**) : the member can only be accessed from inside the class or from a [[derived class|User defined types#Inheritance]].
+* `-` (**private**) : the member can only be accessed from inside the class.
+* `~` (**package**) : the member can only be accessed from the same [[package|Built-in-types#package]].
+
+Example :
+```mint
+class MyClass {
+    publicMember
+    + otherPublicMember
+    + const constPublicMember
+    # protectedMember
+    - privateMember
+    ~ packageMember
+    - @privateGlobalMember
+}
+```
+
+> **Note** : Members with a global access modifier initialized to [[none|Built-in-types#none]] have a special behaviour. They can be accessed from anywhere regardless to the visibility modifier used until its value is initialized.
 
 ## Members value
 
