@@ -29,4 +29,22 @@ enum MyEnum {
 
 # Classes
 
+Classes describe a list of member [[symbols|Variables]] that will be associated with each instance of the class. Each member have a [[visibility|User defined types#Members visibility]] and a [[value|User defined types#Members value]]. A class definition is introduced by the `class` keyword followed by name corresponding to the type name. The `:` operator can be optionally added to introduce a list of [[base classes|User defined types#Inheritance]]. The definition open a bloc of members definitions.
+
+Example :
+```mint
+class MyClass {
+}
+```
+
+## Members visibility
+
+## Members value
+
+## Constructor and destructor
+
+## Operator overloading
+
+## Inheritance
+
 # Instantiation
