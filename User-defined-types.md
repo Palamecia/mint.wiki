@@ -65,6 +65,27 @@ class MyClass {
 
 ## Members value
 
+Each member of a class have a value. The `=` operator can follow the member name to initialize this value. If no value is given, the [[none|Built-in-types#none]] value is used.
+
+Example :
+```mint
+class MyClass {
+    member1 = 0
+    member2 = 'text'
+    member3 = false
+}
+```
+
+The member definition block has no [[context|Function-definition#context]]. Therefore, no variable or user defined type can be used to initialize a member. The [[null|Built-in-types#null]] value can then be used as a place holder before the initialisation of the member in the [[constructor|User defined types#Constructor and destructor]].
+
+> **Note** : it is recommended to use the [[null|Built-in-types#null]] value for members that will be initialized later like in a [[constructor|User defined types#Constructor and destructor]] or in an update method and the [[none|Built-in-types#none]] value for optional members like callbacks or handlers.
+
+### Values from built-in type
+
+### User defined member types
+
+### Methods
+
 ## Constructor and destructor
 
 ## Operator overloading
