@@ -111,7 +111,7 @@ class MyClass {
 
 Members using the [[function|Built-in-types#function]] type are called methods. Non [[global|Variables#access-modifiers]] methods must have at least one parameter. This first parameter will be used to store the object [[instance|User-defined-types#Instantiation]].
 
-> **Note** : by convention, the first member of a method is named `self`, but any name can be used.
+> **Note** : by convention, the first parameter of a method is named `self`, but any name can be used.
 
 As a [[function|Built-in-types#function]] value can have several associated blocks, the `+=` operator can be used to add a bloc to a function member.
 
