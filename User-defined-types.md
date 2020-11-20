@@ -82,9 +82,56 @@ The member definition block has no [[context|Function-definition#context]]. Ther
 
 ### Values from built-in type
 
+Any [[built-in type|Built-in-types]] can be used as member value. However, as the member definition block has no [[context|Function-definition#context]], some special condition apply to some types.
+
+* The [[array|Built-in-types#array]] and [[hash|Built-in-types#hash]] values can only be empty. Values can be added in the [[constructor|User defined types#Constructor and destructor]]. Members using the [[iterator|Built-in-types#iterator]] type must also be initialized in the [[constructor|User defined types#Constructor and destructor]].
+* Members using the [[package|Built-in-types#package]] type must be initialized in the [[constructor|User defined types#Constructor and destructor]] because no package is accessible in the member definition block.
+* Members using the [[function|Built-in-types#function]] type can not use the [[capture parameter list|Function-definition#Capture-parameter-list]] mechanism. If a capture list must be used, the member must be initialized in the [[constructor|User defined types#Constructor and destructor]]. The [[call parameter list|Function-definition#Call-parameter-list]] can not use [[variables|Variables]] for parameters default value.
+* Members using the [[library|Built-in-types#library]] type can not use [[variables|Variables]] for the library path. Members using the [[libobject|Built-in-types#libobject]] type must be initialized in the [[constructor|User defined types#Constructor and destructor]] because no library is accessible in the member definition block.
+
 ### User defined member types
 
+Classes can also contains other user defined types as [[global|Variables#access-modifiers]] members. Those types can use the [[visibility|User-defined-types#Members visibility]] mechanism and are introduced by the corresponding keyword.
+
+Example :
+```mint
+class MyClass {
+    enum MyEnum {
+    }
+
+    class MyChildClass {
+    }
+
+    - class MyPrivateClass {
+    }
+}
+```
+
 ### Methods
+
+Members using the [[function|Built-in-types#function]] type are called methods. Non [[global|Variables#access-modifiers]] methods must have at least one parameter. This first parameter will be used to store the object [[instance|User-defined-types#Instantiation]].
+
+> **Note** : by convention, the first member of a method is named `self`, but any name can be used.
+
+As a [[function|Built-in-types#function]] value can have several associated blocks, the `+=` operator can be used to add a bloc to a function member.
+
+Example :
+```mint
+class MyClass {
+    method = def (self) {}
+    method += def (self, value) {}
+}
+```
+
+The `def` keyword can also be placed before the member name to create a method. In this case, the method will be automatically created or extended.
+
+Example :
+```mint
+class MyClass {
+    def method(self) {}
+    def method(self, value) {}
+}
+```
 
 ## Constructor and destructor
 
