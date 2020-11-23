@@ -135,6 +135,50 @@ class MyClass {
 
 ## Constructor and destructor
 
+Classes can have two special members `new` and `delete`.
+
+The `new` member is called constructor. When a new [[instance|User defined types#Instantiation]] of the class is created, this member is [[called|Arithmetic-operations#function-call]]. The returned value is then used as the new instance.
+
+The call parameter list of the constructor starts with the instance of the object being created. This instance is only initialized with the values associated to the class members. Additional parameters can follow and must then be passed when the class is [[instantiated|User defined types#Instantiation]].
+
+Example :
+```mint
+class MyClass {
+    def new(self, value) {
+        self.value = value
+        return self
+    }
+
+    - value = null
+}
+```
+
+> **Note** : if the constructor is not defined, the class instantiation gives an object only initialized with the values associated to the class members. 
+
+The `delete` member is called constructor. When an instance is [[destroyed|Introduction#garbage-collector]], this member is [[called|Arithmetic-operations#function-call]]. The returned value is ignored.
+
+The destructor can take only one parameter corresponding to the instance of the object being destroyed. Some final operations can then be processed on the object.
+
+Example :
+```mint
+class MyClass {
+    def new(self) {
+        if MyClass.user is null {
+            MyClass.user = self
+            return self
+        }
+    }
+
+    def delete(self) {
+        if MyClass.user is self {
+            MyClass.user = null
+        }
+    }
+
+    - @user = null
+}
+```
+
 ## Operator overloading
 
 ## Inheritance
