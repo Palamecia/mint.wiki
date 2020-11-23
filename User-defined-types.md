@@ -181,6 +181,21 @@ class MyClass {
 
 ## Operator overloading
 
+Some [[operators|Arithmetic-operations]] can be overloaded by a class. To override the default behaviour of an operator, a special member can be added. Those members are introduced by the `def` keyword followed by the name of the operator to overload. They use a call parameter list with an amount of parameters depending on the overloaded operator.
+
+Example :
+```mint
+def MyClass {
+    def +(self) {}
+    def +(self, value) {}
+
+    def [](self, key) {}
+    def []=(self, key, value) {}
+
+    def ()(self, a, b, c) {}
+}
+```
+
 ## Inheritance
 
 # Instantiation
