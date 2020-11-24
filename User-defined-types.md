@@ -4,6 +4,8 @@ User defined types are custom types that can be described. They allow to describ
 
 Once defined, those types can be used like others [[built-in types|Built in types]].
 
+> **Note** : if a type is defined in a [[control structure|Control-structures]], the type will be effectively defined only if the definition script is executed.
+
 # Enumerations
 
 The enumerations are the most simple type definitions. They only provide a list of [[global constant values|Variables#access-modifiers]]. The definition of an enumeration is introduced by the `enum` keyword followed by a name corresponding to the type name. The definition open a bloc of constants definitions.
