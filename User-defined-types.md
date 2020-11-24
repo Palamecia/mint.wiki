@@ -212,6 +212,8 @@ class MyClass : MyBase, MyOtherBase {
 }
 ```
 
+> **Note** : a class can also extend an [[enumeration|User defined types#Enumerations]] but [[built-in types|Built-in-types]] can not be extended.
+
 Each [[non global|Variables#access-modifiers]] members of the extended classes will then be copied to the new created class with their [[values|User defined types#Members value]] and [[modifiers|User defined types#Members visibility]] except for members already defined in the class.
 
 Example :
