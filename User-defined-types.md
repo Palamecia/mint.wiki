@@ -289,3 +289,62 @@ class MyClass : MyBase, MyOtherBase {
 > }
 
 # Instantiation
+
+A user defined type instance is created with the [[call operator|Arithmetic-operations#function-call]] on the type. The operator gives then an object containing a copy of each [[non global|Variables#access-modifiers]] members of the type initialized by the [[constructor|User defined types#Constructor and destructor]] if any.
+
+The amount of parameters of the operator depends on the [[constructor|User defined types#Constructor and destructor]] but the first parameter must not be passed. If the type dose not have a constructor, the operator take no parameters.
+
+Example :
+```mint
+class MyClass {
+    def new(self, value) {}
+}
+
+my_object = MyClass(5)
+```
+
+> **Note** : the instantiation of an [[enumeration|User defined types#Enumerations]] is meaningless because those type can only have [[global|Variables#access-modifiers]] members.
+
+To access a member of the object, the `.` operator is used. If the member is a [[method|User defined types#Methods]] and the [[call operator|Arithmetic-operations#function-call]] is used on the member, the object will automatically be passed as the first parameter.
+
+Example :
+```mint
+class MyClass {
+    def method(self, value) {}
+    member = 5
+}
+
+my_object = MyClass()
+my_object.member    // gives 5
+my_object.method(5) // call MyClass.method(my_object, 5)
+```
+
+> **Note** : to call a member function without using the object instance as the first parameter, the `(` and `)` operators can be used around the function access.
+> 
+> Example :
+> ```mint
+> (my_object.func)() // call the function with no parameters
+> ```
+
+[[Global|Variables#access-modifiers]] members can be accessed in the same way but they can also be directly accessed from the class.
+
+Example :
+```mint
+class MyClass {
+    @member = 5
+}
+
+my_object = MyClass()
+my_object.member  // gives 5
+MyClass.member    // gives 5
+```
+
+> **Note** : the object instance is not passed to the parameter list when the called method is global.
+
+A user defined type can also be stored in a [[variable|Variables]], this allow to use types as parameters or to create type aliases. To store the type, the type name can be used without the [[call operator|Arithmetic-operations#function-call]].
+
+Example :
+```mint
+@TheClass = MyClass      // TheClass is an alias of MyClass
+create_list(MyClass, 5)  // Call create_list with MyClass as first parameter
+```
