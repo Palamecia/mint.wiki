@@ -198,4 +198,92 @@ def MyClass {
 
 ## Inheritance
 
+After the class name, the `:` operator can be added to insert a base class list. The base class list contains the names of the classes to extend separated by `,`.
+
+Example :
+```mint
+class MyBase {
+}
+
+class MyOtherBase {
+}
+
+class MyClass : MyBase, MyOtherBase {
+}
+```
+
+Each [[non global|Variables#access-modifiers]] members of the extended classes will then be copied to the new created class with their [[values|User defined types#Members value]] and [[modifiers|User defined types#Members visibility]] except for members already defined in the class.
+
+Example :
+```mint
+class MyBase {
+    member1 = 1
+    member2 = 2
+}
+
+class MyClass : MyBase {
+    member1 = 5  // member1 gives 5
+                 // member2 gives 2
+}
+```
+
+> **Note** : when a class extend several classes that contains members in common, those members must be redefined in the new class to resolve them.
+
+Base classes members default value is accessible from derived classes. To access a base class member, the base class name is used followed by the `.` operator and the member name. This behaviour allow to use base classes constructor/destructor, methods implementation and default values.
+
+> **Note** : to use a base class method implementation, the object instance must be explicitly passed as first parameter.
+
+Example :
+```mint
+class MyBase {
+    def new(self) {}
+    def method(self) {}
+
+    # member = false
+}
+
+class MyOtherBase {
+    def new(self) {}
+    def method(self) {}
+
+    # member = true
+}
+
+class MyClass : MyBase, MyOtherBase {
+    def new(self) {
+        if self = MyBase.new(self) {
+            if self = MyOtherBase.new(self) {
+                self.member = MyBase.member
+                return self
+            }
+        }
+    }
+
+    def method(self) {
+        return MyBase.method(self) + MyOtherBase.method(self)
+    }
+
+    - member = false
+}
+```
+
+> **Note** : base classes methods can also be redefined in the constructor of the derived class. This prevent changing ownership of [[protected|User defined types#Members visibility]] methods that will then not be accessible from base class.
+> 
+> Example :
+> ```mint
+> class MyBase {
+>     # def method(self) {
+>         return false
+>     }
+> }
+> 
+> class MyClass : MyBase {
+>     def new(self) {    
+>         self.method = def (self) {
+>             return true
+>         }
+>         return self
+>     }
+> }
+
 # Instantiation
