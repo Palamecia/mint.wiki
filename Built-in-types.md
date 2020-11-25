@@ -394,7 +394,7 @@ b = ['a', ['b', 'c']]
 c = ['mint', 5, false]
 ```
 
-For an extendible version of this type see [[List]].
+For an extendible version of this type see [[container.list]].
 
 ## array.!=
 `def !=(self, other)`
@@ -556,7 +556,7 @@ b = {'foo' : 1, 'bar' : [2, 3]}
 c = {'foo' : 1, 2 : 'bar'}
 ```
 
-For an extendible version of this type see [[Map]].
+For an extendible version of this type see [[container.map]].
 
 ## hash.!=
 `def !=(self, other)`
