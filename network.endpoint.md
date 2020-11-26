@@ -16,10 +16,10 @@
 
 | Constant | Value | Description |
 |----------|-------|-------------|
-| [io_closed](#Network.EndPoint.IOStatus.io_closed) | `` |  |
-| [io_error](#Network.EndPoint.IOStatus.io_error) | `` |  |
-| [io_success](#Network.EndPoint.IOStatus.io_success) | `` |  |
-| [io_would_block](#Network.EndPoint.IOStatus.io_would_block) | `` |  |
+| [io_closed](#NetworkEndPointIOStatusio_closed) | `2` |  |
+| [io_error](#NetworkEndPointIOStatusio_error) | `3` |  |
+| [io_success](#NetworkEndPointIOStatusio_success) | `0` |  |
+| [io_would_block](#NetworkEndPointIOStatusio_would_block) | `1` |  |
 
 ## Network.EndPoint.Status
 
@@ -27,13 +27,13 @@
 
 | Constant | Value | Description |
 |----------|-------|-------------|
-| [closed](#Network.EndPoint.Status.closed) | `` |  |
-| [connected](#Network.EndPoint.Status.connected) | `` |  |
-| [connecting](#Network.EndPoint.Status.connecting) | `` |  |
-| [disconnected](#Network.EndPoint.Status.disconnected) | `` |  |
-| [error](#Network.EndPoint.Status.error) | `` |  |
-| [listening](#Network.EndPoint.Status.listening) | `` |  |
-| [unknown](#Network.EndPoint.Status.unknown) | `` |  |
+| [closed](#NetworkEndPointStatusclosed) | `5` |  |
+| [connected](#NetworkEndPointStatusconnected) | `3` |  |
+| [connecting](#NetworkEndPointStatusconnecting) | `2` |  |
+| [disconnected](#NetworkEndPointStatusdisconnected) | `1` |  |
+| [error](#NetworkEndPointStatuserror) | `6` |  |
+| [listening](#NetworkEndPointStatuslistening) | `4` |  |
+| [unknown](#NetworkEndPointStatusunknown) | `0` |  |
 
 
 # Classes
@@ -42,91 +42,93 @@
 
 
 
-| Modifiers | Member |
-|-----------|--------|
-|  | [IOStatus](#Network.EndPoint.IOStatus) |
-|  | [Status](#Network.EndPoint.Status) |
-|  | [close](#Network.EndPoint.close) |
-|  | [connect](#Network.EndPoint.connect) |
-|  | [finalizeConnexion](#Network.EndPoint.finalizeConnexion) |
-|  | [getDescriptor](#Network.EndPoint.getDescriptor) |
-|  | [getHandle](#Network.EndPoint.getHandle) |
-|  | [getStatus](#Network.EndPoint.getStatus) |
-|  | [isNonBlocking](#Network.EndPoint.isNonBlocking) |
-|  | [listen](#Network.EndPoint.listen) |
-|  | [new](#Network.EndPoint.new) |
-|  | [read](#Network.EndPoint.read) |
-|  | [setNonBlocking](#Network.EndPoint.setNonBlocking) |
-|  | [setStatus](#Network.EndPoint.setStatus) |
-| `-`  | [status](#Network.EndPoint.status) |
-|  | [write](#Network.EndPoint.write) |
+### Members
+
+| Modifiers | Member | Description |
+|-----------|--------|-------------|
+| `+`  | [IOStatus](#NetworkEndPointIOStatus) |  |
+| `+`  | [Status](#NetworkEndPointStatus) |  |
+| `+`  | [close](#NetworkEndPointclose) |  |
+| `+`  | [connect](#NetworkEndPointconnect) |  |
+| `+`  | [finalizeConnexion](#NetworkEndPointfinalizeConnexion) |  |
+| `+`  | [getDescriptor](#NetworkEndPointgetDescriptor) |  |
+| `+`  | [getHandle](#NetworkEndPointgetHandle) |  |
+| `+`  | [getStatus](#NetworkEndPointgetStatus) |  |
+| `+`  | [isNonBlocking](#NetworkEndPointisNonBlocking) |  |
+| `+`  | [listen](#NetworkEndPointlisten) |  |
+| `+`  | [new](#NetworkEndPointnew) |  |
+| `+`  | [read](#NetworkEndPointread) |  |
+| `+`  | [setNonBlocking](#NetworkEndPointsetNonBlocking) |  |
+| `+`  | [setStatus](#NetworkEndPointsetStatus) |  |
+| `-`  | [status](#NetworkEndPointstatus) |  |
+| `+`  | [write](#NetworkEndPointwrite) |  |
 
 
 # Descriptions
 
 ## Network.EndPoint.IOStatus.io_closed
 
-`none`
+`2`
 
 
 
 ## Network.EndPoint.IOStatus.io_error
 
-`none`
+`3`
 
 
 
 ## Network.EndPoint.IOStatus.io_success
 
-`none`
+`0`
 
 
 
 ## Network.EndPoint.IOStatus.io_would_block
 
-`none`
+`1`
 
 
 
 ## Network.EndPoint.Status.closed
 
-`none`
+`5`
 
 
 
 ## Network.EndPoint.Status.connected
 
-`none`
+`3`
 
 
 
 ## Network.EndPoint.Status.connecting
 
-`none`
+`2`
 
 
 
 ## Network.EndPoint.Status.disconnected
 
-`none`
+`1`
 
 
 
 ## Network.EndPoint.Status.error
 
-`none`
+`6`
 
 
 
 ## Network.EndPoint.Status.listening
 
-`none`
+`4`
 
 
 
 ## Network.EndPoint.Status.unknown
 
-`none`
+`0`
 
 
 

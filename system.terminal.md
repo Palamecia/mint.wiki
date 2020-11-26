@@ -14,47 +14,49 @@
 
 
 
-| Modifiers | Member |
-|-----------|--------|
-|  | [<<](#System.Terminal.<<) |
-|  | [>>](#System.Terminal.>>) |
-|  | [blink](#System.Terminal.blink) |
-|  | [blue](#System.Terminal.blue) |
-|  | [bold](#System.Terminal.bold) |
-|  | [concealed](#System.Terminal.concealed) |
-|  | [crossed](#System.Terminal.crossed) |
-|  | [cyan](#System.Terminal.cyan) |
-|  | [dark](#System.Terminal.dark) |
-| `-` `@`  | [g_lib](#System.Terminal.g_lib) |
-|  | [green](#System.Terminal.green) |
-|  | [grey](#System.Terminal.grey) |
-|  | [italic](#System.Terminal.italic) |
-|  | [magenta](#System.Terminal.magenta) |
-| `~`  | [new](#System.Terminal.new) |
-|  | [onBlue](#System.Terminal.onBlue) |
-|  | [onCyan](#System.Terminal.onCyan) |
-|  | [onGreen](#System.Terminal.onGreen) |
-|  | [onGrey](#System.Terminal.onGrey) |
-|  | [onMagenta](#System.Terminal.onMagenta) |
-|  | [onRed](#System.Terminal.onRed) |
-|  | [onWhite](#System.Terminal.onWhite) |
-|  | [onYellow](#System.Terminal.onYellow) |
-|  | [read](#System.Terminal.read) |
-|  | [readChar](#System.Terminal.readChar) |
-|  | [readLine](#System.Terminal.readLine) |
-|  | [red](#System.Terminal.red) |
-|  | [reset](#System.Terminal.reset) |
-|  | [reverse](#System.Terminal.reverse) |
-|  | [underline](#System.Terminal.underline) |
-|  | [white](#System.Terminal.white) |
-|  | [write](#System.Terminal.write) |
-|  | [yellow](#System.Terminal.yellow) |
+### Members
+
+| Modifiers | Member | Description |
+|-----------|--------|-------------|
+| `+`  | [<<](#SystemTerminal-1) |  |
+| `+`  | [>>](#SystemTerminal-2) |  |
+| `+`  | [blink](#SystemTerminalblink) |  |
+| `+`  | [blue](#SystemTerminalblue) |  |
+| `+`  | [bold](#SystemTerminalbold) |  |
+| `+`  | [concealed](#SystemTerminalconcealed) |  |
+| `+`  | [crossed](#SystemTerminalcrossed) |  |
+| `+`  | [cyan](#SystemTerminalcyan) |  |
+| `+`  | [dark](#SystemTerminaldark) |  |
+| `-` `@`  | [g_lib](#SystemTerminalg_lib) |  |
+| `+`  | [green](#SystemTerminalgreen) |  |
+| `+`  | [grey](#SystemTerminalgrey) |  |
+| `+`  | [italic](#SystemTerminalitalic) |  |
+| `+`  | [magenta](#SystemTerminalmagenta) |  |
+| `~`  | [new](#SystemTerminalnew) |  |
+| `+`  | [onBlue](#SystemTerminalonBlue) |  |
+| `+`  | [onCyan](#SystemTerminalonCyan) |  |
+| `+`  | [onGreen](#SystemTerminalonGreen) |  |
+| `+`  | [onGrey](#SystemTerminalonGrey) |  |
+| `+`  | [onMagenta](#SystemTerminalonMagenta) |  |
+| `+`  | [onRed](#SystemTerminalonRed) |  |
+| `+`  | [onWhite](#SystemTerminalonWhite) |  |
+| `+`  | [onYellow](#SystemTerminalonYellow) |  |
+| `+`  | [read](#SystemTerminalread) |  |
+| `+`  | [readChar](#SystemTerminalreadChar) |  |
+| `+`  | [readLine](#SystemTerminalreadLine) |  |
+| `+`  | [red](#SystemTerminalred) |  |
+| `+`  | [reset](#SystemTerminalreset) |  |
+| `+`  | [reverse](#SystemTerminalreverse) |  |
+| `+`  | [underline](#SystemTerminalunderline) |  |
+| `+`  | [white](#SystemTerminalwhite) |  |
+| `+`  | [write](#SystemTerminalwrite) |  |
+| `+`  | [yellow](#SystemTerminalyellow) |  |
 
 
 # Constants
 
-* [System.stderr](#System.stderr)
-* [System.stdin](#System.stdin)
+* [System.stderr](#Systemstderr)
+* [System.stdin](#Systemstdin)
 
 # Descriptions
 

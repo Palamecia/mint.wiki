@@ -12,8 +12,8 @@
 
 | Constant | Value | Description |
 |----------|-------|-------------|
-| [black](#RedBlackTree.Color.black) | `` |  |
-| [red](#RedBlackTree.Color.red) | `` |  |
+| [black](#RedBlackTreeColorblack) | `1` |  |
+| [red](#RedBlackTreeColorred) | `0` |  |
 
 
 # Classes
@@ -22,64 +22,68 @@
 
 
 
-| Modifiers | Member |
-|-----------|--------|
-|  | [Color](#RedBlackTree.Color) |
-|  | [Node](#RedBlackTree.Node) |
-|  | [each](#RedBlackTree.each) |
-|  | [find](#RedBlackTree.find) |
-|  | [insert](#RedBlackTree.insert) |
-|  | [isEmpty](#RedBlackTree.isEmpty) |
-|  | [remove](#RedBlackTree.remove) |
+### Members
+
+| Modifiers | Member | Description |
+|-----------|--------|-------------|
+| `+`  | [Color](#RedBlackTreeColor) |  |
+| `+`  | [Node](#RedBlackTreeNode) |  |
+| `+`  | [each](#RedBlackTreeeach) |  |
+| `+`  | [find](#RedBlackTreefind) |  |
+| `+`  | [insert](#RedBlackTreeinsert) |  |
+| `+`  | [isEmpty](#RedBlackTreeisEmpty) |  |
+| `+`  | [remove](#RedBlackTreeremove) |  |
 
 ## RedBlackTree.Node
 
 
 
-| Modifiers | Member |
-|-----------|--------|
-|  | [deleteCase1](#RedBlackTree.Node.deleteCase1) |
-|  | [deleteCase2](#RedBlackTree.Node.deleteCase2) |
-|  | [deleteCase3](#RedBlackTree.Node.deleteCase3) |
-|  | [deleteCase4](#RedBlackTree.Node.deleteCase4) |
-|  | [deleteCase5](#RedBlackTree.Node.deleteCase5) |
-|  | [deleteCase6](#RedBlackTree.Node.deleteCase6) |
-|  | [deleteOneChild](#RedBlackTree.Node.deleteOneChild) |
-|  | [each](#RedBlackTree.Node.each) |
-|  | [find](#RedBlackTree.Node.find) |
-|  | [getGrandParent](#RedBlackTree.Node.getGrandParent) |
-|  | [getKey](#RedBlackTree.Node.getKey) |
-|  | [getParent](#RedBlackTree.Node.getParent) |
-|  | [getSibling](#RedBlackTree.Node.getSibling) |
-|  | [getUncle](#RedBlackTree.Node.getUncle) |
-|  | [insert](#RedBlackTree.Node.insert) |
-|  | [insertCase1](#RedBlackTree.Node.insertCase1) |
-|  | [insertCase2](#RedBlackTree.Node.insertCase2) |
-|  | [insertCase3](#RedBlackTree.Node.insertCase3) |
-|  | [insertCase4](#RedBlackTree.Node.insertCase4) |
-|  | [insertCase4Step2](#RedBlackTree.Node.insertCase4Step2) |
-|  | [insertRecurse](#RedBlackTree.Node.insertRecurse) |
-|  | [insertRepairTree](#RedBlackTree.Node.insertRepairTree) |
-| `-`  | [key](#RedBlackTree.Node.key) |
-|  | [new](#RedBlackTree.Node.new) |
-| `-`  | [parent](#RedBlackTree.Node.parent) |
-|  | [replaceChild](#RedBlackTree.Node.replaceChild) |
-| `-`  | [right](#RedBlackTree.Node.right) |
-|  | [rotateLeft](#RedBlackTree.Node.rotateLeft) |
-|  | [rotateRight](#RedBlackTree.Node.rotateRight) |
+### Members
+
+| Modifiers | Member | Description |
+|-----------|--------|-------------|
+| `-`  | [deleteCase1](#RedBlackTreeNodedeleteCase1) |  |
+| `-`  | [deleteCase2](#RedBlackTreeNodedeleteCase2) |  |
+| `-`  | [deleteCase3](#RedBlackTreeNodedeleteCase3) |  |
+| `-`  | [deleteCase4](#RedBlackTreeNodedeleteCase4) |  |
+| `-`  | [deleteCase5](#RedBlackTreeNodedeleteCase5) |  |
+| `-`  | [deleteCase6](#RedBlackTreeNodedeleteCase6) |  |
+| `+`  | [deleteOneChild](#RedBlackTreeNodedeleteOneChild) |  |
+| `+`  | [each](#RedBlackTreeNodeeach) |  |
+| `+`  | [find](#RedBlackTreeNodefind) |  |
+| `+`  | [getGrandParent](#RedBlackTreeNodegetGrandParent) |  |
+| `+`  | [getKey](#RedBlackTreeNodegetKey) |  |
+| `+`  | [getParent](#RedBlackTreeNodegetParent) |  |
+| `+`  | [getSibling](#RedBlackTreeNodegetSibling) |  |
+| `+`  | [getUncle](#RedBlackTreeNodegetUncle) |  |
+| `+`  | [insert](#RedBlackTreeNodeinsert) |  |
+| `-`  | [insertCase1](#RedBlackTreeNodeinsertCase1) |  |
+| `-`  | [insertCase2](#RedBlackTreeNodeinsertCase2) |  |
+| `-`  | [insertCase3](#RedBlackTreeNodeinsertCase3) |  |
+| `-`  | [insertCase4](#RedBlackTreeNodeinsertCase4) |  |
+| `-`  | [insertCase4Step2](#RedBlackTreeNodeinsertCase4Step2) |  |
+| `-`  | [insertRecurse](#RedBlackTreeNodeinsertRecurse) |  |
+| `-`  | [insertRepairTree](#RedBlackTreeNodeinsertRepairTree) |  |
+| `-`  | [key](#RedBlackTreeNodekey) |  |
+| `+`  | [new](#RedBlackTreeNodenew) |  |
+| `-`  | [parent](#RedBlackTreeNodeparent) |  |
+| `+`  | [replaceChild](#RedBlackTreeNodereplaceChild) |  |
+| `-`  | [right](#RedBlackTreeNoderight) |  |
+| `+`  | [rotateLeft](#RedBlackTreeNoderotateLeft) |  |
+| `+`  | [rotateRight](#RedBlackTreeNoderotateRight) |  |
 
 
 # Descriptions
 
 ## RedBlackTree.Color.black
 
-`none`
+`1`
 
 
 
 ## RedBlackTree.Color.red
 
-`none`
+`0`
 
 
 

@@ -10,7 +10,7 @@
 
 # Functions
 
-* [GarbageCollector.collect](#GarbageCollector.collect)
+* [GarbageCollector.collect](#GarbageCollectorcollect)
 
 # Descriptions
 

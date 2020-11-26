@@ -14,9 +14,15 @@
 
 
 
-| Modifiers | Member |
-|-----------|--------|
-|  | [new](#Network.Http.new) |
+### Inherits
+
+* [[Network.Protocol|network.protocol#NetworkProtocol]]
+
+### Members
+
+| Modifiers | Member | Description |
+|-----------|--------|-------------|
+| `+`  | [new](#NetworkHttpnew) |  |
 
 
 # Descriptions

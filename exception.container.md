@@ -10,34 +10,52 @@
 
 
 
-| Modifiers | Member |
-|-----------|--------|
-|  | [getKey](#InvalidKey.getKey) |
-| `-`  | [key](#InvalidKey.key) |
-|  | [new](#InvalidKey.new) |
-|  | [show](#InvalidKey.show) |
+### Inherits
+
+* [[Exception|exception.exception#Exception]]
+
+### Members
+
+| Modifiers | Member | Description |
+|-----------|--------|-------------|
+| `+`  | [getKey](#InvalidKeygetKey) |  |
+| `-`  | [key](#InvalidKeykey) |  |
+| `+`  | [new](#InvalidKeynew) |  |
+| `+`  | [show](#InvalidKeyshow) |  |
 
 ## NoItem
 
 
 
-| Modifiers | Member |
-|-----------|--------|
-| `-`  | [action](#NoItem.action) |
-|  | [getAction](#NoItem.getAction) |
-|  | [new](#NoItem.new) |
-|  | [show](#NoItem.show) |
+### Inherits
+
+* [[Exception|exception.exception#Exception]]
+
+### Members
+
+| Modifiers | Member | Description |
+|-----------|--------|-------------|
+| `-`  | [action](#NoItemaction) |  |
+| `+`  | [getAction](#NoItemgetAction) |  |
+| `+`  | [new](#NoItemnew) |  |
+| `+`  | [show](#NoItemshow) |  |
 
 ## OutOfRange
 
 
 
-| Modifiers | Member |
-|-----------|--------|
-|  | [getIndex](#OutOfRange.getIndex) |
-| `-`  | [index](#OutOfRange.index) |
-|  | [new](#OutOfRange.new) |
-|  | [show](#OutOfRange.show) |
+### Inherits
+
+* [[Exception|exception.exception#Exception]]
+
+### Members
+
+| Modifiers | Member | Description |
+|-----------|--------|-------------|
+| `+`  | [getIndex](#OutOfRangegetIndex) |  |
+| `-`  | [index](#OutOfRangeindex) |  |
+| `+`  | [new](#OutOfRangenew) |  |
+| `+`  | [show](#OutOfRangeshow) |  |
 
 
 # Descriptions

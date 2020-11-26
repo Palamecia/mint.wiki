@@ -14,18 +14,20 @@
 
 
 
-| Modifiers | Member |
-|-----------|--------|
-|  | [delete](#Event.Pipe.delete) |
-| `-`  | [event_handle_write](#Event.Pipe.event_handle_write) |
-| `-` `@`  | [g_lib](#Event.Pipe.g_lib) |
-|  | [getHandle](#Event.Pipe.getHandle) |
-|  | [getReadHandle](#Event.Pipe.getReadHandle) |
-|  | [getWriteHandle](#Event.Pipe.getWriteHandle) |
-|  | [new](#Event.Pipe.new) |
-|  | [read](#Event.Pipe.read) |
-|  | [wait](#Event.Pipe.wait) |
-|  | [write](#Event.Pipe.write) |
+### Members
+
+| Modifiers | Member | Description |
+|-----------|--------|-------------|
+| `+`  | [delete](#EventPipedelete) |  |
+| `-`  | [event_handle_write](#EventPipeevent_handle_write) |  |
+| `-` `@`  | [g_lib](#EventPipeg_lib) |  |
+| `+`  | [getHandle](#EventPipegetHandle) |  |
+| `+`  | [getReadHandle](#EventPipegetReadHandle) |  |
+| `+`  | [getWriteHandle](#EventPipegetWriteHandle) |  |
+| `+`  | [new](#EventPipenew) |  |
+| `+`  | [read](#EventPiperead) |  |
+| `+`  | [wait](#EventPipewait) |  |
+| `+`  | [write](#EventPipewrite) |  |
 
 
 # Descriptions

@@ -14,41 +14,43 @@
 
 
 
-| Modifiers | Member |
-|-----------|--------|
-|  | [/](#System.Directory./) |
-|  | [absoluteFilePath](#System.Directory.absoluteFilePath) |
-|  | [absolutePath](#System.Directory.absolutePath) |
-|  | [cd](#System.Directory.cd) |
-|  | [cdUp](#System.Directory.cdUp) |
-|  | [contains](#System.Directory.contains) |
-|  | [current](#System.Directory.current) |
-|  | [exists](#System.Directory.exists) |
-|  | [filePath](#System.Directory.filePath) |
-|  | [getFile](#System.Directory.getFile) |
-|  | [getPath](#System.Directory.getPath) |
-|  | [home](#System.Directory.home) |
-|  | [isAbsolute](#System.Directory.isAbsolute) |
-|  | [isReadable](#System.Directory.isReadable) |
-|  | [isRelative](#System.Directory.isRelative) |
-|  | [isRoot](#System.Directory.isRoot) |
-|  | [list](#System.Directory.list) |
-|  | [makeAbsolute](#System.Directory.makeAbsolute) |
-|  | [mkdir](#System.Directory.mkdir) |
-|  | [mkpath](#System.Directory.mkpath) |
-|  | [new](#System.Directory.new) |
-| `-`  | [path](#System.Directory.path) |
-|  | [relativeFilePath](#System.Directory.relativeFilePath) |
-|  | [remove](#System.Directory.remove) |
-|  | [rename](#System.Directory.rename) |
-|  | [rmdir](#System.Directory.rmdir) |
-|  | [rmpath](#System.Directory.rmpath) |
-| `%` `$` `@`  | [separator](#System.Directory.separator) |
+### Members
+
+| Modifiers | Member | Description |
+|-----------|--------|-------------|
+| `+`  | [/](#SystemDirectory-1) |  |
+| `+`  | [absoluteFilePath](#SystemDirectoryabsoluteFilePath) |  |
+| `+`  | [absolutePath](#SystemDirectoryabsolutePath) |  |
+| `+`  | [cd](#SystemDirectorycd) |  |
+| `+`  | [cdUp](#SystemDirectorycdUp) |  |
+| `+`  | [contains](#SystemDirectorycontains) |  |
+| `+` `@`  | [current](#SystemDirectorycurrent) |  |
+| `+`  | [exists](#SystemDirectoryexists) |  |
+| `+`  | [filePath](#SystemDirectoryfilePath) |  |
+| `+`  | [getFile](#SystemDirectorygetFile) |  |
+| `+`  | [getPath](#SystemDirectorygetPath) |  |
+| `+` `@`  | [home](#SystemDirectoryhome) |  |
+| `+`  | [isAbsolute](#SystemDirectoryisAbsolute) |  |
+| `+`  | [isReadable](#SystemDirectoryisReadable) |  |
+| `+`  | [isRelative](#SystemDirectoryisRelative) |  |
+| `+`  | [isRoot](#SystemDirectoryisRoot) |  |
+| `+`  | [list](#SystemDirectorylist) |  |
+| `+`  | [makeAbsolute](#SystemDirectorymakeAbsolute) |  |
+| `+`  | [mkdir](#SystemDirectorymkdir) |  |
+| `+`  | [mkpath](#SystemDirectorymkpath) |  |
+| `+`  | [new](#SystemDirectorynew) |  |
+| `-`  | [path](#SystemDirectorypath) |  |
+| `+`  | [relativeFilePath](#SystemDirectoryrelativeFilePath) |  |
+| `+`  | [remove](#SystemDirectoryremove) |  |
+| `+`  | [rename](#SystemDirectoryrename) |  |
+| `+`  | [rmdir](#SystemDirectoryrmdir) |  |
+| `+`  | [rmpath](#SystemDirectoryrmpath) |  |
+| `+` `@` `const`  | [separator](#SystemDirectoryseparator) |  |
 
 
 # Constants
 
-* [System.Dir](#System.Dir)
+* [System.Dir](#SystemDir)
 
 # Descriptions
 

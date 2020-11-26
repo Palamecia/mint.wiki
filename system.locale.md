@@ -14,12 +14,14 @@
 
 
 
-| Modifiers | Member |
-|-----------|--------|
-|  | [current](#System.Locale.current) |
-| `-` `@`  | [g_lib](#System.Locale.g_lib) |
-|  | [getName](#System.Locale.getName) |
-|  | [new](#System.Locale.new) |
+### Members
+
+| Modifiers | Member | Description |
+|-----------|--------|-------------|
+| `+` `@`  | [current](#SystemLocalecurrent) |  |
+| `-` `@`  | [g_lib](#SystemLocaleg_lib) |  |
+| `+`  | [getName](#SystemLocalegetName) |  |
+| `+`  | [new](#SystemLocalenew) |  |
 
 
 # Descriptions

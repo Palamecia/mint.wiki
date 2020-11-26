@@ -20,7 +20,7 @@
 
 # Functions
 
-* [[GarbageCollector.collect|mint.garbagecollector#GarbageCollector.collect]]
+* [[GarbageCollector.collect|mint.garbagecollector#GarbageCollectorcollect]]
 * [[array|mint.type#array]]
 * [[boolean|mint.type#boolean]]
 * [[eval|mint.lang#eval]]

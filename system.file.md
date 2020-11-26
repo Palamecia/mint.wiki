@@ -16,12 +16,12 @@
 
 | Constant | Value | Description |
 |----------|-------|-------------|
-| [exec_group](#System.File.Permission.exec_group) | `0x0010` |  |
-| [exec_owner](#System.File.Permission.exec_owner) | `0x1000` |  |
-| [read_group](#System.File.Permission.read_group) | `0x0040` |  |
-| [read_owner](#System.File.Permission.read_owner) | `0x4000` |  |
-| [write_other](#System.File.Permission.write_other) | `0x0002` |  |
-| [write_user](#System.File.Permission.write_user) | `0x0200` |  |
+| [exec_group](#SystemFilePermissionexec_group) | `0x0010` |  |
+| [exec_owner](#SystemFilePermissionexec_owner) | `0x1000` |  |
+| [read_group](#SystemFilePermissionread_group) | `0x0040` |  |
+| [read_owner](#SystemFilePermissionread_owner) | `0x4000` |  |
+| [write_other](#SystemFilePermissionwrite_other) | `0x0002` |  |
+| [write_user](#SystemFilePermissionwrite_user) | `0x0200` |  |
 
 
 # Classes
@@ -30,70 +30,72 @@
 
 
 
-| Modifiers | Member |
-|-----------|--------|
-|  | [<<](#System.File.<<) |
-|  | [>>](#System.File.>>) |
-|  | [Permission](#System.File.Permission) |
-|  | [absolutePath](#System.File.absolutePath) |
-|  | [atEnd](#System.File.atEnd) |
-|  | [baseName](#System.File.baseName) |
-|  | [birthTime](#System.File.birthTime) |
-|  | [close](#System.File.close) |
-|  | [completeBaseName](#System.File.completeBaseName) |
-|  | [completeSuffix](#System.File.completeSuffix) |
-|  | [copy](#System.File.copy) |
-|  | [delete](#System.File.delete) |
-|  | [exists](#System.File.exists) |
-|  | [flush](#System.File.flush) |
-| `-` `@`  | [g_lib](#System.File.g_lib) |
-|  | [getCodec](#System.File.getCodec) |
-|  | [getDescriptor](#System.File.getDescriptor) |
-|  | [getDirectory](#System.File.getDirectory) |
-|  | [getGroup](#System.File.getGroup) |
-|  | [getGroupId](#System.File.getGroupId) |
-|  | [getName](#System.File.getName) |
-|  | [getOwner](#System.File.getOwner) |
-|  | [getOwnerId](#System.File.getOwnerId) |
-|  | [getPath](#System.File.getPath) |
-|  | [isAbsolute](#System.File.isAbsolute) |
-|  | [isBundle](#System.File.isBundle) |
-|  | [isDirectory](#System.File.isDirectory) |
-|  | [isExecutable](#System.File.isExecutable) |
-|  | [isFile](#System.File.isFile) |
-|  | [isHidden](#System.File.isHidden) |
-|  | [isOpen](#System.File.isOpen) |
-|  | [isReadable](#System.File.isReadable) |
-|  | [isRelative](#System.File.isRelative) |
-|  | [isRoot](#System.File.isRoot) |
-|  | [isSymlink](#System.File.isSymlink) |
-|  | [isWritable](#System.File.isWritable) |
-|  | [lastModified](#System.File.lastModified) |
-|  | [lastRead](#System.File.lastRead) |
-|  | [link](#System.File.link) |
-|  | [makeAbsolute](#System.File.makeAbsolute) |
-|  | [new](#System.File.new) |
-|  | [open](#System.File.open) |
-| `-`  | [path](#System.File.path) |
-|  | [permission](#System.File.permission) |
-|  | [read](#System.File.read) |
-|  | [readByte](#System.File.readByte) |
-|  | [readChar](#System.File.readChar) |
-|  | [readLine](#System.File.readLine) |
-|  | [readLines](#System.File.readLines) |
-|  | [readWord](#System.File.readWord) |
-|  | [remove](#System.File.remove) |
-|  | [rename](#System.File.rename) |
-|  | [setCodec](#System.File.setCodec) |
-|  | [size](#System.File.size) |
-|  | [suffix](#System.File.suffix) |
-|  | [symlinkTarget](#System.File.symlinkTarget) |
-|  | [write](#System.File.write) |
+### Members
+
+| Modifiers | Member | Description |
+|-----------|--------|-------------|
+| `+`  | [<<](#SystemFile-1) |  |
+| `+`  | [>>](#SystemFile-2) |  |
+| `+`  | [Permission](#SystemFilePermission) |  |
+| `+`  | [absolutePath](#SystemFileabsolutePath) |  |
+| `+`  | [atEnd](#SystemFileatEnd) |  |
+| `+`  | [baseName](#SystemFilebaseName) |  |
+| `+`  | [birthTime](#SystemFilebirthTime) |  |
+| `+`  | [close](#SystemFileclose) |  |
+| `+`  | [completeBaseName](#SystemFilecompleteBaseName) |  |
+| `+`  | [completeSuffix](#SystemFilecompleteSuffix) |  |
+| `+`  | [copy](#SystemFilecopy) |  |
+| `+`  | [delete](#SystemFiledelete) |  |
+| `+`  | [exists](#SystemFileexists) |  |
+| `+`  | [flush](#SystemFileflush) |  |
+| `-` `@`  | [g_lib](#SystemFileg_lib) |  |
+| `+`  | [getCodec](#SystemFilegetCodec) |  |
+| `+`  | [getDescriptor](#SystemFilegetDescriptor) |  |
+| `+`  | [getDirectory](#SystemFilegetDirectory) |  |
+| `+`  | [getGroup](#SystemFilegetGroup) |  |
+| `+`  | [getGroupId](#SystemFilegetGroupId) |  |
+| `+`  | [getName](#SystemFilegetName) |  |
+| `+`  | [getOwner](#SystemFilegetOwner) |  |
+| `+`  | [getOwnerId](#SystemFilegetOwnerId) |  |
+| `+`  | [getPath](#SystemFilegetPath) |  |
+| `+`  | [isAbsolute](#SystemFileisAbsolute) |  |
+| `+`  | [isBundle](#SystemFileisBundle) |  |
+| `+`  | [isDirectory](#SystemFileisDirectory) |  |
+| `+`  | [isExecutable](#SystemFileisExecutable) |  |
+| `+`  | [isFile](#SystemFileisFile) |  |
+| `+`  | [isHidden](#SystemFileisHidden) |  |
+| `+`  | [isOpen](#SystemFileisOpen) |  |
+| `+`  | [isReadable](#SystemFileisReadable) |  |
+| `+`  | [isRelative](#SystemFileisRelative) |  |
+| `+`  | [isRoot](#SystemFileisRoot) |  |
+| `+`  | [isSymlink](#SystemFileisSymlink) |  |
+| `+`  | [isWritable](#SystemFileisWritable) |  |
+| `+`  | [lastModified](#SystemFilelastModified) |  |
+| `+`  | [lastRead](#SystemFilelastRead) |  |
+| `+`  | [link](#SystemFilelink) |  |
+| `+`  | [makeAbsolute](#SystemFilemakeAbsolute) |  |
+| `+`  | [new](#SystemFilenew) |  |
+| `+`  | [open](#SystemFileopen) |  |
+| `-`  | [path](#SystemFilepath) |  |
+| `+`  | [permission](#SystemFilepermission) |  |
+| `+`  | [read](#SystemFileread) |  |
+| `+`  | [readByte](#SystemFilereadByte) |  |
+| `+`  | [readChar](#SystemFilereadChar) |  |
+| `+`  | [readLine](#SystemFilereadLine) |  |
+| `+`  | [readLines](#SystemFilereadLines) |  |
+| `+`  | [readWord](#SystemFilereadWord) |  |
+| `+`  | [remove](#SystemFileremove) |  |
+| `+`  | [rename](#SystemFilerename) |  |
+| `+`  | [setCodec](#SystemFilesetCodec) |  |
+| `+`  | [size](#SystemFilesize) |  |
+| `+`  | [suffix](#SystemFilesuffix) |  |
+| `+`  | [symlinkTarget](#SystemFilesymlinkTarget) |  |
+| `+`  | [write](#SystemFilewrite) |  |
 
 
 # Functions
 
-* [System.open](#System.open)
+* [System.open](#Systemopen)
 
 # Descriptions
 

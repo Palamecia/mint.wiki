@@ -8,6 +8,6 @@
 
 # Classes
 
-* [[Test.Case|test.case#Test.Case]]
-* [[Test.Suite|test.suite#Test.Suite]]
+* [[Test.Case|test.case#TestCase]]
+* [[Test.Suite|test.suite#TestSuite]]
 

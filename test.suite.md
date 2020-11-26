@@ -13,15 +13,17 @@
 ## Test.Suite
 
 
-This singleton schedule tests implemented in classes derived from [[Test.Case|test.case#Test.Case]].
+This singleton schedule tests implemented in classes derived from [[Test.Case|test.case#TestCase]].
 
 
-| Modifiers | Member |
-|-----------|--------|
-| `-` `@`  | [g_instance](#Test.Suite.g_instance) |
-|  | [instance](#Test.Suite.instance) |
-| `~`  | [new](#Test.Suite.new) |
-|  | [run](#Test.Suite.run) |
+### Members
+
+| Modifiers | Member | Description |
+|-----------|--------|-------------|
+| `-` `@`  | [g_instance](#TestSuiteg_instance) |  |
+| `+` `@`  | [instance](#TestSuiteinstance) | Return the global Test.Suite instance.  |
+| `~`  | [new](#TestSuitenew) |  |
+| `+`  | [run](#TestSuiterun) | Run attached Test.Cases.  |
 
 
 # Descriptions
@@ -37,7 +39,7 @@ This singleton schedule tests implemented in classes derived from [[Test.Case|te
 `def ()`
 
 
-Return the global [[Test.Suite|test.suite#Test.Suite]] instance.
+Return the global [[Test.Suite|test.suite#TestSuite]] instance.
 
 
 ## Test.Suite.new
@@ -51,6 +53,6 @@ Return the global [[Test.Suite|test.suite#Test.Suite]] instance.
 `def (self)`
 
 
-Run attached [[Test.Case|test.case#Test.Case]]s.
+Run attached [[Test.Case|test.case#TestCase]]s.
 
 

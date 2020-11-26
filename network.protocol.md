@@ -14,13 +14,15 @@
 
 
 
-| Modifiers | Member |
-|-----------|--------|
-| `-`  | [channel](#Network.Protocol.channel) |
-|  | [connect](#Network.Protocol.connect) |
-|  | [new](#Network.Protocol.new) |
-|  | [readReply](#Network.Protocol.readReply) |
-|  | [sendRequest](#Network.Protocol.sendRequest) |
+### Members
+
+| Modifiers | Member | Description |
+|-----------|--------|-------------|
+| `-`  | [channel](#NetworkProtocolchannel) |  |
+| `+`  | [connect](#NetworkProtocolconnect) |  |
+| `#`  | [new](#NetworkProtocolnew) |  |
+| `#`  | [readReply](#NetworkProtocolreadReply) |  |
+| `#`  | [sendRequest](#NetworkProtocolsendRequest) |  |
 
 
 # Descriptions

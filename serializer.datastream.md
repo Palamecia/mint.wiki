@@ -10,50 +10,52 @@
 
 
 
-| Modifiers | Member |
-|-----------|--------|
-|  | [<<](#DataStream.<<) |
-|  | [>>](#DataStream.>>) |
-|  | [containsBoolean](#DataStream.containsBoolean) |
-|  | [containsInt16](#DataStream.containsInt16) |
-|  | [containsInt32](#DataStream.containsInt32) |
-|  | [containsInt64](#DataStream.containsInt64) |
-|  | [containsInt8](#DataStream.containsInt8) |
-|  | [containsNumber](#DataStream.containsNumber) |
-|  | [containsString](#DataStream.containsString) |
-|  | [containsUInt16](#DataStream.containsUInt16) |
-|  | [containsUInt32](#DataStream.containsUInt32) |
-|  | [containsUInt64](#DataStream.containsUInt64) |
-|  | [containsUInt8](#DataStream.containsUInt8) |
-| `-` `@`  | [g_lib](#DataStream.g_lib) |
-|  | [getBoolean](#DataStream.getBoolean) |
-|  | [getBuffer](#DataStream.getBuffer) |
-|  | [getInt16](#DataStream.getInt16) |
-|  | [getInt32](#DataStream.getInt32) |
-|  | [getInt64](#DataStream.getInt64) |
-|  | [getInt8](#DataStream.getInt8) |
-|  | [getNumber](#DataStream.getNumber) |
-|  | [getString](#DataStream.getString) |
-|  | [getUInt16](#DataStream.getUInt16) |
-|  | [getUInt32](#DataStream.getUInt32) |
-|  | [getUInt64](#DataStream.getUInt64) |
-|  | [getUInt8](#DataStream.getUInt8) |
-|  | [isEmpty](#DataStream.isEmpty) |
-|  | [new](#DataStream.new) |
-|  | [readBoolean](#DataStream.readBoolean) |
-|  | [readInt16](#DataStream.readInt16) |
-|  | [readInt32](#DataStream.readInt32) |
-|  | [readInt64](#DataStream.readInt64) |
-|  | [readInt8](#DataStream.readInt8) |
-|  | [readNumber](#DataStream.readNumber) |
-|  | [readString](#DataStream.readString) |
-|  | [readUInt16](#DataStream.readUInt16) |
-|  | [readUInt32](#DataStream.readUInt32) |
-|  | [readUInt64](#DataStream.readUInt64) |
-|  | [readUInt8](#DataStream.readUInt8) |
-|  | [remove](#DataStream.remove) |
-|  | [size](#DataStream.size) |
-|  | [write](#DataStream.write) |
+### Members
+
+| Modifiers | Member | Description |
+|-----------|--------|-------------|
+| `+`  | [<<](#DataStream-1) |  |
+| `+`  | [>>](#DataStream-2) |  |
+| `+`  | [containsBoolean](#DataStreamcontainsBoolean) |  |
+| `+`  | [containsInt16](#DataStreamcontainsInt16) |  |
+| `+`  | [containsInt32](#DataStreamcontainsInt32) |  |
+| `+`  | [containsInt64](#DataStreamcontainsInt64) |  |
+| `+`  | [containsInt8](#DataStreamcontainsInt8) |  |
+| `+`  | [containsNumber](#DataStreamcontainsNumber) |  |
+| `+`  | [containsString](#DataStreamcontainsString) |  |
+| `+`  | [containsUInt16](#DataStreamcontainsUInt16) |  |
+| `+`  | [containsUInt32](#DataStreamcontainsUInt32) |  |
+| `+`  | [containsUInt64](#DataStreamcontainsUInt64) |  |
+| `+`  | [containsUInt8](#DataStreamcontainsUInt8) |  |
+| `-` `@`  | [g_lib](#DataStreamg_lib) |  |
+| `+`  | [getBoolean](#DataStreamgetBoolean) |  |
+| `+`  | [getBuffer](#DataStreamgetBuffer) |  |
+| `+`  | [getInt16](#DataStreamgetInt16) |  |
+| `+`  | [getInt32](#DataStreamgetInt32) |  |
+| `+`  | [getInt64](#DataStreamgetInt64) |  |
+| `+`  | [getInt8](#DataStreamgetInt8) |  |
+| `+`  | [getNumber](#DataStreamgetNumber) |  |
+| `+`  | [getString](#DataStreamgetString) |  |
+| `+`  | [getUInt16](#DataStreamgetUInt16) |  |
+| `+`  | [getUInt32](#DataStreamgetUInt32) |  |
+| `+`  | [getUInt64](#DataStreamgetUInt64) |  |
+| `+`  | [getUInt8](#DataStreamgetUInt8) |  |
+| `+`  | [isEmpty](#DataStreamisEmpty) |  |
+| `+`  | [new](#DataStreamnew) |  |
+| `+`  | [readBoolean](#DataStreamreadBoolean) |  |
+| `+`  | [readInt16](#DataStreamreadInt16) |  |
+| `+`  | [readInt32](#DataStreamreadInt32) |  |
+| `+`  | [readInt64](#DataStreamreadInt64) |  |
+| `+`  | [readInt8](#DataStreamreadInt8) |  |
+| `+`  | [readNumber](#DataStreamreadNumber) |  |
+| `+`  | [readString](#DataStreamreadString) |  |
+| `+`  | [readUInt16](#DataStreamreadUInt16) |  |
+| `+`  | [readUInt32](#DataStreamreadUInt32) |  |
+| `+`  | [readUInt64](#DataStreamreadUInt64) |  |
+| `+`  | [readUInt8](#DataStreamreadUInt8) |  |
+| `+`  | [remove](#DataStreamremove) |  |
+| `+`  | [size](#DataStreamsize) |  |
+| `+`  | [write](#DataStreamwrite) |  |
 
 
 # Descriptions

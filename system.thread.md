@@ -14,24 +14,26 @@
 
 
 
-| Modifiers | Member |
-|-----------|--------|
-|  | [current](#System.Thread.current) |
-|  | [delete](#System.Thread.delete) |
-| `-` `@`  | [g_lib](#System.Thread.g_lib) |
-|  | [getId](#System.Thread.getId) |
-|  | [isJoinable](#System.Thread.isJoinable) |
-|  | [join](#System.Thread.join) |
-|  | [new](#System.Thread.new) |
-| `-`  | [object](#System.Thread.object) |
-|  | [start](#System.Thread.start) |
-| `-`  | [started](#System.Thread.started) |
+### Members
+
+| Modifiers | Member | Description |
+|-----------|--------|-------------|
+| `+` `@`  | [current](#SystemThreadcurrent) |  |
+| `+`  | [delete](#SystemThreaddelete) |  |
+| `-` `@`  | [g_lib](#SystemThreadg_lib) |  |
+| `+`  | [getId](#SystemThreadgetId) |  |
+| `+`  | [isJoinable](#SystemThreadisJoinable) |  |
+| `+`  | [join](#SystemThreadjoin) |  |
+| `+`  | [new](#SystemThreadnew) |  |
+| `-`  | [object](#SystemThreadobject) |  |
+| `+`  | [start](#SystemThreadstart) |  |
+| `-`  | [started](#SystemThreadstarted) |  |
 
 
 # Functions
 
-* [System.sleep](#System.sleep)
-* [System.wait](#System.wait)
+* [System.sleep](#Systemsleep)
+* [System.wait](#Systemwait)
 
 # Descriptions
 

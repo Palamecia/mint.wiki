@@ -14,14 +14,16 @@
 
 
 
-| Modifiers | Member |
-|-----------|--------|
-|  | [delete](#Event.File.delete) |
-| `-` `@`  | [g_lib](#Event.File.g_lib) |
-|  | [getHandle](#Event.File.getHandle) |
-|  | [new](#Event.File.new) |
-|  | [read](#Event.File.read) |
-|  | [write](#Event.File.write) |
+### Members
+
+| Modifiers | Member | Description |
+|-----------|--------|-------------|
+| `+`  | [delete](#EventFiledelete) |  |
+| `-` `@`  | [g_lib](#EventFileg_lib) |  |
+| `+`  | [getHandle](#EventFilegetHandle) |  |
+| `+`  | [new](#EventFilenew) |  |
+| `+`  | [read](#EventFileread) |  |
+| `+`  | [write](#EventFilewrite) |  |
 
 
 # Descriptions

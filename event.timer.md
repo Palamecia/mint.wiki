@@ -16,7 +16,7 @@
 
 | Constant | Value | Description |
 |----------|-------|-------------|
-| [monotonic](#Event.Timer.ClockType.monotonic) | `0` |  |
+| [monotonic](#EventTimerClockTypemonotonic) | `0` |  |
 
 
 # Classes
@@ -25,12 +25,14 @@
 
 
 
-| Modifiers | Member |
-|-----------|--------|
-|  | [ClockType](#Event.Timer.ClockType) |
-| `-` `@`  | [g_lib](#Event.Timer.g_lib) |
-|  | [getHandle](#Event.Timer.getHandle) |
-|  | [new](#Event.Timer.new) |
+### Members
+
+| Modifiers | Member | Description |
+|-----------|--------|-------------|
+| `+`  | [ClockType](#EventTimerClockType) |  |
+| `-` `@`  | [g_lib](#EventTimerg_lib) |  |
+| `+`  | [getHandle](#EventTimergetHandle) |  |
+| `+`  | [new](#EventTimernew) |  |
 
 
 # Descriptions

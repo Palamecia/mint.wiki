@@ -16,9 +16,9 @@
 
 | Constant | Value | Description |
 |----------|-------|-------------|
-| [accept](#Network.Scheduler.PollEvent.accept) | `0x0004` |  |
-| [close](#Network.Scheduler.PollEvent.close) | `0x0010` |  |
-| [read](#Network.Scheduler.PollEvent.read) | `0x0001` |  |
+| [accept](#NetworkSchedulerPollEventaccept) | `0x0004` |  |
+| [close](#NetworkSchedulerPollEventclose) | `0x0010` |  |
+| [read](#NetworkSchedulerPollEventread) | `0x0001` |  |
 
 
 # Classes
@@ -27,35 +27,39 @@
 
 
 
-| Modifiers | Member |
-|-----------|--------|
-|  | [PollDescriptor](#Network.Scheduler.PollDescriptor) |
-|  | [PollEvent](#Network.Scheduler.PollEvent) |
-| `-`  | [channels](#Network.Scheduler.channels) |
-| `-` `@`  | [g_instance](#Network.Scheduler.g_instance) |
-| `-` `@`  | [g_lib](#Network.Scheduler.g_lib) |
-|  | [instance](#Network.Scheduler.instance) |
-|  | [new](#Network.Scheduler.new) |
-|  | [poll](#Network.Scheduler.poll) |
-|  | [remove](#Network.Scheduler.remove) |
-|  | [startSynchronizationLoop](#Network.Scheduler.startSynchronizationLoop) |
-|  | [stopSynchronizationLoop](#Network.Scheduler.stopSynchronizationLoop) |
-|  | [synchronizationLoop](#Network.Scheduler.synchronizationLoop) |
-|  | [synchronize](#Network.Scheduler.synchronize) |
-| `-`  | [thread](#Network.Scheduler.thread) |
-|  | [watch](#Network.Scheduler.watch) |
+### Members
+
+| Modifiers | Member | Description |
+|-----------|--------|-------------|
+| `+`  | [PollDescriptor](#NetworkSchedulerPollDescriptor) |  |
+| `+`  | [PollEvent](#NetworkSchedulerPollEvent) |  |
+| `-`  | [channels](#NetworkSchedulerchannels) |  |
+| `-` `@`  | [g_instance](#NetworkSchedulerg_instance) |  |
+| `-` `@`  | [g_lib](#NetworkSchedulerg_lib) |  |
+| `+` `@`  | [instance](#NetworkSchedulerinstance) |  |
+| `~`  | [new](#NetworkSchedulernew) |  |
+| `+` `@`  | [poll](#NetworkSchedulerpoll) |  |
+| `+`  | [remove](#NetworkSchedulerremove) |  |
+| `+`  | [startSynchronizationLoop](#NetworkSchedulerstartSynchronizationLoop) |  |
+| `+`  | [stopSynchronizationLoop](#NetworkSchedulerstopSynchronizationLoop) |  |
+| `#`  | [synchronizationLoop](#NetworkSchedulersynchronizationLoop) |  |
+| `+`  | [synchronize](#NetworkSchedulersynchronize) |  |
+| `-`  | [thread](#NetworkSchedulerthread) |  |
+| `+`  | [watch](#NetworkSchedulerwatch) |  |
 
 ## Network.Scheduler.PollDescriptor
 
 
 
-| Modifiers | Member |
-|-----------|--------|
-| `-` `@`  | [g_lib](#Network.Scheduler.PollDescriptor.g_lib) |
-|  | [getEvents](#Network.Scheduler.PollDescriptor.getEvents) |
-|  | [getHandle](#Network.Scheduler.PollDescriptor.getHandle) |
-|  | [new](#Network.Scheduler.PollDescriptor.new) |
-|  | [poll](#Network.Scheduler.PollDescriptor.poll) |
+### Members
+
+| Modifiers | Member | Description |
+|-----------|--------|-------------|
+| `-` `@`  | [g_lib](#NetworkSchedulerPollDescriptorg_lib) |  |
+| `+`  | [getEvents](#NetworkSchedulerPollDescriptorgetEvents) |  |
+| `+`  | [getHandle](#NetworkSchedulerPollDescriptorgetHandle) |  |
+| `+`  | [new](#NetworkSchedulerPollDescriptornew) |  |
+| `+`  | [poll](#NetworkSchedulerPollDescriptorpoll) |  |
 
 
 # Descriptions

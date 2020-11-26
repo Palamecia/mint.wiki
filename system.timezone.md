@@ -14,13 +14,15 @@
 
 
 
-| Modifiers | Member |
-|-----------|--------|
-|  | [current](#System.TimeZone.current) |
-| `-` `@`  | [g_lib](#System.TimeZone.g_lib) |
-|  | [getName](#System.TimeZone.getName) |
-|  | [milliseconds](#System.TimeZone.milliseconds) |
-|  | [new](#System.TimeZone.new) |
+### Members
+
+| Modifiers | Member | Description |
+|-----------|--------|-------------|
+| `+` `@`  | [current](#SystemTimeZonecurrent) |  |
+| `-` `@`  | [g_lib](#SystemTimeZoneg_lib) |  |
+| `+`  | [getName](#SystemTimeZonegetName) |  |
+| `+`  | [milliseconds](#SystemTimeZonemilliseconds) |  |
+| `+`  | [new](#SystemTimeZonenew) |  |
 
 
 # Descriptions

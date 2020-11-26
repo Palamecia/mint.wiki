@@ -10,14 +10,16 @@
 
 
 
-| Modifiers | Member |
-|-----------|--------|
-|  | [isEmpty](#Stack.isEmpty) |
-|  | [new](#Stack.new) |
-|  | [pop](#Stack.pop) |
-|  | [push](#Stack.push) |
-|  | [top](#Stack.top) |
-| `-`  | [values](#Stack.values) |
+### Members
+
+| Modifiers | Member | Description |
+|-----------|--------|-------------|
+| `+`  | [isEmpty](#StackisEmpty) |  |
+| `+`  | [new](#Stacknew) |  |
+| `+`  | [pop](#Stackpop) |  |
+| `+`  | [push](#Stackpush) |  |
+| `+`  | [top](#Stacktop) |  |
+| `-`  | [values](#Stackvalues) |  |
 
 
 # Descriptions

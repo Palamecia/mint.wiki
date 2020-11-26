@@ -14,23 +14,27 @@
 
 
 
-| Modifiers | Member |
-|-----------|--------|
-|  | [PollDescriptor](#Event.Watcher.PollDescriptor) |
-| `-` `@`  | [g_lib](#Event.Watcher.g_lib) |
-|  | [poll](#Event.Watcher.poll) |
-|  | [remove](#Event.Watcher.remove) |
-|  | [watch](#Event.Watcher.watch) |
+### Members
+
+| Modifiers | Member | Description |
+|-----------|--------|-------------|
+| `+`  | [PollDescriptor](#EventWatcherPollDescriptor) |  |
+| `-` `@`  | [g_lib](#EventWatcherg_lib) |  |
+| `+`  | [poll](#EventWatcherpoll) |  |
+| `+`  | [remove](#EventWatcherremove) |  |
+| `+`  | [watch](#EventWatcherwatch) |  |
 
 ## Event.Watcher.PollDescriptor
 
 
 
-| Modifiers | Member |
-|-----------|--------|
-|  | [activated](#Event.Watcher.PollDescriptor.activated) |
-|  | [event](#Event.Watcher.PollDescriptor.event) |
-|  | [new](#Event.Watcher.PollDescriptor.new) |
+### Members
+
+| Modifiers | Member | Description |
+|-----------|--------|-------------|
+| `+`  | [activated](#EventWatcherPollDescriptoractivated) |  |
+| `+`  | [event](#EventWatcherPollDescriptorevent) |  |
+| `+`  | [new](#EventWatcherPollDescriptornew) |  |
 
 
 # Descriptions

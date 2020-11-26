@@ -10,11 +10,13 @@
 
 
 
-| Modifiers | Member |
-|-----------|--------|
-|  | [delete](#LockGuard.delete) |
-| `-`  | [mutex](#LockGuard.mutex) |
-|  | [new](#LockGuard.new) |
+### Members
+
+| Modifiers | Member | Description |
+|-----------|--------|-------------|
+| `+`  | [delete](#LockGuarddelete) |  |
+| `-`  | [mutex](#LockGuardmutex) |  |
+| `+`  | [new](#LockGuardnew) |  |
 
 
 # Descriptions

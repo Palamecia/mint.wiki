@@ -10,18 +10,20 @@
 
 
 
-| Modifiers | Member |
-|-----------|--------|
-|  | [isEmpty](#StringStream.isEmpty) |
-|  | [new](#StringStream.new) |
-|  | [read](#StringStream.read) |
-|  | [readChar](#StringStream.readChar) |
-|  | [readLine](#StringStream.readLine) |
-|  | [readLines](#StringStream.readLines) |
-|  | [readUntil](#StringStream.readUntil) |
-|  | [readWord](#StringStream.readWord) |
-| `-`  | [str](#StringStream.str) |
-|  | [write](#StringStream.write) |
+### Members
+
+| Modifiers | Member | Description |
+|-----------|--------|-------------|
+| `+`  | [isEmpty](#StringStreamisEmpty) |  |
+| `+`  | [new](#StringStreamnew) |  |
+| `+`  | [read](#StringStreamread) |  |
+| `+`  | [readChar](#StringStreamreadChar) |  |
+| `+`  | [readLine](#StringStreamreadLine) |  |
+| `+`  | [readLines](#StringStreamreadLines) |  |
+| `-`  | [readUntil](#StringStreamreadUntil) |  |
+| `+`  | [readWord](#StringStreamreadWord) |  |
+| `-`  | [str](#StringStreamstr) |  |
+| `+`  | [write](#StringStreamwrite) |  |
 
 
 # Descriptions

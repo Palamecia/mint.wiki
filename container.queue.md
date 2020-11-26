@@ -10,14 +10,16 @@
 
 
 
-| Modifiers | Member |
-|-----------|--------|
-|  | [isEmpty](#Queue.isEmpty) |
-|  | [new](#Queue.new) |
-|  | [pop](#Queue.pop) |
-|  | [push](#Queue.push) |
-|  | [top](#Queue.top) |
-| `-`  | [values](#Queue.values) |
+### Members
+
+| Modifiers | Member | Description |
+|-----------|--------|-------------|
+| `+`  | [isEmpty](#QueueisEmpty) |  |
+| `+`  | [new](#Queuenew) |  |
+| `+`  | [pop](#Queuepop) |  |
+| `+`  | [push](#Queuepush) |  |
+| `+`  | [top](#Queuetop) |  |
+| `-`  | [values](#Queuevalues) |  |
 
 
 # Descriptions

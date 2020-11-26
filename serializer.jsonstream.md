@@ -10,34 +10,42 @@
 
 
 
-| Modifiers | Member |
-|-----------|--------|
-|  | [<<](#JsonStream.<<) |
-|  | [InvalidDocument](#JsonStream.InvalidDocument) |
-|  | [escapeString](#JsonStream.escapeString) |
-|  | [isEmpty](#JsonStream.isEmpty) |
-|  | [new](#JsonStream.new) |
-|  | [parseNextElement](#JsonStream.parseNextElement) |
-|  | [parseNextObject](#JsonStream.parseNextObject) |
-|  | [read](#JsonStream.read) |
-|  | [setIndented](#JsonStream.setIndented) |
-|  | [valueToJson](#JsonStream.valueToJson) |
-|  | [write](#JsonStream.write) |
-|  | [writeJson](#JsonStream.writeJson) |
+### Members
+
+| Modifiers | Member | Description |
+|-----------|--------|-------------|
+| `+`  | [<<](#JsonStream-1) |  |
+| `+`  | [InvalidDocument](#JsonStreamInvalidDocument) |  |
+| `+` `@`  | [escapeString](#JsonStreamescapeString) |  |
+| `+`  | [isEmpty](#JsonStreamisEmpty) |  |
+| `+`  | [new](#JsonStreamnew) |  |
+| `-`  | [parseNextElement](#JsonStreamparseNextElement) |  |
+| `-`  | [parseNextObject](#JsonStreamparseNextObject) |  |
+| `+`  | [read](#JsonStreamread) |  |
+| `+`  | [setIndented](#JsonStreamsetIndented) |  |
+| `-`  | [valueToJson](#JsonStreamvalueToJson) |  |
+| `+`  | [write](#JsonStreamwrite) |  |
+| `-`  | [writeJson](#JsonStreamwriteJson) |  |
 
 ## JsonStream.InvalidDocument
 
 
 
-| Modifiers | Member |
-|-----------|--------|
-| `-`  | [error](#JsonStream.InvalidDocument.error) |
-|  | [getColumn](#JsonStream.InvalidDocument.getColumn) |
-|  | [getError](#JsonStream.InvalidDocument.getError) |
-|  | [getRow](#JsonStream.InvalidDocument.getRow) |
-|  | [new](#JsonStream.InvalidDocument.new) |
-| `-`  | [row](#JsonStream.InvalidDocument.row) |
-|  | [show](#JsonStream.InvalidDocument.show) |
+### Inherits
+
+* [[Exception|exception.exception#Exception]]
+
+### Members
+
+| Modifiers | Member | Description |
+|-----------|--------|-------------|
+| `-`  | [error](#JsonStreamInvalidDocumenterror) |  |
+| `+`  | [getColumn](#JsonStreamInvalidDocumentgetColumn) |  |
+| `+`  | [getError](#JsonStreamInvalidDocumentgetError) |  |
+| `+`  | [getRow](#JsonStreamInvalidDocumentgetRow) |  |
+| `+`  | [new](#JsonStreamInvalidDocumentnew) |  |
+| `-`  | [row](#JsonStreamInvalidDocumentrow) |  |
+| `+`  | [show](#JsonStreamInvalidDocumentshow) |  |
 
 
 # Descriptions

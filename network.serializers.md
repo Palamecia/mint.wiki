@@ -8,5 +8,5 @@
 
 # Classes
 
-* [[Network.TextSerializer|network.serializers.text#Network.TextSerializer]]
+* [[Network.TextSerializer|network.serializers.text#NetworkTextSerializer]]
 

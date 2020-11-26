@@ -8,14 +8,14 @@
 
 # Enums
 
-* [[Event.Timer.ClockType|event.timer#Event.Timer.ClockType]]
+* [[Event.Timer.ClockType|event.timer#EventTimerClockType]]
 
 # Classes
 
-* [[Event.Event|event.event#Event.Event]]
-* [[Event.File|event.file#Event.File]]
-* [[Event.Pipe|event.pipe#Event.Pipe]]
-* [[Event.Timer|event.timer#Event.Timer]]
-* [[Event.Watcher|event.watcher#Event.Watcher]]
-* [[Event.Watcher.PollDescriptor|event.watcher#Event.Watcher.PollDescriptor]]
+* [[Event.Event|event.event#EventEvent]]
+* [[Event.File|event.file#EventFile]]
+* [[Event.Pipe|event.pipe#EventPipe]]
+* [[Event.Timer|event.timer#EventTimer]]
+* [[Event.Watcher|event.watcher#EventWatcher]]
+* [[Event.Watcher.PollDescriptor|event.watcher#EventWatcherPollDescriptor]]
 

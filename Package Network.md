@@ -4,22 +4,22 @@
 
 # Enums
 
-* [[Network.EndPoint.IOStatus|network.endpoint#Network.EndPoint.IOStatus]]
-* [[Network.EndPoint.Status|network.endpoint#Network.EndPoint.Status]]
-* [[Network.Scheduler.PollEvent|network.scheduler#Network.Scheduler.PollEvent]]
+* [[Network.EndPoint.IOStatus|network.endpoint#NetworkEndPointIOStatus]]
+* [[Network.EndPoint.Status|network.endpoint#NetworkEndPointStatus]]
+* [[Network.Scheduler.PollEvent|network.scheduler#NetworkSchedulerPollEvent]]
 
 # Classes
 
-* [[Network.Channel|network.channel#Network.Channel]]
-* [[Network.Channel.DataQueue|network.channel#Network.Channel.DataQueue]]
-* [[Network.EndPoint|network.endpoint#Network.EndPoint]]
-* [[Network.Ftp|network.protocols.ftp#Network.Ftp]]
-* [[Network.Http|network.protocols.http#Network.Http]]
-* [[Network.Protocol|network.protocol#Network.Protocol]]
-* [[Network.Scheduler|network.scheduler#Network.Scheduler]]
-* [[Network.Scheduler.PollDescriptor|network.scheduler#Network.Scheduler.PollDescriptor]]
-* [[Network.Serializer|network.serializer#Network.Serializer]]
-* [[Network.TcpIp|network.endpoints.tcpip#Network.TcpIp]]
-* [[Network.TextSerializer|network.serializers.text#Network.TextSerializer]]
-* [[Network.UdpIp|network.endpoints.udpip#Network.UdpIp]]
+* [[Network.Channel|network.channel#NetworkChannel]]
+* [[Network.Channel.DataQueue|network.channel#NetworkChannelDataQueue]]
+* [[Network.EndPoint|network.endpoint#NetworkEndPoint]]
+* [[Network.Ftp|network.protocols.ftp#NetworkFtp]]
+* [[Network.Http|network.protocols.http#NetworkHttp]]
+* [[Network.Protocol|network.protocol#NetworkProtocol]]
+* [[Network.Scheduler|network.scheduler#NetworkScheduler]]
+* [[Network.Scheduler.PollDescriptor|network.scheduler#NetworkSchedulerPollDescriptor]]
+* [[Network.Serializer|network.serializer#NetworkSerializer]]
+* [[Network.TcpIp|network.endpoints.tcpip#NetworkTcpIp]]
+* [[Network.TextSerializer|network.serializers.text#NetworkTextSerializer]]
+* [[Network.UdpIp|network.endpoints.udpip#NetworkUdpIp]]
 

@@ -10,19 +10,21 @@
 
 
 
-| Modifiers | Member |
-|-----------|--------|
-|  | [clear](#Set.clear) |
-|  | [each](#Set.each) |
-|  | [in](#Set.in) |
-|  | [insert](#Set.insert) |
-|  | [isEmpty](#Set.isEmpty) |
-|  | [new](#Set.new) |
-|  | [remove](#Set.remove) |
-| `-`  | [root](#Set.root) |
-|  | [size](#Set.size) |
-|  | [toArray](#Set.toArray) |
-|  | [values](#Set.values) |
+### Members
+
+| Modifiers | Member | Description |
+|-----------|--------|-------------|
+| `+`  | [clear](#Setclear) |  |
+| `+`  | [each](#Seteach) |  |
+| `+`  | [in](#Setin) |  |
+| `+`  | [insert](#Setinsert) |  |
+| `+`  | [isEmpty](#SetisEmpty) |  |
+| `+`  | [new](#Setnew) |  |
+| `+`  | [remove](#Setremove) |  |
+| `-`  | [root](#Setroot) |  |
+| `+`  | [size](#Setsize) |  |
+| `+`  | [toArray](#SettoArray) |  |
+| `+`  | [values](#Setvalues) |  |
 
 
 # Descriptions

@@ -13,9 +13,9 @@
 ## Test.Case
 
 
-[[Test.Case|test.case#Test.Case]] provide a base class to implement test cases. Any member of a class
-derived from [[Test.Case|test.case#Test.Case]] that starts with `'test'` is automatically added to the
-test case. This class also provide methods to test values such as [expectEqual](#Test.Case.expectEqual).
+[[Test.Case|test.case#TestCase]] provide a base class to implement test cases. Any member of a class
+derived from [[Test.Case|test.case#TestCase]] that starts with `'test'` is automatically added to the
+test case. This class also provide methods to test values such as [expectEqual](#TestCaseexpectEqual).
 
 Example :
 ```mint
@@ -29,20 +29,22 @@ class MyTestCase : Test.Case {
 ```
 
 
-| Modifiers | Member |
-|-----------|--------|
-|  | [discover](#Test.Case.discover) |
-|  | [expectDefined](#Test.Case.expectDefined) |
-|  | [expectEqual](#Test.Case.expectEqual) |
-|  | [expectIsNotSame](#Test.Case.expectIsNotSame) |
-|  | [expectIsSame](#Test.Case.expectIsSame) |
-|  | [expectNotDefined](#Test.Case.expectNotDefined) |
-|  | [expectNotEqual](#Test.Case.expectNotEqual) |
-| `-`  | [failuresCount](#Test.Case.failuresCount) |
-| `-`  | [found](#Test.Case.found) |
-|  | [printValue](#Test.Case.printValue) |
-|  | [run](#Test.Case.run) |
-|  | [showSummary](#Test.Case.showSummary) |
+### Members
+
+| Modifiers | Member | Description |
+|-----------|--------|-------------|
+| `~`  | [discover](#TestCasediscover) | Initialize the set of test members to call and return the amount of tests fou... |
+| `+`  | [expectDefined](#TestCaseexpectDefined) | Test for defined `value` . If given value is not defined, the test fail. If `... |
+| `+`  | [expectEqual](#TestCaseexpectEqual) | Test for equality between `expected` and `result` . If given values are not e... |
+| `+`  | [expectIsNotSame](#TestCaseexpectIsNotSame) |  |
+| `+`  | [expectIsSame](#TestCaseexpectIsSame) |  |
+| `+`  | [expectNotDefined](#TestCaseexpectNotDefined) | Test for undefined `value` . If given value is defined, the test fail. If `me... |
+| `+`  | [expectNotEqual](#TestCaseexpectNotEqual) | Test for inequality between `expected` and `result` . If given values are equ... |
+| `-`  | [failuresCount](#TestCasefailuresCount) |  |
+| `-`  | [found](#TestCasefound) |  |
+| `-`  | [printValue](#TestCaseprintValue) |  |
+| `~`  | [run](#TestCaserun) | Run test members. To initialize the set of test members to run, discover must... |
+| `~`  | [showSummary](#TestCaseshowSummary) | Print the summary of failed tests on standard output.  |
 
 
 # Descriptions
@@ -126,8 +128,8 @@ the test fail. If `message` is given, the message is printed on the standard out
 `def (self)`
 
 
-Run test members. To initialize the set of test members to run, [discover](#Test.Case.run.discover) must be
-called first. This member should be called using [[Test.Suite.run|test.suite#Test.Suite.run]].
+Run test members. To initialize the set of test members to run, [discover](#TestCasediscover) must be
+called first. This member should be called using [[Test.Suite.run|test.suite#TestSuiterun]].
 
 
 ## Test.Case.showSummary

@@ -14,26 +14,32 @@
 
 
 
-| Modifiers | Member |
-|-----------|--------|
-|  | [accept](#Network.TcpIp.accept) |
-|  | [close](#Network.TcpIp.close) |
-|  | [connect](#Network.TcpIp.connect) |
-|  | [finalizeConnexion](#Network.TcpIp.finalizeConnexion) |
-| `-` `@`  | [g_lib](#Network.TcpIp.g_lib) |
-|  | [getAddress](#Network.TcpIp.getAddress) |
-|  | [getDescriptor](#Network.TcpIp.getDescriptor) |
-|  | [getHandle](#Network.TcpIp.getHandle) |
-|  | [getPort](#Network.TcpIp.getPort) |
-|  | [isNonBlocking](#Network.TcpIp.isNonBlocking) |
-|  | [listen](#Network.TcpIp.listen) |
-|  | [new](#Network.TcpIp.new) |
-| `-`  | [port](#Network.TcpIp.port) |
-|  | [read](#Network.TcpIp.read) |
-|  | [setNonBlocking](#Network.TcpIp.setNonBlocking) |
-|  | [setSocket](#Network.TcpIp.setSocket) |
-| `-`  | [socket_fd](#Network.TcpIp.socket_fd) |
-|  | [write](#Network.TcpIp.write) |
+### Inherits
+
+* [[Network.EndPoint|network.endpoint#NetworkEndPoint]]
+
+### Members
+
+| Modifiers | Member | Description |
+|-----------|--------|-------------|
+| `+`  | [accept](#NetworkTcpIpaccept) |  |
+| `+`  | [close](#NetworkTcpIpclose) |  |
+| `+`  | [connect](#NetworkTcpIpconnect) |  |
+| `+`  | [finalizeConnexion](#NetworkTcpIpfinalizeConnexion) |  |
+| `-` `@`  | [g_lib](#NetworkTcpIpg_lib) |  |
+| `+`  | [getAddress](#NetworkTcpIpgetAddress) |  |
+| `+`  | [getDescriptor](#NetworkTcpIpgetDescriptor) |  |
+| `+`  | [getHandle](#NetworkTcpIpgetHandle) |  |
+| `+`  | [getPort](#NetworkTcpIpgetPort) |  |
+| `+`  | [isNonBlocking](#NetworkTcpIpisNonBlocking) |  |
+| `+`  | [listen](#NetworkTcpIplisten) |  |
+| `+`  | [new](#NetworkTcpIpnew) |  |
+| `-`  | [port](#NetworkTcpIpport) |  |
+| `+`  | [read](#NetworkTcpIpread) |  |
+| `+`  | [setNonBlocking](#NetworkTcpIpsetNonBlocking) |  |
+| `-`  | [setSocket](#NetworkTcpIpsetSocket) |  |
+| `-`  | [socket_fd](#NetworkTcpIpsocket_fd) |  |
+| `+`  | [write](#NetworkTcpIpwrite) |  |
 
 
 # Descriptions

@@ -10,19 +10,21 @@
 
 
 
-| Modifiers | Member |
-|-----------|--------|
-|  | [<<](#TextStream.<<) |
-|  | [createInternalStream](#TextStream.createInternalStream) |
-|  | [isEmpty](#TextStream.isEmpty) |
-|  | [new](#TextStream.new) |
-|  | [read](#TextStream.read) |
-|  | [readChar](#TextStream.readChar) |
-|  | [readLine](#TextStream.readLine) |
-|  | [readLines](#TextStream.readLines) |
-|  | [readWord](#TextStream.readWord) |
-| `-`  | [stream](#TextStream.stream) |
-|  | [write](#TextStream.write) |
+### Members
+
+| Modifiers | Member | Description |
+|-----------|--------|-------------|
+| `+`  | [<<](#TextStream-1) |  |
+| `-`  | [createInternalStream](#TextStreamcreateInternalStream) |  |
+| `+`  | [isEmpty](#TextStreamisEmpty) |  |
+| `+`  | [new](#TextStreamnew) |  |
+| `+`  | [read](#TextStreamread) |  |
+| `+`  | [readChar](#TextStreamreadChar) |  |
+| `+`  | [readLine](#TextStreamreadLine) |  |
+| `+`  | [readLines](#TextStreamreadLines) |  |
+| `+`  | [readWord](#TextStreamreadWord) |  |
+| `-`  | [stream](#TextStreamstream) |  |
+| `+`  | [write](#TextStreamwrite) |  |
 
 
 # Descriptions

@@ -3,7 +3,7 @@
 
 
 
-The `Test` package provide classes allowing the implementation of unit tests. The main classes are [[Test.Suite|test.suite#Test.Suite]] which schedule implemented tests and [[Test.Case|test.case#Test.Case]] which is a base class for implementing a new set of tests.
+The `Test` package provide classes allowing the implementation of unit tests. The main classes are [[Test.Suite|test.suite#TestSuite]] which schedule implemented tests and [[Test.Case|test.case#TestCase]] which is a base class for implementing a new set of tests.
 
 A test project is composed of a set of tests cases and an entry-point that schedule the tests.
 
@@ -22,6 +22,6 @@ if is_main() {
 
 # Classes
 
-* [[Test.Case|test.case#Test.Case]]
-* [[Test.Suite|test.suite#Test.Suite]]
+* [[Test.Case|test.case#TestCase]]
+* [[Test.Suite|test.suite#TestSuite]]
 

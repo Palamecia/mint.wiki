@@ -14,43 +14,47 @@
 
 
 
-| Modifiers | Member |
-|-----------|--------|
-|  | [DataQueue](#Network.Channel.DataQueue) |
-|  | [close](#Network.Channel.close) |
-|  | [connect](#Network.Channel.connect) |
-| `-`  | [endpoint](#Network.Channel.endpoint) |
-|  | [getDescriptor](#Network.Channel.getDescriptor) |
-|  | [getEvents](#Network.Channel.getEvents) |
-|  | [getHandle](#Network.Channel.getHandle) |
-|  | [getStatus](#Network.Channel.getStatus) |
-|  | [isNonBlocking](#Network.Channel.isNonBlocking) |
-|  | [listen](#Network.Channel.listen) |
-|  | [new](#Network.Channel.new) |
-|  | [notifyClosed](#Network.Channel.notifyClosed) |
-|  | [notifyConnexion](#Network.Channel.notifyConnexion) |
-|  | [notifyError](#Network.Channel.notifyError) |
-|  | [notifyReadable](#Network.Channel.notifyReadable) |
-|  | [notifyWritable](#Network.Channel.notifyWritable) |
-|  | [read](#Network.Channel.read) |
-| `-`  | [reply](#Network.Channel.reply) |
-|  | [setNonBlocking](#Network.Channel.setNonBlocking) |
-|  | [watch](#Network.Channel.watch) |
-|  | [write](#Network.Channel.write) |
+### Members
+
+| Modifiers | Member | Description |
+|-----------|--------|-------------|
+| `+`  | [DataQueue](#NetworkChannelDataQueue) |  |
+| `+`  | [close](#NetworkChannelclose) |  |
+| `+`  | [connect](#NetworkChannelconnect) |  |
+| `-`  | [endpoint](#NetworkChannelendpoint) |  |
+| `+`  | [getDescriptor](#NetworkChannelgetDescriptor) |  |
+| `+`  | [getEvents](#NetworkChannelgetEvents) |  |
+| `+`  | [getHandle](#NetworkChannelgetHandle) |  |
+| `+`  | [getStatus](#NetworkChannelgetStatus) |  |
+| `+`  | [isNonBlocking](#NetworkChannelisNonBlocking) |  |
+| `+`  | [listen](#NetworkChannellisten) |  |
+| `+`  | [new](#NetworkChannelnew) |  |
+| `~`  | [notifyClosed](#NetworkChannelnotifyClosed) |  |
+| `~`  | [notifyConnexion](#NetworkChannelnotifyConnexion) |  |
+| `~`  | [notifyError](#NetworkChannelnotifyError) |  |
+| `~`  | [notifyReadable](#NetworkChannelnotifyReadable) |  |
+| `~`  | [notifyWritable](#NetworkChannelnotifyWritable) |  |
+| `+`  | [read](#NetworkChannelread) |  |
+| `-`  | [reply](#NetworkChannelreply) |  |
+| `+`  | [setNonBlocking](#NetworkChannelsetNonBlocking) |  |
+| `+`  | [watch](#NetworkChannelwatch) |  |
+| `+`  | [write](#NetworkChannelwrite) |  |
 
 ## Network.Channel.DataQueue
 
 
 
-| Modifiers | Member |
-|-----------|--------|
-|  | [new](#Network.Channel.DataQueue.new) |
-|  | [pop](#Network.Channel.DataQueue.pop) |
-|  | [push](#Network.Channel.DataQueue.push) |
-|  | [read](#Network.Channel.DataQueue.read) |
-|  | [remove](#Network.Channel.DataQueue.remove) |
-| `-`  | [serializer](#Network.Channel.DataQueue.serializer) |
-|  | [write](#Network.Channel.DataQueue.write) |
+### Members
+
+| Modifiers | Member | Description |
+|-----------|--------|-------------|
+| `+`  | [new](#NetworkChannelDataQueuenew) |  |
+| `+`  | [pop](#NetworkChannelDataQueuepop) |  |
+| `+`  | [push](#NetworkChannelDataQueuepush) |  |
+| `+`  | [read](#NetworkChannelDataQueueread) |  |
+| `+`  | [remove](#NetworkChannelDataQueueremove) |  |
+| `-`  | [serializer](#NetworkChannelDataQueueserializer) |  |
+| `+`  | [write](#NetworkChannelDataQueuewrite) |  |
 
 
 # Descriptions

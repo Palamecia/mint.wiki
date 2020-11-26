@@ -16,8 +16,8 @@
 
 | Constant | Value | Description |
 |----------|-------|-------------|
-| [normal](#System.Mutex.Type.normal) | `` |  |
-| [recursive](#System.Mutex.Type.recursive) | `` |  |
+| [normal](#SystemMutexTypenormal) | `0` |  |
+| [recursive](#SystemMutexTyperecursive) | `1` |  |
 
 
 # Classes
@@ -26,29 +26,31 @@
 
 
 
-| Modifiers | Member |
-|-----------|--------|
-|  | [Type](#System.Mutex.Type) |
-| `-` `@`  | [g_lib](#System.Mutex.g_lib) |
-|  | [getType](#System.Mutex.getType) |
-|  | [lock](#System.Mutex.lock) |
-|  | [new](#System.Mutex.new) |
-| `-`  | [obj](#System.Mutex.obj) |
-|  | [tryLock](#System.Mutex.tryLock) |
-|  | [unlock](#System.Mutex.unlock) |
+### Members
+
+| Modifiers | Member | Description |
+|-----------|--------|-------------|
+| `+`  | [Type](#SystemMutexType) |  |
+| `-` `@`  | [g_lib](#SystemMutexg_lib) |  |
+| `+`  | [getType](#SystemMutexgetType) |  |
+| `+`  | [lock](#SystemMutexlock) |  |
+| `+`  | [new](#SystemMutexnew) |  |
+| `-`  | [obj](#SystemMutexobj) |  |
+| `+`  | [tryLock](#SystemMutextryLock) |  |
+| `+`  | [unlock](#SystemMutexunlock) |  |
 
 
 # Descriptions
 
 ## System.Mutex.Type.normal
 
-`none`
+`0`
 
 
 
 ## System.Mutex.Type.recursive
 
-`none`
+`1`
 
 
 

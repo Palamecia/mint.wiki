@@ -10,36 +10,40 @@
 
 
 
-| Modifiers | Member |
-|-----------|--------|
-|  | [Item](#LinkedList.Item) |
-|  | [append](#LinkedList.append) |
-|  | [clear](#LinkedList.clear) |
-|  | [contains](#LinkedList.contains) |
-|  | [count](#LinkedList.count) |
-|  | [data](#LinkedList.data) |
-|  | [each](#LinkedList.each) |
-|  | [first](#LinkedList.first) |
-|  | [in](#LinkedList.in) |
-|  | [isEmpty](#LinkedList.isEmpty) |
-|  | [last](#LinkedList.last) |
-|  | [new](#LinkedList.new) |
-|  | [prepend](#LinkedList.prepend) |
-|  | [removeAll](#LinkedList.removeAll) |
-|  | [removeFirst](#LinkedList.removeFirst) |
-|  | [removeLast](#LinkedList.removeLast) |
-|  | [removeOne](#LinkedList.removeOne) |
-| `-`  | [root](#LinkedList.root) |
-|  | [size](#LinkedList.size) |
-|  | [toArray](#LinkedList.toArray) |
+### Members
+
+| Modifiers | Member | Description |
+|-----------|--------|-------------|
+| `+`  | [Item](#LinkedListItem) |  |
+| `+`  | [append](#LinkedListappend) |  |
+| `+`  | [clear](#LinkedListclear) |  |
+| `+`  | [contains](#LinkedListcontains) |  |
+| `+`  | [count](#LinkedListcount) |  |
+| `+`  | [data](#LinkedListdata) |  |
+| `+`  | [each](#LinkedListeach) |  |
+| `+`  | [first](#LinkedListfirst) |  |
+| `+`  | [in](#LinkedListin) |  |
+| `+`  | [isEmpty](#LinkedListisEmpty) |  |
+| `+`  | [last](#LinkedListlast) |  |
+| `+`  | [new](#LinkedListnew) |  |
+| `+`  | [prepend](#LinkedListprepend) |  |
+| `+`  | [removeAll](#LinkedListremoveAll) |  |
+| `+`  | [removeFirst](#LinkedListremoveFirst) |  |
+| `+`  | [removeLast](#LinkedListremoveLast) |  |
+| `+`  | [removeOne](#LinkedListremoveOne) |  |
+| `-`  | [root](#LinkedListroot) |  |
+| `+`  | [size](#LinkedListsize) |  |
+| `+`  | [toArray](#LinkedListtoArray) |  |
 
 ## LinkedList.Item
 
 
 
-| Modifiers | Member |
-|-----------|--------|
-|  | [value](#LinkedList.Item.value) |
+### Members
+
+| Modifiers | Member | Description |
+|-----------|--------|-------------|
+| `+`  | [value](#LinkedListItemvalue) |  |
 
 
 # Descriptions

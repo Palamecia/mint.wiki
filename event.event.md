@@ -14,16 +14,18 @@
 
 
 
-| Modifiers | Member |
-|-----------|--------|
-|  | [clear](#Event.Event.clear) |
-|  | [delete](#Event.Event.delete) |
-| `-` `@`  | [g_lib](#Event.Event.g_lib) |
-|  | [getHandle](#Event.Event.getHandle) |
-|  | [isSet](#Event.Event.isSet) |
-|  | [new](#Event.Event.new) |
-|  | [set](#Event.Event.set) |
-|  | [wait](#Event.Event.wait) |
+### Members
+
+| Modifiers | Member | Description |
+|-----------|--------|-------------|
+| `+`  | [clear](#EventEventclear) |  |
+| `+`  | [delete](#EventEventdelete) |  |
+| `-` `@`  | [g_lib](#EventEventg_lib) |  |
+| `+`  | [getHandle](#EventEventgetHandle) |  |
+| `+`  | [isSet](#EventEventisSet) |  |
+| `+`  | [new](#EventEventnew) |  |
+| `+`  | [set](#EventEventset) |  |
+| `+`  | [wait](#EventEventwait) |  |
 
 
 # Descriptions

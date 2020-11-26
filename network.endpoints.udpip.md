@@ -14,26 +14,32 @@
 
 
 
-| Modifiers | Member |
-|-----------|--------|
-|  | [close](#Network.UdpIp.close) |
-|  | [connect](#Network.UdpIp.connect) |
-|  | [finalizeConnexion](#Network.UdpIp.finalizeConnexion) |
-| `-` `@`  | [g_lib](#Network.UdpIp.g_lib) |
-|  | [getAddress](#Network.UdpIp.getAddress) |
-|  | [getDescriptor](#Network.UdpIp.getDescriptor) |
-|  | [getHandle](#Network.UdpIp.getHandle) |
-|  | [getPort](#Network.UdpIp.getPort) |
-|  | [isNonBlocking](#Network.UdpIp.isNonBlocking) |
-|  | [listen](#Network.UdpIp.listen) |
-|  | [new](#Network.UdpIp.new) |
-|  | [open](#Network.UdpIp.open) |
-| `-`  | [port](#Network.UdpIp.port) |
-|  | [read](#Network.UdpIp.read) |
-|  | [setNonBlocking](#Network.UdpIp.setNonBlocking) |
-|  | [setSocket](#Network.UdpIp.setSocket) |
-| `-`  | [socket_fd](#Network.UdpIp.socket_fd) |
-|  | [write](#Network.UdpIp.write) |
+### Inherits
+
+* [[Network.EndPoint|network.endpoint#NetworkEndPoint]]
+
+### Members
+
+| Modifiers | Member | Description |
+|-----------|--------|-------------|
+| `+`  | [close](#NetworkUdpIpclose) |  |
+| `+`  | [connect](#NetworkUdpIpconnect) |  |
+| `+`  | [finalizeConnexion](#NetworkUdpIpfinalizeConnexion) |  |
+| `-` `@`  | [g_lib](#NetworkUdpIpg_lib) |  |
+| `+`  | [getAddress](#NetworkUdpIpgetAddress) |  |
+| `+`  | [getDescriptor](#NetworkUdpIpgetDescriptor) |  |
+| `+`  | [getHandle](#NetworkUdpIpgetHandle) |  |
+| `+`  | [getPort](#NetworkUdpIpgetPort) |  |
+| `+`  | [isNonBlocking](#NetworkUdpIpisNonBlocking) |  |
+| `+`  | [listen](#NetworkUdpIplisten) |  |
+| `+`  | [new](#NetworkUdpIpnew) |  |
+| `+`  | [open](#NetworkUdpIpopen) |  |
+| `-`  | [port](#NetworkUdpIpport) |  |
+| `+`  | [read](#NetworkUdpIpread) |  |
+| `+`  | [setNonBlocking](#NetworkUdpIpsetNonBlocking) |  |
+| `-`  | [setSocket](#NetworkUdpIpsetSocket) |  |
+| `-`  | [socket_fd](#NetworkUdpIpsocket_fd) |  |
+| `+`  | [write](#NetworkUdpIpwrite) |  |
 
 
 # Descriptions

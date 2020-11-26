@@ -14,8 +14,14 @@
 
 
 
-| Modifiers | Member |
-|-----------|--------|
+### Inherits
+
+* [[Network.Protocol|network.protocol#NetworkProtocol]]
+
+### Members
+
+| Modifiers | Member | Description |
+|-----------|--------|-------------|
 
 
 # Descriptions

@@ -14,41 +14,43 @@
 
 
 
-| Modifiers | Member |
-|-----------|--------|
-| `-`  | [command](#System.Process.command) |
-|  | [current](#System.Process.current) |
-|  | [delete](#System.Process.delete) |
-|  | [exec](#System.Process.exec) |
-|  | [exitCode](#System.Process.exitCode) |
-|  | [exitStatus](#System.Process.exitStatus) |
-| `-`  | [exit_status](#System.Process.exit_status) |
-| `-` `@`  | [g_lib](#System.Process.g_lib) |
-|  | [getArguments](#System.Process.getArguments) |
-|  | [getCommand](#System.Process.getCommand) |
-|  | [getEnvironement](#System.Process.getEnvironement) |
-|  | [getPid](#System.Process.getPid) |
-|  | [getWorkingDirectory](#System.Process.getWorkingDirectory) |
-|  | [isRunning](#System.Process.isRunning) |
-|  | [kill](#System.Process.kill) |
-|  | [list](#System.Process.list) |
-|  | [new](#System.Process.new) |
-| `-`  | [pipes](#System.Process.pipes) |
-|  | [read](#System.Process.read) |
-|  | [readError](#System.Process.readError) |
-|  | [setEnvironement](#System.Process.setEnvironement) |
-|  | [setWorkingDirectory](#System.Process.setWorkingDirectory) |
-|  | [start](#System.Process.start) |
-|  | [treminate](#System.Process.treminate) |
-|  | [wait](#System.Process.wait) |
-| `-`  | [workingDirectory](#System.Process.workingDirectory) |
-|  | [write](#System.Process.write) |
+### Members
+
+| Modifiers | Member | Description |
+|-----------|--------|-------------|
+| `-`  | [command](#SystemProcesscommand) |  |
+| `+` `@`  | [current](#SystemProcesscurrent) |  |
+| `+`  | [delete](#SystemProcessdelete) |  |
+| `+`  | [exec](#SystemProcessexec) |  |
+| `+`  | [exitCode](#SystemProcessexitCode) |  |
+| `+`  | [exitStatus](#SystemProcessexitStatus) |  |
+| `-`  | [exit_status](#SystemProcessexit_status) |  |
+| `-` `@`  | [g_lib](#SystemProcessg_lib) |  |
+| `+`  | [getArguments](#SystemProcessgetArguments) |  |
+| `+`  | [getCommand](#SystemProcessgetCommand) |  |
+| `+`  | [getEnvironement](#SystemProcessgetEnvironement) |  |
+| `+`  | [getPid](#SystemProcessgetPid) |  |
+| `+`  | [getWorkingDirectory](#SystemProcessgetWorkingDirectory) |  |
+| `+`  | [isRunning](#SystemProcessisRunning) |  |
+| `+`  | [kill](#SystemProcesskill) |  |
+| `+` `@`  | [list](#SystemProcesslist) |  |
+| `+`  | [new](#SystemProcessnew) |  |
+| `-`  | [pipes](#SystemProcesspipes) |  |
+| `+`  | [read](#SystemProcessread) |  |
+| `+`  | [readError](#SystemProcessreadError) |  |
+| `+`  | [setEnvironement](#SystemProcesssetEnvironement) |  |
+| `+`  | [setWorkingDirectory](#SystemProcesssetWorkingDirectory) |  |
+| `+`  | [start](#SystemProcessstart) |  |
+| `+`  | [treminate](#SystemProcesstreminate) |  |
+| `+`  | [wait](#SystemProcesswait) |  |
+| `-`  | [workingDirectory](#SystemProcessworkingDirectory) |  |
+| `+`  | [write](#SystemProcesswrite) |  |
 
 
 # Functions
 
-* [System.exec](#System.exec)
-* [System.getpid](#System.getpid)
+* [System.exec](#Systemexec)
+* [System.getpid](#Systemgetpid)
 
 # Descriptions
 

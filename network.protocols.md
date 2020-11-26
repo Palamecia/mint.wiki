@@ -8,6 +8,6 @@
 
 # Classes
 
-* [[Network.Ftp|network.protocols.ftp#Network.Ftp]]
-* [[Network.Http|network.protocols.http#Network.Http]]
+* [[Network.Ftp|network.protocols.ftp#NetworkFtp]]
+* [[Network.Http|network.protocols.http#NetworkHttp]]
 

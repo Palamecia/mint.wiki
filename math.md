@@ -10,8 +10,8 @@
 * [Ln10](#Ln10)
 * [Log2E](#Log2E)
 * [SqrtE](#SqrtE)
-* [Sqrtφ](#Sqrtφ)
-* [φ](#φ)
+* [Sqrtφ](#Sqrt)
+* [φ](#)
 
 # Functions
 

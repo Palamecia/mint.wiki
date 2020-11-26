@@ -14,16 +14,22 @@
 
 
 
-| Modifiers | Member |
-|-----------|--------|
-|  | [appendMessage](#Network.TextSerializer.appendMessage) |
-|  | [containsMessage](#Network.TextSerializer.containsMessage) |
-|  | [new](#Network.TextSerializer.new) |
-|  | [nextMessage](#Network.TextSerializer.nextMessage) |
-|  | [read](#Network.TextSerializer.read) |
-|  | [remove](#Network.TextSerializer.remove) |
-| `-`  | [stream](#Network.TextSerializer.stream) |
-|  | [write](#Network.TextSerializer.write) |
+### Inherits
+
+* [[Network.Serializer|network.serializer#NetworkSerializer]]
+
+### Members
+
+| Modifiers | Member | Description |
+|-----------|--------|-------------|
+| `+`  | [appendMessage](#NetworkTextSerializerappendMessage) |  |
+| `+`  | [containsMessage](#NetworkTextSerializercontainsMessage) |  |
+| `+`  | [new](#NetworkTextSerializernew) |  |
+| `+`  | [nextMessage](#NetworkTextSerializernextMessage) |  |
+| `+`  | [read](#NetworkTextSerializerread) |  |
+| `+`  | [remove](#NetworkTextSerializerremove) |  |
+| `-`  | [stream](#NetworkTextSerializerstream) |  |
+| `+`  | [write](#NetworkTextSerializerwrite) |  |
 
 
 # Descriptions

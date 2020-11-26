@@ -10,14 +10,16 @@
 
 
 
-| Modifiers | Member |
-|-----------|--------|
-|  | [[]](#Map.[]) |
-|  | [[]=](#Map.[]=) |
-|  | [data](#Map.data) |
-|  | [each](#Map.each) |
-|  | [in](#Map.in) |
-|  | [new](#Map.new) |
+### Members
+
+| Modifiers | Member | Description |
+|-----------|--------|-------------|
+| `+`  | [[]](#Map-1) |  |
+| `+`  | [[]=](#Map-2) |  |
+| `+`  | [data](#Mapdata) |  |
+| `+`  | [each](#Mapeach) |  |
+| `+`  | [in](#Mapin) |  |
+| `+`  | [new](#Mapnew) |  |
 
 
 # Descriptions

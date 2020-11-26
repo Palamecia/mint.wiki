@@ -10,10 +10,12 @@
 
 
 
-| Modifiers | Member |
-|-----------|--------|
-|  | [printError](#Exception.printError) |
-|  | [show](#Exception.show) |
+### Members
+
+| Modifiers | Member | Description |
+|-----------|--------|-------------|
+| `#`  | [printError](#ExceptionprintError) |  |
+| `+`  | [show](#Exceptionshow) |  |
 
 
 # Descriptions

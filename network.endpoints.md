@@ -8,6 +8,6 @@
 
 # Classes
 
-* [[Network.TcpIp|network.endpoints.tcpip#Network.TcpIp]]
-* [[Network.UdpIp|network.endpoints.udpip#Network.UdpIp]]
+* [[Network.TcpIp|network.endpoints.tcpip#NetworkTcpIp]]
+* [[Network.UdpIp|network.endpoints.udpip#NetworkUdpIp]]
 

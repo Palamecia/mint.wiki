@@ -10,21 +10,23 @@
 
 
 
-| Modifiers | Member |
-|-----------|--------|
-|  | [<<](#BufferedStream.<<) |
-|  | [fetchBuffer](#BufferedStream.fetchBuffer) |
-|  | [isEmpty](#BufferedStream.isEmpty) |
-|  | [new](#BufferedStream.new) |
-| `-`  | [object](#BufferedStream.object) |
-| `-`  | [pos](#BufferedStream.pos) |
-|  | [read](#BufferedStream.read) |
-|  | [readChar](#BufferedStream.readChar) |
-|  | [readLine](#BufferedStream.readLine) |
-|  | [readLines](#BufferedStream.readLines) |
-|  | [readUntil](#BufferedStream.readUntil) |
-|  | [readWord](#BufferedStream.readWord) |
-|  | [write](#BufferedStream.write) |
+### Members
+
+| Modifiers | Member | Description |
+|-----------|--------|-------------|
+| `+`  | [<<](#BufferedStream-1) |  |
+| `-`  | [fetchBuffer](#BufferedStreamfetchBuffer) |  |
+| `+`  | [isEmpty](#BufferedStreamisEmpty) |  |
+| `+`  | [new](#BufferedStreamnew) |  |
+| `-`  | [object](#BufferedStreamobject) |  |
+| `-`  | [pos](#BufferedStreampos) |  |
+| `+`  | [read](#BufferedStreamread) |  |
+| `+`  | [readChar](#BufferedStreamreadChar) |  |
+| `+`  | [readLine](#BufferedStreamreadLine) |  |
+| `+`  | [readLines](#BufferedStreamreadLines) |  |
+| `-`  | [readUntil](#BufferedStreamreadUntil) |  |
+| `+`  | [readWord](#BufferedStreamreadWord) |  |
+| `+`  | [write](#BufferedStreamwrite) |  |
 
 
 # Descriptions

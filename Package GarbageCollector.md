@@ -4,5 +4,5 @@
 
 # Functions
 
-* [[GarbageCollector.collect|mint.garbagecollector#GarbageCollector.collect]]
+* [[GarbageCollector.collect|mint.garbagecollector#GarbageCollectorcollect]]
 
