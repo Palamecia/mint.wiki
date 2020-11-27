@@ -3,6 +3,8 @@
 `load test.suite`
 
 
+This module provides the [[Test.Suite|test.suite#TestSuite]] class which schedule tests.
+
 
 # Packages
 

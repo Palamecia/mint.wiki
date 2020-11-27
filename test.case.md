@@ -3,6 +3,8 @@
 `load test.case`
 
 
+This module provides the [[Test.Case|test.case#TestCase]] class which is a base class to implement test cases.
+
 
 # Packages
 
