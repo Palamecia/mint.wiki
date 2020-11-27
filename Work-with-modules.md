@@ -21,4 +21,11 @@ The module path is always relative. The root path of a module is searched in the
 If the module can not be found in any of those paths, the load fails.
 
 # Module context
+
+When a module is loaded, its contents is executed from the first instruction. The execution is performed with a new [[context|Function-definition#context]] and the current [[package|Built-in-types#package]] reseted. The module execution is completely independent from the loader module's context.
+
+When the module execution is finished, the [[context|Function-definition#context]] and current [[package|Built-in-types#package]] of the loader module are restored. Anything declared in the loaded module is then lost expect for [[global variables|Variables#access-modifiers]], [[packages|Built-in-types#package]] and [[user defined types|User-defined-types]].
+
+Once a module is loaded, any global symbol declared by the module is accessible from anywhere. The module can then no longer be loaded. The load instruction on an already loaded module has no effect.
+
 # The main module
