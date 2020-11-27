@@ -29,3 +29,11 @@ When the module execution is finished, the [[context|Function-definition#context
 Once a module is loaded, any global symbol declared by the module is accessible from anywhere. The module can then no longer be loaded. The load instruction on an already loaded module has no effect.
 
 # The main module
+
+The module started with the mint interpreter is called the main module. This module is started with a `va_args` variable initialized to an [[iterator|Built-in-types#iterator]] to each parameters passed to the script (using a command line). The first value contained in this variables is always the path to the main module as passed to the interpreter.
+
+> **Note** : the [[mint.lang]] module provides a function `is_main` to check if the current module is the main module.
+
+Once the main module's execution has finished, the interpreter stop with the `0` exit status. The execution of the main module can also be stopped immediately from anywhere (including other modules) by using the `exit` keyword. An optional expression can follow the keyword to set the interpreter exit status.
+
+> **Note** : in interactive mode, there is no main module but the `exit` keyword can still be used to stop the execution.
