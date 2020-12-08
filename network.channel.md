@@ -18,25 +18,31 @@
 
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
-| `+`  | [DataQueue](#NetworkChannelDataQueue) |  |
+| `-` `class` | [DataQueue](#NetworkChannelDataQueue) |  |
 | `+`  | [close](#NetworkChannelclose) |  |
 | `+`  | [connect](#NetworkChannelconnect) |  |
 | `-`  | [endpoint](#NetworkChannelendpoint) |  |
 | `+`  | [getDescriptor](#NetworkChannelgetDescriptor) |  |
+| `+`  | [getEndpoint](#NetworkChannelgetEndpoint) |  |
 | `+`  | [getEvents](#NetworkChannelgetEvents) |  |
 | `+`  | [getHandle](#NetworkChannelgetHandle) |  |
 | `+`  | [getStatus](#NetworkChannelgetStatus) |  |
 | `+`  | [isNonBlocking](#NetworkChannelisNonBlocking) |  |
 | `+`  | [listen](#NetworkChannellisten) |  |
 | `+`  | [new](#NetworkChannelnew) |  |
-| `~`  | [notifyClosed](#NetworkChannelnotifyClosed) |  |
-| `~`  | [notifyConnexion](#NetworkChannelnotifyConnexion) |  |
-| `~`  | [notifyError](#NetworkChannelnotifyError) |  |
-| `~`  | [notifyReadable](#NetworkChannelnotifyReadable) |  |
-| `~`  | [notifyWritable](#NetworkChannelnotifyWritable) |  |
+| `+`  | [notifyClosed](#NetworkChannelnotifyClosed) |  |
+| `+`  | [notifyConnexion](#NetworkChannelnotifyConnexion) |  |
+| `+`  | [notifyError](#NetworkChannelnotifyError) |  |
+| `+`  | [notifyReadable](#NetworkChannelnotifyReadable) |  |
+| `+`  | [notifyWritable](#NetworkChannelnotifyWritable) |  |
+| `+`  | [onClose](#NetworkChannelonClose) |  |
+| `+`  | [onDataReceived](#NetworkChannelonDataReceived) |  |
+| `+`  | [onError](#NetworkChannelonError) |  |
 | `+`  | [read](#NetworkChannelread) |  |
 | `-`  | [reply](#NetworkChannelreply) |  |
+| `-`  | [request](#NetworkChannelrequest) |  |
 | `+`  | [setNonBlocking](#NetworkChannelsetNonBlocking) |  |
+| `+`  | [unwatch](#NetworkChannelunwatch) |  |
 | `+`  | [watch](#NetworkChannelwatch) |  |
 | `+`  | [write](#NetworkChannelwrite) |  |
 
@@ -48,6 +54,8 @@
 
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
+| `+`  | [isEmpty](#NetworkChannelDataQueueisEmpty) |  |
+| `-`  | [mutex](#NetworkChannelDataQueuemutex) |  |
 | `+`  | [new](#NetworkChannelDataQueuenew) |  |
 | `+`  | [pop](#NetworkChannelDataQueuepop) |  |
 | `+`  | [push](#NetworkChannelDataQueuepush) |  |
@@ -58,6 +66,18 @@
 
 
 # Descriptions
+
+## Network.Channel.DataQueue.isEmpty
+
+`def (self)`
+
+
+
+## Network.Channel.DataQueue.mutex
+
+`null`
+
+
 
 ## Network.Channel.DataQueue.new
 
@@ -120,6 +140,12 @@
 
 
 ## Network.Channel.getDescriptor
+
+`def (self)`
+
+
+
+## Network.Channel.getEndpoint
 
 `def (self)`
 
@@ -191,6 +217,24 @@
 
 
 
+## Network.Channel.onClose
+
+`none`
+
+
+
+## Network.Channel.onDataReceived
+
+`none`
+
+
+
+## Network.Channel.onError
+
+`none`
+
+
+
 ## Network.Channel.read
 
 `def (self)`
@@ -203,9 +247,21 @@
 
 
 
+## Network.Channel.request
+
+`null`
+
+
+
 ## Network.Channel.setNonBlocking
 
 `def (self, enabled)`
+
+
+
+## Network.Channel.unwatch
+
+`def (self)`
 
 
 

@@ -3,6 +3,8 @@
 `load system.terminal`
 
 
+This module provides tools to manage the termianl I/O.
+
 
 # Packages
 
@@ -55,10 +57,18 @@
 
 # Constants
 
+* [System.IO](#SystemIO)
 * [System.stderr](#Systemstderr)
 * [System.stdin](#Systemstdin)
+* [System.stdout](#Systemstdout)
 
 # Descriptions
+
+## System.IO
+
+`System`
+
+Global terminal instance
 
 ## System.Terminal.<<
 
@@ -262,11 +272,17 @@
 
 `2`
 
-
+File descriptor for standard error output
 
 ## System.stdin
 
 `0`
 
+File descriptor for standard input
 
+## System.stdout
+
+`1`
+
+File descriptor for standard output
 

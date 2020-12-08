@@ -27,6 +27,7 @@
 | `+` `@`  | [current](#SystemDirectorycurrent) |  |
 | `+`  | [exists](#SystemDirectoryexists) |  |
 | `+`  | [filePath](#SystemDirectoryfilePath) |  |
+| `-` `@`  | [g_lib](#SystemDirectoryg_lib) |  |
 | `+`  | [getFile](#SystemDirectorygetFile) |  |
 | `+`  | [getPath](#SystemDirectorygetPath) |  |
 | `+` `@`  | [home](#SystemDirectoryhome) |  |
@@ -111,6 +112,12 @@
 ## System.Directory.filePath
 
 `def (self, file_name)`
+
+
+
+## System.Directory.g_lib
+
+`lib ('libmint-system')`
 
 
 

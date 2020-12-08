@@ -18,28 +18,52 @@
 
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
+| `+`  | [!=](#SystemDate-1) |  |
+| `+`  | [==](#SystemDate-2) |  |
 | `+` `@`  | [current](#SystemDatecurrent) |  |
-| `+` `@`  | [fromString](#SystemDatefromString) |  |
 | `-` `@`  | [g_lib](#SystemDateg_lib) |  |
+| `+`  | [getDay](#SystemDategetDay) |  |
+| `+`  | [getHours](#SystemDategetHours) |  |
+| `+`  | [getMilliseconds](#SystemDategetMilliseconds) |  |
+| `+`  | [getMinutes](#SystemDategetMinutes) |  |
+| `+`  | [getMonth](#SystemDategetMonth) |  |
+| `+`  | [getSeconds](#SystemDategetSeconds) |  |
 | `+`  | [getTimeZone](#SystemDategetTimeZone) |  |
+| `+`  | [getYear](#SystemDategetYear) |  |
+| `-`  | [milliseconds](#SystemDatemilliseconds) |  |
 | `+`  | [new](#SystemDatenew) |  |
+| `+`  | [setDay](#SystemDatesetDay) |  |
+| `+`  | [setHours](#SystemDatesetHours) |  |
+| `+`  | [setMilliseconds](#SystemDatesetMilliseconds) |  |
+| `+`  | [setMinutes](#SystemDatesetMinutes) |  |
+| `+`  | [setMonth](#SystemDatesetMonth) |  |
+| `+`  | [setSeconds](#SystemDatesetSeconds) |  |
 | `+`  | [setTimeZone](#SystemDatesetTimeZone) |  |
+| `+`  | [setYear](#SystemDatesetYear) |  |
 | `-`  | [timezone](#SystemDatetimezone) |  |
+| `+`  | [toMilliseconds](#SystemDatetoMilliseconds) |  |
 | `+`  | [toNumber](#SystemDatetoNumber) |  |
+| `+`  | [toSeconds](#SystemDatetoSeconds) |  |
 | `+`  | [toString](#SystemDatetoString) |  |
 
 
 # Descriptions
 
+## System.Date.!=
+
+`def (self, other)`
+
+
+
+## System.Date.==
+
+`def (self, other)`
+
+
+
 ## System.Date.current
 
 `def ()`
-
-
-
-## System.Date.fromString
-
-`def (dateString)`
 
 
 
@@ -49,9 +73,57 @@
 
 
 
+## System.Date.getDay
+
+`def (self)`
+
+
+
+## System.Date.getHours
+
+`def (self)`
+
+
+
+## System.Date.getMilliseconds
+
+`def (self)`
+
+
+
+## System.Date.getMinutes
+
+`def (self)`
+
+
+
+## System.Date.getMonth
+
+`def (self)`
+
+
+
+## System.Date.getSeconds
+
+`def (self)`
+
+
+
 ## System.Date.getTimeZone
 
 `def (self)`
+
+
+
+## System.Date.getYear
+
+`def (self)`
+
+
+
+## System.Date.milliseconds
+
+`null`
 
 
 
@@ -65,7 +137,43 @@
 
 
 
-`def (self, year, month, day, h = 0, min = 0, sec = 0, ms = 0)`
+`def (self, year, month, day, h = 0, min = 0, sec = 0, ms = 0, timezone = none)`
+
+
+
+## System.Date.setDay
+
+`def (self, day)`
+
+
+
+## System.Date.setHours
+
+`def (self, hours)`
+
+
+
+## System.Date.setMilliseconds
+
+`def (self, milliseconds)`
+
+
+
+## System.Date.setMinutes
+
+`def (self, minutes)`
+
+
+
+## System.Date.setMonth
+
+`def (self, month)`
+
+
+
+## System.Date.setSeconds
+
+`def (self, seconds)`
 
 
 
@@ -75,9 +183,21 @@
 
 
 
+## System.Date.setYear
+
+`def (self, year)`
+
+
+
 ## System.Date.timezone
 
 `null`
+
+
+
+## System.Date.toMilliseconds
+
+`def (self)`
 
 
 
@@ -87,9 +207,15 @@
 
 
 
-## System.Date.toString
+## System.Date.toSeconds
 
 `def (self)`
+
+
+
+## System.Date.toString
+
+`def (self, format = none)`
 
 
 

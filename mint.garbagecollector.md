@@ -3,6 +3,8 @@
 `load mint.garbagecollector`
 
 
+This module provides tools to manage the garbage collector.
+
 
 # Packages
 
@@ -18,5 +20,8 @@
 
 `def ()`
 
+
+Forces the garbage collector to collect memory spaces that are no longer
+in use.
 
 

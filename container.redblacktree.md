@@ -3,17 +3,23 @@
 `load container.redblacktree`
 
 
+This module provides the [[RedBlackTree|container.redblacktree#RedBlackTree]] class which is a low level class to
+store and search ordered elements.
+
 
 # Enums
 
 ## RedBlackTree.Color
 
 
+The color of a node used to ensure that the tree remains approximately
+balanced during insertions and deletions.
+
 
 | Constant | Value | Description |
 |----------|-------|-------------|
-| [black](#RedBlackTreeColorblack) | `1` |  |
-| [red](#RedBlackTreeColorred) | `0` |  |
+| [black](#RedBlackTreeColorblack) | `1` | The node is black. |
+| [red](#RedBlackTreeColorred) | `0` | The node is red. |
 
 
 # Classes
@@ -21,18 +27,31 @@
 ## RedBlackTree
 
 
+This class create a self-balancing binary search tree. Each node stores a
+[[RedBlackTree.Color|container.redblacktree#RedBlackTreeColor]], used to ensure that the tree remains approximately
+balanced during insertions and deletions.
+
+Each node of the tree store a key value. A `comparator` function must be
+provided to the class instances to be used to sort keys. The values used
+as key in the instances must provide the operator used by the function.
+
 
 ### Members
 
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
-| `+`  | [Color](#RedBlackTreeColor) |  |
-| `+`  | [Node](#RedBlackTreeNode) |  |
-| `+`  | [each](#RedBlackTreeeach) |  |
-| `+`  | [find](#RedBlackTreefind) |  |
-| `+`  | [insert](#RedBlackTreeinsert) |  |
-| `+`  | [isEmpty](#RedBlackTreeisEmpty) |  |
-| `+`  | [remove](#RedBlackTreeremove) |  |
+| `+` `enum` | [Color](#RedBlackTreeColor) | The color of a node used to ensure that the tree remains approximately balanc... |
+| `-` `class` | [Node](#RedBlackTreeNode) |  |
+| `-`  | [comparator](#RedBlackTreecomparator) |  |
+| `+`  | [delete](#RedBlackTreedelete) | Cleans up the tree instance.  |
+| `+`  | [each](#RedBlackTreeeach) | Apply the `func` function to each elements of the tree.  |
+| `+`  | [find](#RedBlackTreefind) | Returns the value `key` in the tree. If `key` is not contained in the tree, ... |
+| `+`  | [getComparator](#RedBlackTreegetComparator) | Returns the comparator function used by the tree.  |
+| `+`  | [insert](#RedBlackTreeinsert) | Inserts `key` in the tree. If `key` is already contained in the tree, this me... |
+| `+`  | [isEmpty](#RedBlackTreeisEmpty) | Returns `true` if the tree is empty; otherwise returns `false` .  |
+| `+`  | [new](#RedBlackTreenew) | Creates a new instance of RedBlackTree. The `comparator` function can be over... |
+| `+`  | [remove](#RedBlackTreeremove) | Removes the element associated to the specified `key` in the tree. If `key` i... |
+| `-`  | [root](#RedBlackTreeroot) |  |
 
 ## RedBlackTree.Node
 
@@ -42,6 +61,7 @@
 
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
+| `-`  | [color](#RedBlackTreeNodecolor) |  |
 | `-`  | [deleteCase1](#RedBlackTreeNodedeleteCase1) |  |
 | `-`  | [deleteCase2](#RedBlackTreeNodedeleteCase2) |  |
 | `-`  | [deleteCase3](#RedBlackTreeNodedeleteCase3) |  |
@@ -65,6 +85,7 @@
 | `-`  | [insertRecurse](#RedBlackTreeNodeinsertRecurse) |  |
 | `-`  | [insertRepairTree](#RedBlackTreeNodeinsertRepairTree) |  |
 | `-`  | [key](#RedBlackTreeNodekey) |  |
+| `-`  | [left](#RedBlackTreeNodeleft) |  |
 | `+`  | [new](#RedBlackTreeNodenew) |  |
 | `-`  | [parent](#RedBlackTreeNodeparent) |  |
 | `+`  | [replaceChild](#RedBlackTreeNodereplaceChild) |  |
@@ -79,11 +100,17 @@
 
 `1`
 
-
+The node is black.
 
 ## RedBlackTree.Color.red
 
 `0`
+
+The node is red.
+
+## RedBlackTree.Node.color
+
+`none`
 
 
 
@@ -137,7 +164,7 @@
 
 ## RedBlackTree.Node.find
 
-`def (self, key)`
+`def (self, key, comparator)`
 
 
 
@@ -173,7 +200,7 @@
 
 ## RedBlackTree.Node.insert
 
-`def (self, node)`
+`def (self, node, comparator)`
 
 
 
@@ -209,7 +236,7 @@
 
 ## RedBlackTree.Node.insertRecurse
 
-`def (self, node)`
+`def (self, node, comparator)`
 
 
 
@@ -222,6 +249,12 @@
 ## RedBlackTree.Node.key
 
 `none`
+
+
+
+## RedBlackTree.Node.left
+
+`null`
 
 
 
@@ -261,10 +294,26 @@
 
 
 
+## RedBlackTree.comparator
+
+`none`
+
+
+
+## RedBlackTree.delete
+
+`def (self)`
+
+
+Cleans up the tree instance.
+
+
 ## RedBlackTree.each
 
 `def (self, func)`
 
+
+Apply the `func` function to each elements of the tree.
 
 
 ## RedBlackTree.find
@@ -272,11 +321,26 @@
 `def (self, key)`
 
 
+Returns the value `key` in the tree.
+
+If `key` is not contained in the tree, `none` is returned instead.
+
+
+## RedBlackTree.getComparator
+
+`def (self)`
+
+
+Returns the comparator function used by the tree.
+
 
 ## RedBlackTree.insert
 
 `def (self, key)`
 
+
+Inserts `key` in the tree. If `key` is already contained in the tree,
+this method has no effect.
 
 
 ## RedBlackTree.isEmpty
@@ -284,10 +348,33 @@
 `def (self)`
 
 
+Returns `true` if the tree is empty; otherwise returns `false` .
+
+
+## RedBlackTree.new
+
+`def (self, comparator = hash_key_compare_operator)`
+
+
+Creates a new instance of [[RedBlackTree|container.redblacktree#RedBlackTree]]. The `comparator` function can
+be overloaded to change the key sorting behaviour of the tree. By
+default, the same behaviour than the `hash` keys is used.
+
 
 ## RedBlackTree.remove
 
 `def (self, key)`
+
+
+Removes the element associated to the specified `key` in the tree.
+
+If `key` is not contained in the tree, `false` is returned; otherwise
+`true` is returned.
+
+
+## RedBlackTree.root
+
+`null`
 
 
 

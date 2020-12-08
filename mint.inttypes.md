@@ -3,11 +3,15 @@
 `load mint.inttypes`
 
 
+This module provides fixed size integer types.
+
 
 # Classes
 
 ## int16
 
+
+This class provides an integer representation encoded on 16 bits.
 
 
 ### Members
@@ -35,14 +39,17 @@
 | `+`  | [>>](#int16-17) |  |
 | `+`  | [^](#int16-18) |  |
 | `-` `@`  | [g_lib](#int16g_lib) |  |
-| `+`  | [new](#int16new) |  |
+| `+`  | [new](#int16new) | Creates a new integer initialized to `value` .  |
 | `+`  | [toNumber](#int16toNumber) |  |
+| `-`  | [value](#int16value) |  |
 | `+`  | [|](#int16-19) |  |
 | `+`  | [||](#int16-20) |  |
 | `+`  | [~](#int16-21) |  |
 
 ## int32
 
+
+This class provides an integer representation encoded on 32 bits.
 
 
 ### Members
@@ -70,14 +77,17 @@
 | `+`  | [>>](#int32-17) |  |
 | `+`  | [^](#int32-18) |  |
 | `-` `@`  | [g_lib](#int32g_lib) |  |
-| `+`  | [new](#int32new) |  |
+| `+`  | [new](#int32new) | Creates a new integer initialized to `value` .  |
 | `+`  | [toNumber](#int32toNumber) |  |
+| `-`  | [value](#int32value) |  |
 | `+`  | [|](#int32-19) |  |
 | `+`  | [||](#int32-20) |  |
 | `+`  | [~](#int32-21) |  |
 
 ## int64
 
+
+This class provides an integer representation encoded on 64 bits.
 
 
 ### Members
@@ -105,14 +115,17 @@
 | `+`  | [>>](#int64-17) |  |
 | `+`  | [^](#int64-18) |  |
 | `-` `@`  | [g_lib](#int64g_lib) |  |
-| `+`  | [new](#int64new) |  |
+| `+`  | [new](#int64new) | Creates a new integer initialized to `value` .  |
 | `+`  | [toNumber](#int64toNumber) |  |
+| `-`  | [value](#int64value) |  |
 | `+`  | [|](#int64-19) |  |
 | `+`  | [||](#int64-20) |  |
 | `+`  | [~](#int64-21) |  |
 
 ## int8
 
+
+This class provides an integer representation encoded on 8 bits.
 
 
 ### Members
@@ -140,14 +153,17 @@
 | `+`  | [>>](#int8-17) |  |
 | `+`  | [^](#int8-18) |  |
 | `-` `@`  | [g_lib](#int8g_lib) |  |
-| `+`  | [new](#int8new) |  |
+| `+`  | [new](#int8new) | Creates a new integer initialized to `value` .  |
 | `+`  | [toNumber](#int8toNumber) |  |
+| `-`  | [value](#int8value) |  |
 | `+`  | [|](#int8-19) |  |
 | `+`  | [||](#int8-20) |  |
 | `+`  | [~](#int8-21) |  |
 
 ## uint16
 
+
+This class provides an unsigned integer representation encoded on 16 bits.
 
 
 ### Members
@@ -175,14 +191,17 @@
 | `+`  | [>>](#uint16-17) |  |
 | `+`  | [^](#uint16-18) |  |
 | `-` `@`  | [g_lib](#uint16g_lib) |  |
-| `+`  | [new](#uint16new) |  |
+| `+`  | [new](#uint16new) | Creates a new integer initialized to `value` .  |
 | `+`  | [toNumber](#uint16toNumber) |  |
+| `-`  | [value](#uint16value) |  |
 | `+`  | [|](#uint16-19) |  |
 | `+`  | [||](#uint16-20) |  |
 | `+`  | [~](#uint16-21) |  |
 
 ## uint32
 
+
+This class provides an unsigned integer representation encoded on 32 bits.
 
 
 ### Members
@@ -210,14 +229,17 @@
 | `+`  | [>>](#uint32-17) |  |
 | `+`  | [^](#uint32-18) |  |
 | `-` `@`  | [g_lib](#uint32g_lib) |  |
-| `+`  | [new](#uint32new) |  |
+| `+`  | [new](#uint32new) | Creates a new integer initialized to `value` .  |
 | `+`  | [toNumber](#uint32toNumber) |  |
+| `-`  | [value](#uint32value) |  |
 | `+`  | [|](#uint32-19) |  |
 | `+`  | [||](#uint32-20) |  |
 | `+`  | [~](#uint32-21) |  |
 
 ## uint64
 
+
+This class provides an unsigned integer representation encoded on 64 bits.
 
 
 ### Members
@@ -245,14 +267,17 @@
 | `+`  | [>>](#uint64-17) |  |
 | `+`  | [^](#uint64-18) |  |
 | `-` `@`  | [g_lib](#uint64g_lib) |  |
-| `+`  | [new](#uint64new) |  |
+| `+`  | [new](#uint64new) | Creates a new integer initialized to `value` .  |
 | `+`  | [toNumber](#uint64toNumber) |  |
+| `-`  | [value](#uint64value) |  |
 | `+`  | [|](#uint64-19) |  |
 | `+`  | [||](#uint64-20) |  |
 | `+`  | [~](#uint64-21) |  |
 
 ## uint8
 
+
+This class provides an unsigned integer representation encoded on 8 bits.
 
 
 ### Members
@@ -280,8 +305,9 @@
 | `+`  | [>>](#uint8-17) |  |
 | `+`  | [^](#uint8-18) |  |
 | `-` `@`  | [g_lib](#uint8g_lib) |  |
-| `+`  | [new](#uint8new) |  |
+| `+`  | [new](#uint8new) | Creates a new integer initialized to `value` .  |
 | `+`  | [toNumber](#uint8toNumber) |  |
+| `-`  | [value](#uint8value) |  |
 | `+`  | [|](#uint8-19) |  |
 | `+`  | [||](#uint8-20) |  |
 | `+`  | [~](#uint8-21) |  |
@@ -428,10 +454,18 @@
 `def (self, value = 0)`
 
 
+Creates a new integer initialized to `value` .
+
 
 ## int16.toNumber
 
 `def (self)`
+
+
+
+## int16.value
+
+`null`
 
 
 
@@ -592,10 +626,18 @@
 `def (self, value = 0)`
 
 
+Creates a new integer initialized to `value` .
+
 
 ## int32.toNumber
 
 `def (self)`
+
+
+
+## int32.value
+
+`null`
 
 
 
@@ -756,10 +798,18 @@
 `def (self, value = 0)`
 
 
+Creates a new integer initialized to `value` .
+
 
 ## int64.toNumber
 
 `def (self)`
+
+
+
+## int64.value
+
+`null`
 
 
 
@@ -920,10 +970,18 @@
 `def (self, value = 0)`
 
 
+Creates a new integer initialized to `value` .
+
 
 ## int8.toNumber
 
 `def (self)`
+
+
+
+## int8.value
+
+`null`
 
 
 
@@ -1084,10 +1142,18 @@
 `def (self, value = 0)`
 
 
+Creates a new integer initialized to `value` .
+
 
 ## uint16.toNumber
 
 `def (self)`
+
+
+
+## uint16.value
+
+`null`
 
 
 
@@ -1248,10 +1314,18 @@
 `def (self, value = 0)`
 
 
+Creates a new integer initialized to `value` .
+
 
 ## uint32.toNumber
 
 `def (self)`
+
+
+
+## uint32.value
+
+`null`
 
 
 
@@ -1412,10 +1486,18 @@
 `def (self, value = 0)`
 
 
+Creates a new integer initialized to `value` .
+
 
 ## uint64.toNumber
 
 `def (self)`
+
+
+
+## uint64.value
+
+`null`
 
 
 
@@ -1576,10 +1658,18 @@
 `def (self, value = 0)`
 
 
+Creates a new integer initialized to `value` .
+
 
 ## uint8.toNumber
 
 `def (self)`
+
+
+
+## uint8.value
+
+`null`
 
 
 

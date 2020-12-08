@@ -46,8 +46,8 @@
 
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
-| `+`  | [IOStatus](#NetworkEndPointIOStatus) |  |
-| `+`  | [Status](#NetworkEndPointStatus) |  |
+| `+` `enum` | [IOStatus](#NetworkEndPointIOStatus) |  |
+| `+` `enum` | [Status](#NetworkEndPointStatus) |  |
 | `+`  | [close](#NetworkEndPointclose) |  |
 | `+`  | [connect](#NetworkEndPointconnect) |  |
 | `+`  | [finalizeConnexion](#NetworkEndPointfinalizeConnexion) |  |

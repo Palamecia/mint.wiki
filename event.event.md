@@ -3,6 +3,9 @@
 `load event.event`
 
 
+This module provides the [[Event.Event|event.event#EventEvent]] class which provides a basic event
+implementation.
+
 
 # Packages
 
@@ -13,19 +16,26 @@
 ## Event.Event
 
 
+This class provides a basic event implementation that can only be setted
+or reseted.
+
+> This type is not copyable
+
 
 ### Members
 
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
-| `+`  | [clear](#EventEventclear) |  |
-| `+`  | [delete](#EventEventdelete) |  |
+| `+`  | [clear](#EventEventclear) | Resets the event.  |
+| `+`  | [delete](#EventEventdelete) | Cleans up the event instance.  |
+| `-`  | [event_handle](#EventEventevent_handle) |  |
 | `-` `@`  | [g_lib](#EventEventg_lib) |  |
-| `+`  | [getHandle](#EventEventgetHandle) |  |
-| `+`  | [isSet](#EventEventisSet) |  |
-| `+`  | [new](#EventEventnew) |  |
-| `+`  | [set](#EventEventset) |  |
-| `+`  | [wait](#EventEventwait) |  |
+| `+`  | [getHandle](#EventEventgetHandle) | Returns the handle used by Event.Watcher.  |
+| `+`  | [isSet](#EventEventisSet) | Returns `true` if the event is set; otherwise returns `false` .  |
+| `+`  | [new](#EventEventnew) | Creates a new event. The created event is not setted. If no event can be crea... |
+| `+`  | [reset](#EventEventreset) | Reset the internal event state  |
+| `+`  | [set](#EventEventset) | Sets the event.  |
+| `+`  | [wait](#EventEventwait) | Waits until the event is set. If `timeout` is given, the wait stop after `ti`... |
 
 
 # Descriptions
@@ -35,10 +45,20 @@
 `def (self)`
 
 
+Resets the event.
+
 
 ## Event.Event.delete
 
 `def (self)`
+
+
+Cleans up the event instance.
+
+
+## Event.Event.event_handle
+
+`none`
 
 
 
@@ -53,11 +73,15 @@
 `def (self)`
 
 
+Returns the handle used by [[Event.Watcher|event.watcher#EventWatcher]].
+
 
 ## Event.Event.isSet
 
 `def (self)`
 
+
+Returns `true` if the event is set; otherwise returns `false` .
 
 
 ## Event.Event.new
@@ -65,16 +89,38 @@
 `def (self)`
 
 
+Creates a new event. The created event is not setted.
+
+If no event can be created, `none` is returned.
+
+
+## Event.Event.reset
+
+`def (self)`
+
+
+Reset the internal event state
+
 
 ## Event.Event.set
 
 `def (self)`
 
 
+Sets the event.
+
 
 ## Event.Event.wait
 
 `def (self, timeout = none)`
 
+
+Waits until the event is set. If `timeout` is given, the wait stop after
+`timeout` milliseconds if the event is still not set.
+
+Returns `true` if the event is set; otherwise returns `false` if the
+wait timed out.
+
+After a call to this method, the event is reseted.
 
 

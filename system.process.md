@@ -18,19 +18,24 @@
 
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
+| `-`  | [args](#SystemProcessargs) |  |
 | `-`  | [command](#SystemProcesscommand) |  |
 | `+` `@`  | [current](#SystemProcesscurrent) |  |
 | `+`  | [delete](#SystemProcessdelete) |  |
+| `-`  | [environement](#SystemProcessenvironement) |  |
 | `+`  | [exec](#SystemProcessexec) |  |
 | `+`  | [exitCode](#SystemProcessexitCode) |  |
 | `+`  | [exitStatus](#SystemProcessexitStatus) |  |
+| `-`  | [exit_code](#SystemProcessexit_code) |  |
 | `-`  | [exit_status](#SystemProcessexit_status) |  |
+| `-` `@`  | [g_current](#SystemProcessg_current) |  |
 | `-` `@`  | [g_lib](#SystemProcessg_lib) |  |
 | `+`  | [getArguments](#SystemProcessgetArguments) |  |
 | `+`  | [getCommand](#SystemProcessgetCommand) |  |
 | `+`  | [getEnvironement](#SystemProcessgetEnvironement) |  |
 | `+`  | [getPid](#SystemProcessgetPid) |  |
 | `+`  | [getWorkingDirectory](#SystemProcessgetWorkingDirectory) |  |
+| `-`  | [handle](#SystemProcesshandle) |  |
 | `+`  | [isRunning](#SystemProcessisRunning) |  |
 | `+`  | [kill](#SystemProcesskill) |  |
 | `+` `@`  | [list](#SystemProcesslist) |  |
@@ -54,6 +59,12 @@
 
 # Descriptions
 
+## System.Process.args
+
+`[]`
+
+
+
 ## System.Process.command
 
 `''`
@@ -69,6 +80,12 @@
 ## System.Process.delete
 
 `def (self)`
+
+
+
+## System.Process.environement
+
+`none`
 
 
 
@@ -90,9 +107,21 @@
 
 
 
+## System.Process.exit_code
+
+`0`
+
+
+
 ## System.Process.exit_status
 
 `true`
+
+
+
+## System.Process.g_current
+
+`none`
 
 
 
@@ -129,6 +158,12 @@
 ## System.Process.getWorkingDirectory
 
 `def (self)`
+
+
+
+## System.Process.handle
+
+`none`
 
 
 
@@ -206,7 +241,7 @@
 
 ## System.Process.workingDirectory
 
-`none`
+`null`
 
 
 

@@ -46,7 +46,7 @@ Members visibility modifiers can be added next to [[access modifiers|Variables#a
 The following visibility modifiers can by added on any member :
 
 * `+` (**public**) : the member can be accessed from anywhere. This is the default.
-* `#` (**protected**) : the member can only be accessed from inside the class or from a [[derived class|User defined types#Inheritance]].
+* `#` (**protected**) : the member can only be accessed from inside the class or from a [[derived or base class|User defined types#Inheritance]].
 * `-` (**private**) : the member can only be accessed from inside the class.
 * `~` (**package**) : the member can only be accessed from the same [[package|Built-in-types#package]].
 
@@ -271,7 +271,7 @@ class MyClass : MyBase, MyOtherBase {
 }
 ```
 
-> **Note** : base classes methods can also be redefined in the constructor of the derived class. This prevent changing ownership of [[protected|User defined types#Members visibility]] methods that will then not be accessible from base class.
+> **Note** : base classes methods can also be redefined in the constructor of the derived class. The method override will then be on the [[instance|User-defined-types#Instantiation]] and not on the whole class.
 > 
 > Example :
 > ```mint
@@ -282,13 +282,16 @@ class MyClass : MyBase, MyOtherBase {
 > }
 > 
 > class MyClass : MyBase {
->     def new(self) {    
->         self.method = def (self) {
->             return true
+>     def new(self, override) {
+>         if override {
+>             self.method = def (self) {
+>                 return true
+>             }
 >         }
 >         return self
 >     }
 > }
+> ```
 
 # Instantiation
 

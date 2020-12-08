@@ -16,6 +16,7 @@
 |-----------|--------|-------------|
 | `+`  | [<<](#DataStream-1) |  |
 | `+`  | [>>](#DataStream-2) |  |
+| `-`  | [buffer](#DataStreambuffer) |  |
 | `+`  | [containsBoolean](#DataStreamcontainsBoolean) |  |
 | `+`  | [containsInt16](#DataStreamcontainsInt16) |  |
 | `+`  | [containsInt32](#DataStreamcontainsInt32) |  |
@@ -27,6 +28,7 @@
 | `+`  | [containsUInt32](#DataStreamcontainsUInt32) |  |
 | `+`  | [containsUInt64](#DataStreamcontainsUInt64) |  |
 | `+`  | [containsUInt8](#DataStreamcontainsUInt8) |  |
+| `-` `@`  | [createArray](#DataStreamcreateArray) |  |
 | `-` `@`  | [g_lib](#DataStreamg_lib) |  |
 | `+`  | [getBoolean](#DataStreamgetBoolean) |  |
 | `+`  | [getBuffer](#DataStreamgetBuffer) |  |
@@ -72,6 +74,12 @@
 
 
 
+## DataStream.buffer
+
+`null`
+
+
+
 ## DataStream.containsBoolean
 
 `def (self)`
@@ -80,31 +88,31 @@
 
 ## DataStream.containsInt16
 
-`def (self)`
+`def (self, count = 1)`
 
 
 
 ## DataStream.containsInt32
 
-`def (self)`
+`def (self, count = 1)`
 
 
 
 ## DataStream.containsInt64
 
-`def (self)`
+`def (self, count = 1)`
 
 
 
 ## DataStream.containsInt8
 
-`def (self)`
+`def (self, count = 1)`
 
 
 
 ## DataStream.containsNumber
 
-`def (self)`
+`def (self, count = 1)`
 
 
 
@@ -116,25 +124,31 @@
 
 ## DataStream.containsUInt16
 
-`def (self)`
+`def (self, count = 1)`
 
 
 
 ## DataStream.containsUInt32
 
-`def (self)`
+`def (self, count = 1)`
 
 
 
 ## DataStream.containsUInt64
 
-`def (self)`
+`def (self, count = 1)`
 
 
 
 ## DataStream.containsUInt8
 
-`def (self)`
+`def (self, count = 1)`
+
+
+
+## DataStream.createArray
+
+`def (type, count)`
 
 
 
@@ -162,9 +176,17 @@
 
 
 
+`def (self, count)`
+
+
+
 ## DataStream.getInt32
 
 `def (self)`
+
+
+
+`def (self, count)`
 
 
 
@@ -174,9 +196,17 @@
 
 
 
+`def (self, count)`
+
+
+
 ## DataStream.getInt8
 
 `def (self)`
+
+
+
+`def (self, count)`
 
 
 
@@ -198,9 +228,17 @@
 
 
 
+`def (self, count)`
+
+
+
 ## DataStream.getUInt32
 
 `def (self)`
+
+
+
+`def (self, count)`
 
 
 
@@ -210,9 +248,17 @@
 
 
 
+`def (self, count)`
+
+
+
 ## DataStream.getUInt8
 
 `def (self)`
+
+
+
+`def (self, count)`
 
 
 
@@ -225,6 +271,10 @@
 ## DataStream.new
 
 `def (self)`
+
+
+
+`def (self, other)`
 
 
 

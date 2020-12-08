@@ -18,14 +18,30 @@
 
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
+| `+`  | [!=](#SystemTimeZone-1) |  |
+| `+`  | [==](#SystemTimeZone-2) |  |
 | `+` `@`  | [current](#SystemTimeZonecurrent) |  |
 | `-` `@`  | [g_lib](#SystemTimeZoneg_lib) |  |
 | `+`  | [getName](#SystemTimeZonegetName) |  |
-| `+`  | [milliseconds](#SystemTimeZonemilliseconds) |  |
+| `+`  | [millisecondsSinceEpoch](#SystemTimeZonemillisecondsSinceEpoch) |  |
+| `-`  | [name](#SystemTimeZonename) |  |
 | `+`  | [new](#SystemTimeZonenew) |  |
+| `+`  | [secondsSinceEpoch](#SystemTimeZonesecondsSinceEpoch) |  |
 
 
 # Descriptions
+
+## System.TimeZone.!=
+
+`def (self, other)`
+
+
+
+## System.TimeZone.==
+
+`def (self, other)`
+
+
 
 ## System.TimeZone.current
 
@@ -45,15 +61,27 @@
 
 
 
-## System.TimeZone.milliseconds
+## System.TimeZone.millisecondsSinceEpoch
 
 `def (self, year, month, day, h = 0, min = 0, sec = 0, ms = 0)`
 
 
 
+## System.TimeZone.name
+
+`''`
+
+
+
 ## System.TimeZone.new
 
-`def (self, name)`
+`def (self, timezone)`
+
+
+
+## System.TimeZone.secondsSinceEpoch
+
+`def (self, year, month, day, h = 0, min = 0, sec = 0)`
 
 
 

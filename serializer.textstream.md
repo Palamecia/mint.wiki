@@ -16,6 +16,7 @@
 |-----------|--------|-------------|
 | `+`  | [<<](#TextStream-1) |  |
 | `-`  | [createInternalStream](#TextStreamcreateInternalStream) |  |
+| `+`  | [getCodec](#TextStreamgetCodec) |  |
 | `+`  | [isEmpty](#TextStreamisEmpty) |  |
 | `+`  | [new](#TextStreamnew) |  |
 | `+`  | [read](#TextStreamread) |  |
@@ -23,6 +24,7 @@
 | `+`  | [readLine](#TextStreamreadLine) |  |
 | `+`  | [readLines](#TextStreamreadLines) |  |
 | `+`  | [readWord](#TextStreamreadWord) |  |
+| `+`  | [setCodec](#TextStreamsetCodec) |  |
 | `-`  | [stream](#TextStreamstream) |  |
 | `+`  | [write](#TextStreamwrite) |  |
 
@@ -38,6 +40,12 @@
 ## TextStream.createInternalStream
 
 `def (self, stream)`
+
+
+
+## TextStream.getCodec
+
+`def (self)`
 
 
 
@@ -80,6 +88,12 @@
 ## TextStream.readWord
 
 `def (self)`
+
+
+
+## TextStream.setCodec
+
+`def (self, codec)`
 
 
 

@@ -30,13 +30,14 @@
 
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
-| `+`  | [Type](#SystemMutexType) |  |
+| `+` `enum` | [Type](#SystemMutexType) |  |
 | `-` `@`  | [g_lib](#SystemMutexg_lib) |  |
 | `+`  | [getType](#SystemMutexgetType) |  |
 | `+`  | [lock](#SystemMutexlock) |  |
 | `+`  | [new](#SystemMutexnew) |  |
 | `-`  | [obj](#SystemMutexobj) |  |
 | `+`  | [tryLock](#SystemMutextryLock) |  |
+| `-`  | [type](#SystemMutextype) |  |
 | `+`  | [unlock](#SystemMutexunlock) |  |
 
 
@@ -74,7 +75,7 @@
 
 ## System.Mutex.new
 
-`def (self, type = Mutex . Type . normal)`
+`def (self, type = Mutex.Type.normal)`
 
 
 
@@ -87,6 +88,12 @@
 ## System.Mutex.tryLock
 
 `def (self)`
+
+
+
+## System.Mutex.type
+
+`null`
 
 
 

@@ -20,8 +20,10 @@
 |-----------|--------|-------------|
 | `+` `@`  | [current](#SystemThreadcurrent) |  |
 | `+`  | [delete](#SystemThreaddelete) |  |
+| `-`  | [function](#SystemThreadfunction) |  |
 | `-` `@`  | [g_lib](#SystemThreadg_lib) |  |
 | `+`  | [getId](#SystemThreadgetId) |  |
+| `-`  | [id](#SystemThreadid) |  |
 | `+`  | [isJoinable](#SystemThreadisJoinable) |  |
 | `+`  | [join](#SystemThreadjoin) |  |
 | `+`  | [new](#SystemThreadnew) |  |
@@ -49,6 +51,12 @@
 
 
 
+## System.Thread.function
+
+`null`
+
+
+
 ## System.Thread.g_lib
 
 `lib ('libmint-system')`
@@ -58,6 +66,12 @@
 ## System.Thread.getId
 
 `def (self)`
+
+
+
+## System.Thread.id
+
+`none`
 
 
 

@@ -14,10 +14,6 @@
 
 
 
-### Inherits
-
-* [[Network.Serializer|network.serializer#NetworkSerializer]]
-
 ### Members
 
 | Modifiers | Member | Description |

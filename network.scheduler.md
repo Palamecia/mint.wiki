@@ -18,7 +18,9 @@
 |----------|-------|-------------|
 | [accept](#NetworkSchedulerPollEventaccept) | `0x0004` |  |
 | [close](#NetworkSchedulerPollEventclose) | `0x0010` |  |
+| [error](#NetworkSchedulerPollEventerror) | `0x0008` |  |
 | [read](#NetworkSchedulerPollEventread) | `0x0001` |  |
+| [write](#NetworkSchedulerPollEventwrite) | `0x0002` |  |
 
 
 # Classes
@@ -31,12 +33,14 @@
 
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
-| `+`  | [PollDescriptor](#NetworkSchedulerPollDescriptor) |  |
-| `+`  | [PollEvent](#NetworkSchedulerPollEvent) |  |
+| `+` `class` | [PollDescriptor](#NetworkSchedulerPollDescriptor) |  |
+| `+` `enum` | [PollEvent](#NetworkSchedulerPollEvent) |  |
 | `-`  | [channels](#NetworkSchedulerchannels) |  |
 | `-` `@`  | [g_instance](#NetworkSchedulerg_instance) |  |
 | `-` `@`  | [g_lib](#NetworkSchedulerg_lib) |  |
 | `+` `@`  | [instance](#NetworkSchedulerinstance) |  |
+| `-`  | [loop_running](#NetworkSchedulerloop_running) |  |
+| `-`  | [mutex](#NetworkSchedulermutex) |  |
 | `~`  | [new](#NetworkSchedulernew) |  |
 | `+` `@`  | [poll](#NetworkSchedulerpoll) |  |
 | `+`  | [remove](#NetworkSchedulerremove) |  |
@@ -58,6 +62,7 @@
 | `-` `@`  | [g_lib](#NetworkSchedulerPollDescriptorg_lib) |  |
 | `+`  | [getEvents](#NetworkSchedulerPollDescriptorgetEvents) |  |
 | `+`  | [getHandle](#NetworkSchedulerPollDescriptorgetHandle) |  |
+| `-`  | [handle](#NetworkSchedulerPollDescriptorhandle) |  |
 | `+`  | [new](#NetworkSchedulerPollDescriptornew) |  |
 | `+`  | [poll](#NetworkSchedulerPollDescriptorpoll) |  |
 
@@ -79,6 +84,12 @@
 ## Network.Scheduler.PollDescriptor.getHandle
 
 `def (self)`
+
+
+
+## Network.Scheduler.PollDescriptor.handle
+
+`none`
 
 
 
@@ -106,15 +117,27 @@
 
 
 
+## Network.Scheduler.PollEvent.error
+
+`0x0008`
+
+
+
 ## Network.Scheduler.PollEvent.read
 
 `0x0001`
 
 
 
+## Network.Scheduler.PollEvent.write
+
+`0x0002`
+
+
+
 ## Network.Scheduler.channels
 
-`{ }`
+`null`
 
 
 
@@ -133,6 +156,18 @@
 ## Network.Scheduler.instance
 
 `def ()`
+
+
+
+## Network.Scheduler.loop_running
+
+`false`
+
+
+
+## Network.Scheduler.mutex
+
+`null`
 
 
 

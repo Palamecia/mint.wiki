@@ -1,5 +1,8 @@
+* [[Codec|Package Codec]]
 * [[Event|Package Event]]
 * [[GarbageCollector|Package GarbageCollector]]
 * [[Network|Package Network]]
+   * [[Ftp|Package Network.Ftp]]
+   * [[Http|Package Network.Http]]
 * [[System|Package System]]
 * [[Test|Package Test]]

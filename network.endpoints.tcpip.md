@@ -23,6 +23,7 @@
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
 | `+`  | [accept](#NetworkTcpIpaccept) |  |
+| `-`  | [address](#NetworkTcpIpaddress) |  |
 | `+`  | [close](#NetworkTcpIpclose) |  |
 | `+`  | [connect](#NetworkTcpIpconnect) |  |
 | `+`  | [finalizeConnexion](#NetworkTcpIpfinalizeConnexion) |  |
@@ -39,6 +40,7 @@
 | `+`  | [setNonBlocking](#NetworkTcpIpsetNonBlocking) |  |
 | `-`  | [setSocket](#NetworkTcpIpsetSocket) |  |
 | `-`  | [socket_fd](#NetworkTcpIpsocket_fd) |  |
+| `-`  | [socket_handle](#NetworkTcpIpsocket_handle) |  |
 | `+`  | [write](#NetworkTcpIpwrite) |  |
 
 
@@ -47,6 +49,12 @@
 ## Network.TcpIp.accept
 
 `def (self)`
+
+
+
+## Network.TcpIp.address
+
+`''`
 
 
 
@@ -141,6 +149,12 @@
 
 
 ## Network.TcpIp.socket_fd
+
+`none`
+
+
+
+## Network.TcpIp.socket_handle
 
 `none`
 

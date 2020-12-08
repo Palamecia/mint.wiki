@@ -15,7 +15,10 @@
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
 | `+`  | [<<](#BufferedStream-1) |  |
+| `-`  | [buffer](#BufferedStreambuffer) |  |
+| `-`  | [codec](#BufferedStreamcodec) |  |
 | `-`  | [fetchBuffer](#BufferedStreamfetchBuffer) |  |
+| `+`  | [getCodec](#BufferedStreamgetCodec) |  |
 | `+`  | [isEmpty](#BufferedStreamisEmpty) |  |
 | `+`  | [new](#BufferedStreamnew) |  |
 | `-`  | [object](#BufferedStreamobject) |  |
@@ -26,6 +29,7 @@
 | `+`  | [readLines](#BufferedStreamreadLines) |  |
 | `-`  | [readUntil](#BufferedStreamreadUntil) |  |
 | `+`  | [readWord](#BufferedStreamreadWord) |  |
+| `+`  | [setCodec](#BufferedStreamsetCodec) |  |
 | `+`  | [write](#BufferedStreamwrite) |  |
 
 
@@ -37,7 +41,25 @@
 
 
 
+## BufferedStream.buffer
+
+`null`
+
+
+
+## BufferedStream.codec
+
+`none`
+
+
+
 ## BufferedStream.fetchBuffer
+
+`def (self)`
+
+
+
+## BufferedStream.getCodec
 
 `def (self)`
 
@@ -100,6 +122,12 @@
 ## BufferedStream.readWord
 
 `def (self)`
+
+
+
+## BufferedStream.setCodec
+
+`def (self, codec)`
 
 
 

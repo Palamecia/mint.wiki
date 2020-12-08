@@ -14,8 +14,9 @@
 
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
-| `+`  | [isEmpty](#StringStreamisEmpty) |  |
+| `+`  | [isEmpty](#StringStreamisEmpty) | Returns `true` if the current edited string has no more data to read; otherwi... |
 | `+`  | [new](#StringStreamnew) |  |
+| `-`  | [pos](#StringStreampos) |  |
 | `+`  | [read](#StringStreamread) |  |
 | `+`  | [readChar](#StringStreamreadChar) |  |
 | `+`  | [readLine](#StringStreamreadLine) |  |
@@ -23,6 +24,7 @@
 | `-`  | [readUntil](#StringStreamreadUntil) |  |
 | `+`  | [readWord](#StringStreamreadWord) |  |
 | `-`  | [str](#StringStreamstr) |  |
+| `+`  | [toString](#StringStreamtoString) | Returns the whole edited string.  |
 | `+`  | [write](#StringStreamwrite) |  |
 
 
@@ -33,10 +35,19 @@
 `def (self)`
 
 
+Returns `true` if the current edited string has no more data to read;
+otherwise returns `false` .
+
 
 ## StringStream.new
 
 `def (self, str)`
+
+
+
+## StringStream.pos
+
+`0`
 
 
 
@@ -80,6 +91,14 @@
 
 `null`
 
+
+
+## StringStream.toString
+
+`def (self)`
+
+
+Returns the whole edited string.
 
 
 ## StringStream.write

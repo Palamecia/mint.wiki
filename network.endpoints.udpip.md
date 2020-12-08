@@ -22,6 +22,7 @@
 
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
+| `-`  | [address](#NetworkUdpIpaddress) |  |
 | `+`  | [close](#NetworkUdpIpclose) |  |
 | `+`  | [connect](#NetworkUdpIpconnect) |  |
 | `+`  | [finalizeConnexion](#NetworkUdpIpfinalizeConnexion) |  |
@@ -39,10 +40,17 @@
 | `+`  | [setNonBlocking](#NetworkUdpIpsetNonBlocking) |  |
 | `-`  | [setSocket](#NetworkUdpIpsetSocket) |  |
 | `-`  | [socket_fd](#NetworkUdpIpsocket_fd) |  |
+| `-`  | [socket_handle](#NetworkUdpIpsocket_handle) |  |
 | `+`  | [write](#NetworkUdpIpwrite) |  |
 
 
 # Descriptions
+
+## Network.UdpIp.address
+
+`''`
+
+
 
 ## Network.UdpIp.close
 
@@ -141,6 +149,12 @@
 
 
 ## Network.UdpIp.socket_fd
+
+`none`
+
+
+
+## Network.UdpIp.socket_handle
 
 `none`
 

@@ -36,14 +36,17 @@ class MyTestCase : Test.Case {
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
 | `~`  | [discover](#TestCasediscover) | Initialize the set of test members to call and return the amount of tests fou... |
-| `+`  | [expectDefined](#TestCaseexpectDefined) | Test for defined `value` . If given value is not defined, the test fail. If `... |
+| `+`  | [expectDefined](#TestCaseexpectDefined) | Test for defined `value` . If given value is not defined, the test fail. If ... |
 | `+`  | [expectEqual](#TestCaseexpectEqual) | Test for equality between `expected` and `result` . If given values are not e... |
-| `+`  | [expectIsNotSame](#TestCaseexpectIsNotSame) |  |
-| `+`  | [expectIsSame](#TestCaseexpectIsSame) |  |
-| `+`  | [expectNotDefined](#TestCaseexpectNotDefined) | Test for undefined `value` . If given value is defined, the test fail. If `me... |
+| `+`  | [expectIsNotSame](#TestCaseexpectIsNotSame) | Test for address inequality between `expected` and `result` . If given addres... |
+| `+`  | [expectIsSame](#TestCaseexpectIsSame) | Test for address equality between `expected` and `result` . If given address ... |
+| `+`  | [expectNotDefined](#TestCaseexpectNotDefined) | Test for undefined `value` . If given value is defined, the test fail. If `m`... |
 | `+`  | [expectNotEqual](#TestCaseexpectNotEqual) | Test for inequality between `expected` and `result` . If given values are equ... |
+| `-`  | [failed](#TestCasefailed) |  |
 | `-`  | [failuresCount](#TestCasefailuresCount) |  |
 | `-`  | [found](#TestCasefound) |  |
+| `-` `@`  | [g_lib](#TestCaseg_lib) |  |
+| `-`  | [getTestName](#TestCasegetTestName) |  |
 | `-`  | [printValue](#TestCaseprintValue) |  |
 | `~`  | [run](#TestCaserun) | Run test members. To initialize the set of test members to run, discover must... |
 | `~`  | [showSummary](#TestCaseshowSummary) | Print the summary of failed tests on standard output.  |
@@ -82,11 +85,19 @@ the test fail. If `message` is given, the message is printed on the standard out
 `def (self, expected, result, message = none)`
 
 
+Test for address inequality between `expected` and `result` . If given address are
+equal, the test fail. If `message` is given, the message is printed on the standard
+output.
+
 
 ## Test.Case.expectIsSame
 
 `def (self, expected, result, message = none)`
 
+
+Test for address equality between `expected` and `result` . If given address are not
+equal, the test fail. If `message` is given, the message is printed on the standard
+output.
 
 
 ## Test.Case.expectNotDefined
@@ -107,6 +118,12 @@ Test for inequality between `expected` and `result` . If given values are equal,
 the test fail. If `message` is given, the message is printed on the standard output.
 
 
+## Test.Case.failed
+
+`[]`
+
+
+
 ## Test.Case.failuresCount
 
 `0`
@@ -116,6 +133,18 @@ the test fail. If `message` is given, the message is printed on the standard out
 ## Test.Case.found
 
 `[]`
+
+
+
+## Test.Case.g_lib
+
+`lib ('libmint-test')`
+
+
+
+## Test.Case.getTestName
+
+`def (self, test)`
 
 
 

@@ -21,6 +21,7 @@
 | `+` `@`  | [current](#SystemLocalecurrent) |  |
 | `-` `@`  | [g_lib](#SystemLocaleg_lib) |  |
 | `+`  | [getName](#SystemLocalegetName) |  |
+| `-`  | [name](#SystemLocalename) |  |
 | `+`  | [new](#SystemLocalenew) |  |
 
 
@@ -41,6 +42,12 @@
 ## System.Locale.getName
 
 `def (self)`
+
+
+
+## System.Locale.name
+
+`''`
 
 
 

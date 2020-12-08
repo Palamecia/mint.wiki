@@ -10,17 +10,21 @@
 
 
 
+### Inherits
+
+* [[DocumentStream|serializer.documentstream#DocumentStream]]
+
 ### Members
 
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
 | `+`  | [<<](#JsonStream-1) |  |
-| `+`  | [InvalidDocument](#JsonStreamInvalidDocument) |  |
+| `+` `class` | [InvalidDocument](#JsonStreamInvalidDocument) |  |
+| `-` `class` | [Parser](#JsonStreamParser) |  |
 | `+` `@`  | [escapeString](#JsonStreamescapeString) |  |
-| `+`  | [isEmpty](#JsonStreamisEmpty) |  |
-| `+`  | [new](#JsonStreamnew) |  |
-| `-`  | [parseNextElement](#JsonStreamparseNextElement) |  |
-| `-`  | [parseNextObject](#JsonStreamparseNextObject) |  |
+| `-`  | [indentationLevel](#JsonStreamindentationLevel) |  |
+| `-`  | [indented](#JsonStreamindented) |  |
+| `+`  | [isIndented](#JsonStreamisIndented) |  |
 | `+`  | [read](#JsonStreamread) |  |
 | `+`  | [setIndented](#JsonStreamsetIndented) |  |
 | `-`  | [valueToJson](#JsonStreamvalueToJson) |  |
@@ -39,13 +43,36 @@
 
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
+| `-`  | [column](#JsonStreamInvalidDocumentcolumn) |  |
 | `-`  | [error](#JsonStreamInvalidDocumenterror) |  |
-| `+`  | [getColumn](#JsonStreamInvalidDocumentgetColumn) |  |
+| `+`  | [getColumnNumber](#JsonStreamInvalidDocumentgetColumnNumber) |  |
 | `+`  | [getError](#JsonStreamInvalidDocumentgetError) |  |
-| `+`  | [getRow](#JsonStreamInvalidDocumentgetRow) |  |
+| `+`  | [getLineNumber](#JsonStreamInvalidDocumentgetLineNumber) |  |
+| `-`  | [line](#JsonStreamInvalidDocumentline) |  |
 | `+`  | [new](#JsonStreamInvalidDocumentnew) |  |
-| `-`  | [row](#JsonStreamInvalidDocumentrow) |  |
 | `+`  | [show](#JsonStreamInvalidDocumentshow) |  |
+
+## JsonStream.Parser
+
+
+
+### Members
+
+| Modifiers | Member | Description |
+|-----------|--------|-------------|
+| `-`  | [c](#JsonStreamParserc) |  |
+| `-`  | [discardToken](#JsonStreamParserdiscardToken) |  |
+| `-`  | [discarded](#JsonStreamParserdiscarded) |  |
+| `+`  | [new](#JsonStreamParsernew) |  |
+| `-`  | [nextChar](#JsonStreamParsernextChar) |  |
+| `-`  | [nextToken](#JsonStreamParsernextToken) |  |
+| `+`  | [parse](#JsonStreamParserparse) |  |
+| `-`  | [parseNextArray](#JsonStreamParserparseNextArray) |  |
+| `-`  | [parseNextElement](#JsonStreamParserparseNextElement) |  |
+| `-`  | [parseNextObject](#JsonStreamParserparseNextObject) |  |
+| `-`  | [parseNextString](#JsonStreamParserparseNextString) |  |
+| `-`  | [parseNextValue](#JsonStreamParserparseNextValue) |  |
+| `-`  | [stream](#JsonStreamParserstream) |  |
 
 
 # Descriptions
@@ -56,13 +83,19 @@
 
 
 
+## JsonStream.InvalidDocument.column
+
+`0`
+
+
+
 ## JsonStream.InvalidDocument.error
 
 `''`
 
 
 
-## JsonStream.InvalidDocument.getColumn
+## JsonStream.InvalidDocument.getColumnNumber
 
 `def (self)`
 
@@ -74,21 +107,21 @@
 
 
 
-## JsonStream.InvalidDocument.getRow
+## JsonStream.InvalidDocument.getLineNumber
 
 `def (self)`
 
 
 
-## JsonStream.InvalidDocument.new
-
-`def (self, row, column, error)`
-
-
-
-## JsonStream.InvalidDocument.row
+## JsonStream.InvalidDocument.line
 
 `1`
+
+
+
+## JsonStream.InvalidDocument.new
+
+`def (self, line, column, error)`
 
 
 
@@ -98,31 +131,103 @@
 
 
 
+## JsonStream.Parser.c
+
+`none`
+
+
+
+## JsonStream.Parser.discardToken
+
+`def (self)`
+
+
+
+## JsonStream.Parser.discarded
+
+`false`
+
+
+
+## JsonStream.Parser.new
+
+`def (self, stream)`
+
+
+
+## JsonStream.Parser.nextChar
+
+`def (self)`
+
+
+
+## JsonStream.Parser.nextToken
+
+`def (self)`
+
+
+
+## JsonStream.Parser.parse
+
+`def (self)`
+
+
+
+## JsonStream.Parser.parseNextArray
+
+`def (self)`
+
+
+
+## JsonStream.Parser.parseNextElement
+
+`def (self)`
+
+
+
+## JsonStream.Parser.parseNextObject
+
+`def (self)`
+
+
+
+## JsonStream.Parser.parseNextString
+
+`def (self)`
+
+
+
+## JsonStream.Parser.parseNextValue
+
+`def (self, token)`
+
+
+
+## JsonStream.Parser.stream
+
+`null`
+
+
+
 ## JsonStream.escapeString
 
 `def (str)`
 
 
 
-## JsonStream.isEmpty
+## JsonStream.indentationLevel
 
-`def (self)`
-
-
-
-## JsonStream.new
-
-`def (self, stream)`
+`0`
 
 
 
-## JsonStream.parseNextElement
+## JsonStream.indented
 
-`def (self)`
+`true`
 
 
 
-## JsonStream.parseNextObject
+## JsonStream.isIndented
 
 `def (self)`
 
