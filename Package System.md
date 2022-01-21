@@ -7,6 +7,7 @@
 
 * [[System.OSType|system.os#SystemOSType]]
 * [[System.StandardPath|system.filesystem#SystemStandardPath]]
+* [[System.WeekDay|system.timezone#SystemWeekDay]]
 
 # Classes
 

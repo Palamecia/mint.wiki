@@ -18,7 +18,6 @@ and transformations.
 * [SqrtE](#SqrtE)
 * [Sqrtπ](#Sqrt)
 * [Sqrtφ](#Sqrt-1)
-* [g_math_lib](#g_math_lib)
 * [π](#)
 * [φ](#-1)
 
@@ -316,12 +315,6 @@ Returns `x*y+z` avoiding intermediate lost of precision.
 
 
 Get the significand and exponent of `x` .
-
-
-## g_math_lib
-
-`lib ('libmint-math')`
-
 
 
 ## gamma

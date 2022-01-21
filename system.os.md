@@ -15,6 +15,8 @@ This module provides tools to manage the operating system informations.
 ## System.OSType
 
 
+This enum describe each supported operating system types.
+
 
 | Constant | Value | Description |
 |----------|-------|-------------|
@@ -27,6 +29,8 @@ This module provides tools to manage the operating system informations.
 
 ## System.OperatingSystem
 
+
+This class provides an interface to
 
 
 ### Members
@@ -47,7 +51,7 @@ This module provides tools to manage the operating system informations.
 
 ## System.OS
 
-`System`
+`System.OperatingSystem ()`
 
 Global operating system instance
 

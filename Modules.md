@@ -28,6 +28,7 @@
    * [[lang|mint.lang]]
    * [[lockguard|mint.lockguard]]
    * [[operator|mint.operator]]
+   * [[range|mint.range]]
    * [[regex|mint.regex]]
    * [[string|mint.string]]
    * [[type|mint.type]]

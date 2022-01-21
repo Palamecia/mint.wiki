@@ -29,8 +29,9 @@
 | `+`  | [getMonth](#SystemDategetMonth) |  |
 | `+`  | [getSeconds](#SystemDategetSeconds) |  |
 | `+`  | [getTimeZone](#SystemDategetTimeZone) |  |
+| `+`  | [getWeekDay](#SystemDategetWeekDay) |  |
 | `+`  | [getYear](#SystemDategetYear) |  |
-| `-`  | [milliseconds](#SystemDatemilliseconds) |  |
+| `+`  | [getYearDay](#SystemDategetYearDay) |  |
 | `+`  | [new](#SystemDatenew) |  |
 | `+`  | [setDay](#SystemDatesetDay) |  |
 | `+`  | [setHours](#SystemDatesetHours) |  |
@@ -40,6 +41,7 @@
 | `+`  | [setSeconds](#SystemDatesetSeconds) |  |
 | `+`  | [setTimeZone](#SystemDatesetTimeZone) |  |
 | `+`  | [setYear](#SystemDatesetYear) |  |
+| `-`  | [timepoint](#SystemDatetimepoint) |  |
 | `-`  | [timezone](#SystemDatetimezone) |  |
 | `+`  | [toMilliseconds](#SystemDatetoMilliseconds) |  |
 | `+`  | [toNumber](#SystemDatetoNumber) |  |
@@ -115,15 +117,21 @@
 
 
 
+## System.Date.getWeekDay
+
+`def (self)`
+
+
+
 ## System.Date.getYear
 
 `def (self)`
 
 
 
-## System.Date.milliseconds
+## System.Date.getYearDay
 
-`null`
+`def (self)`
 
 
 
@@ -186,6 +194,12 @@
 ## System.Date.setYear
 
 `def (self, year)`
+
+
+
+## System.Date.timepoint
+
+`null`
 
 
 

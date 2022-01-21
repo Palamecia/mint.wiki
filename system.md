@@ -9,9 +9,11 @@
 # Enums
 
 * [[System.File.Permission|system.file#SystemFilePermission]]
+* [[System.Locale.FormatType|system.locale#SystemLocaleFormatType]]
 * [[System.Mutex.Type|system.mutex#SystemMutexType]]
 * [[System.OSType|system.os#SystemOSType]]
 * [[System.StandardPath|system.filesystem#SystemStandardPath]]
+* [[System.WeekDay|system.timezone#SystemWeekDay]]
 
 # Classes
 

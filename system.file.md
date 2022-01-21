@@ -68,7 +68,7 @@ It also provides an interface to read or write data from/to the file.
 | `+`  | [flush](#SystemFileflush) |  |
 | `-` `@`  | [g_lib](#SystemFileg_lib) |  |
 | `+`  | [getCodec](#SystemFilegetCodec) |  |
-| `+`  | [getDescriptor](#SystemFilegetDescriptor) |  |
+| `+`  | [getDescriptor](#SystemFilegetDescriptor) | Returns the file descriptor openned by this object.  |
 | `+`  | [getDirectory](#SystemFilegetDirectory) | Returns the path of the object's parent directory as a System.Directory object.  |
 | `+`  | [getGroup](#SystemFilegetGroup) | Returns the group of the file. On systems where files do not have groups, or ... |
 | `+`  | [getGroupId](#SystemFilegetGroupId) | Returns the id of the group the file belongs to.  |
@@ -316,6 +316,8 @@ Returns `true` if the file exists; otherwise returns `false` .
 `def (self)`
 
 
+Returns the file descriptor openned by this object.
+
 
 ## System.File.getDirectory
 
@@ -557,7 +559,7 @@ The `'b'` character can be added at the second position of any string to open th
 
 
 Tests for file permissions. The permissions argument can be several
-flags of type [[System.File.Permissions]] OR-ed together to check for
+flags of type [[System.File.Permission|system.file#SystemFilePermission]] OR-ed together to check for
 permission combinations.
 
 

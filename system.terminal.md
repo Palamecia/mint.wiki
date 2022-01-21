@@ -15,6 +15,8 @@ This module provides tools to manage the termianl I/O.
 ## System.Terminal
 
 
+This class provides an interface to
+
 
 ### Members
 
@@ -66,7 +68,7 @@ This module provides tools to manage the termianl I/O.
 
 ## System.IO
 
-`System`
+`System.Terminal ()`
 
 Global terminal instance
 
