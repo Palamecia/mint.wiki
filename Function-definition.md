@@ -142,3 +142,25 @@ func += def(a, b) {
 func(*[10])      // gives 10
 func(*[10, 10])  // gives 100
 ```
+
+If the function take at least one parameter, the function call can be made using the `.` operator of an object. The object will then be used as the first parameter of the function. The function must be defined in the global package or in a package containing the object type for [[user defined types|User defined types]].
+
+Example :
+```mint
+def do_sum(object) {
+    for item in object {
+        if defined result {
+            result += item
+        } else {
+            result = item
+        }
+    }
+    return result
+}
+
+[1, 2, 3].do_sum()       // gives 6
+(5).do_sum()             // gives 5
+('f', 'o', 'o').do_sum() // gives 'foo'
+```
+
+> **Note** : for numeric constants, the '()' operator must be used to avoid confusion between the `.` operator and the decimal separator.
