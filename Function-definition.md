@@ -4,7 +4,7 @@ Functions allow to create a reusable and parametrizable part of the script. It i
 
 A function always create a block that will be executed when the function is called. When the function is called, a new [[context|Function definition#Context]] is created and a [[result|Function definition#Result]] is always returned.
 
-> **Note** : a [[symbol name|Variables]] can be added after the `def` keyword to automatically store the function in a global variable.
+> **Note** : a [[symbol name|Variables]] can be added before the call parameter list to automatically store the function in a global variable.
 > 
 > Example :
 > ```mint
@@ -31,6 +31,24 @@ def [...] {}  // the context of the function has the a, b and c variables
 ```
 
 > **Note** : the definition context of a function can be different from the caller context. The captured variables come from the definition context and not from the caller context.
+
+A capture parameter can also alias the result of an expression at function definition time using the `=` operator.
+
+Example :
+```mint
+s = 'only need this in a string'
+
+def [c = s[9..13]] {} // the context of the function has a c variable initialized to 'this'
+```
+
+> **Note** : the alias capture mechanisme can also be used to create global variables at function scope. 
+> 
+> Example:
+> ```mint
+> def [g_lib = lib('my-lib')] func(a) {
+>     return g_lib.call('func', a)
+> }
+> ```
 
 # Call parameter list
 
