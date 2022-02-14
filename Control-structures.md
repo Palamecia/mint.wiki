@@ -102,7 +102,7 @@ case in 0...5:
     // script to be executed when value is in the range 0...5
 case in 7..9:
     // script to be executed when value is in the range 7..9
-case 10, 12, 24, 32:
+case in 10, 12, 24, 32:
     // script to be executed when value is in the list
 case in 'aeiou':
     // script to be executed when value is in the string
