@@ -79,7 +79,7 @@ case 2:
 }
 ```
 
-The `case` keyword can also be followed by the `is` operator. In this case, the result of the expression is compared to the value using the `is` [[operator|Arithmetic operations#Comparison operators]].
+The `case` keyword can also be followed by the `is` operator. In this case, the result of the expression is compared to the value using the `is` [[operator|Arithmetic-operations#Comparison-operators]].
 
 Example :
 ```mint
@@ -90,6 +90,22 @@ case is null:
     // script to be executed when value is none or value is null
 case 0:
     // script to be executed when value is none or value is null or value == 0
+}
+```
+
+The `case` keyword may be followed by the `in` operator. In this case, the result of the expression is used to search the value using the `in` [[operator|Arithmetic-operations#search-operators]]. An expression following an `in` operator can also use special syntaxes like a [[range operator|Arithmetic-operations#range-operators]] or a list of values.
+
+Example :
+```mint
+switch value {
+case in 0...5:
+    // script to be executed when value is in the range 0...5
+case in 7..9:
+    // script to be executed when value is in the range 7..9
+case 10, 12, 24, 32:
+    // script to be executed when value is in the list
+case in 'aeiou':
+    // script to be executed when value is in the string
 }
 ```
 
