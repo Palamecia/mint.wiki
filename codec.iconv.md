@@ -23,9 +23,9 @@ State of a byte conversion. This type is used by the
 
 | Constant | Value | Description |
 |----------|-------|-------------|
-| [invalid](#CodecIconvStateinvalid) | `1` | Invalid byte sequence. |
-| [need_more](#CodecIconvStateneed_more) | `2` | Conversion need more bytes. |
-| [success](#CodecIconvStatesuccess) | `0` | Conversion succed. |
+| [Invalid](#CodecIconvStateInvalid) | `1` | Invalid byte sequence. |
+| [NeedMore](#CodecIconvStateNeedMore) | `2` | Conversion need more bytes. |
+| [Success](#CodecIconvStateSuccess) | `0` | Conversion succed. |
 
 
 # Classes
@@ -53,19 +53,19 @@ if file = System.open(path) {
 
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
-| `+` `class` | [InvalideByteSequence](#CodecIconvInvalideByteSequence) | This class provides the context of an invalid byte sequence exception.  |
-| `+` `enum` | [State](#CodecIconvState) | State of a byte conversion. This type is used by the Codec.Iconv.decodeChar|c... |
-| `+`  | [decode](#CodecIconvdecode) | Returns whole content decoded from the source encoding to UTF-8. The `stream`... |
-| `+`  | [decodeChar](#CodecIconvdecodeChar) | Returns one character decoded from the source encoding to UTF-8. The `read_c`... |
-| `+`  | [decodeLine](#CodecIconvdecodeLine) | Returns one line decoded from the source encoding to UTF-8. The `read_callba`... |
-| `+`  | [decodeLines](#CodecIconvdecodeLines) | Returns each line decoded from the source encoding to UTF-8. The `read_callb`... |
-| `+`  | [decodeWord](#CodecIconvdecodeWord) | Returns one word decoded from the source encoding to UTF-8. The `read_callba`... |
-| `+`  | [encode](#CodecIconvencode) | Returns an instance of DataStream containing the `buffer` encoded to the sour... |
-| `-` `@`  | [g_lib](#CodecIconvg_lib) |  |
-| `-`  | [iconv](#CodecIconviconv) |  |
-| `+`  | [new](#CodecIconvnew) | Create a new instance of the codec. The `encoding` parameter must be a valid ... |
+| `+` `class` | [InvalidByteSequence](#CodecIconvInvalidByteSequence) | This class provides the context of an invalid byte sequence exception.  |
+| `+` `enum` | [State](#CodecIconvState) | State of a byte conversion. This type is used by the Codec.Iconv.decodeChar, ... |
+| `-`  | [d_ptr](#CodecIconvd_ptr) | Object data. |
+| `+` `const`  | [decode](#CodecIconvdecode) | Returns whole content decoded from the source encoding to UTF-8. The `stream`... |
+| `+` `const`  | [decodeChar](#CodecIconvdecodeChar) | Returns one character decoded from the source encoding to UTF-8. The `read_c`... |
+| `+` `const`  | [decodeLine](#CodecIconvdecodeLine) | Returns one line decoded from the source encoding to UTF-8. The `read_callba`... |
+| `+` `const`  | [decodeLines](#CodecIconvdecodeLines) | Returns each line decoded from the source encoding to UTF-8. The `read_callb`... |
+| `+` `const`  | [decodeWord](#CodecIconvdecodeWord) | Returns one word decoded from the source encoding to UTF-8. The `read_callba`... |
+| `+` `const`  | [encode](#CodecIconvencode) | Returns an instance of DataStream containing the `buffer` encoded to the sour... |
+| `-` `@`  | [g_lib](#CodecIconvg_lib) | Global library handle. |
+| `+` `const`  | [new](#CodecIconvnew) | Create a new instance of the codec. The `encoding` parameter must be a valid ... |
 
-## Codec.Iconv.InvalideByteSequence
+## Codec.Iconv.InvalidByteSequence
 
 
 This class provides the context of an invalid byte sequence exception.
@@ -79,14 +79,14 @@ This class provides the context of an invalid byte sequence exception.
 
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
-| `+`  | [new](#CodecIconvInvalideByteSequencenew) | Create a new instance of the exception for the given `stream` byte sequence.  |
-| `+`  | [show](#CodecIconvInvalideByteSequenceshow) | Show the exception context.  |
-| `-`  | [stream](#CodecIconvInvalideByteSequencestream) |  |
+| `+` `const`  | [new](#CodecIconvInvalidByteSequencenew) | Create a new instance of the exception for the given `stream` byte sequence.  |
+| `+` `const`  | [show](#CodecIconvInvalidByteSequenceshow) | Show the exception context.  |
+| `-`  | [stream](#CodecIconvInvalidByteSequencestream) | Internal byte sequence. |
 
 
 # Descriptions
 
-## Codec.Iconv.InvalideByteSequence.new
+## Codec.Iconv.InvalidByteSequence.new
 
 `def (self, stream)`
 
@@ -95,7 +95,7 @@ Create a new instance of the exception for the given `stream` byte
 sequence.
 
 
-## Codec.Iconv.InvalideByteSequence.show
+## Codec.Iconv.InvalidByteSequence.show
 
 `def (self)`
 
@@ -103,29 +103,35 @@ sequence.
 Show the exception context.
 
 
-## Codec.Iconv.InvalideByteSequence.stream
+## Codec.Iconv.InvalidByteSequence.stream
 
 `null`
 
+Internal byte sequence.
 
-
-## Codec.Iconv.State.invalid
+## Codec.Iconv.State.Invalid
 
 `1`
 
 Invalid byte sequence.
 
-## Codec.Iconv.State.need_more
+## Codec.Iconv.State.NeedMore
 
 `2`
 
 Conversion need more bytes.
 
-## Codec.Iconv.State.success
+## Codec.Iconv.State.Success
 
 `0`
 
 Conversion succed.
+
+## Codec.Iconv.d_ptr
+
+`null`
+
+Object data.
 
 ## Codec.Iconv.decode
 
@@ -135,7 +141,7 @@ Conversion succed.
 Returns whole content decoded from the source encoding to UTF-8. The
 `stream` parameter must be an instance of [[DataStream|serializer.datastream#DataStream]] containing the
 source. If the byte sequence can not be decoded with the source
-encoding, an instance of [InvalideByteSequence](#CodecIconvInvalideByteSequence) is raised.
+encoding, an instance of [InvalidByteSequence](#CodecIconvInvalidByteSequence) is raised.
 
 
 ## Codec.Iconv.decodeChar
@@ -146,7 +152,7 @@ encoding, an instance of [InvalideByteSequence](#CodecIconvInvalideByteSequence)
 Returns one character decoded from the source encoding to UTF-8. The
 `read_callback` parameter must be a function that provide the next byte
 of the source. If the byte sequence can not be decoded with the source
-encoding, an instance of [InvalideByteSequence](#CodecIconvInvalideByteSequence) is raised.
+encoding, an instance of [InvalidByteSequence](#CodecIconvInvalidByteSequence) is raised.
 
 
 ## Codec.Iconv.decodeLine
@@ -157,7 +163,7 @@ encoding, an instance of [InvalideByteSequence](#CodecIconvInvalideByteSequence)
 Returns one line decoded from the source encoding to UTF-8. The
 `read_callback` parameter must be a function that provide the next byte
 of the source. If the byte sequence can not be decoded with the source
-encoding, an instance of [InvalideByteSequence](#CodecIconvInvalideByteSequence) is raised.
+encoding, an instance of [InvalidByteSequence](#CodecIconvInvalidByteSequence) is raised.
 
 
 ## Codec.Iconv.decodeLines
@@ -168,7 +174,7 @@ encoding, an instance of [InvalideByteSequence](#CodecIconvInvalideByteSequence)
 Returns each line decoded from the source encoding to UTF-8. The
 `read_callback` parameter must be function that provide the next byte
 of the source. If the byte sequence can not be decoded with the source
-encoding, an instance of [InvalideByteSequence](#CodecIconvInvalideByteSequence) is raised.
+encoding, an instance of [InvalidByteSequence](#CodecIconvInvalidByteSequence) is raised.
 
 
 ## Codec.Iconv.decodeWord
@@ -179,7 +185,7 @@ encoding, an instance of [InvalideByteSequence](#CodecIconvInvalideByteSequence)
 Returns one word decoded from the source encoding to UTF-8. The
 `read_callback` parameter must be a function that provide the next byte
 of the source. If the byte sequence can not be decoded with the source
-encoding, an instance of [InvalideByteSequence](#CodecIconvInvalideByteSequence) is raised.
+encoding, an instance of [InvalidByteSequence](#CodecIconvInvalidByteSequence) is raised.
 
 
 ## Codec.Iconv.encode
@@ -189,20 +195,14 @@ encoding, an instance of [InvalideByteSequence](#CodecIconvInvalideByteSequence)
 
 Returns an instance of [[DataStream|serializer.datastream#DataStream]] containing the `buffer` encoded to
 the source encoding. If the buffer can not be encoded to the target
-encoding, an instance of [InvalideByteSequence](#CodecIconvInvalideByteSequence) is raised.
+encoding, an instance of [InvalidByteSequence](#CodecIconvInvalidByteSequence) is raised.
 
 
 ## Codec.Iconv.g_lib
 
 `lib ('libmint-codec')`
 
-
-
-## Codec.Iconv.iconv
-
-`null`
-
-
+Global library handle.
 
 ## Codec.Iconv.new
 

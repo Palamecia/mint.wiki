@@ -1,5 +1,40 @@
 # Description
 
+This module provides convenient classes for reading and writing data. It also
+support many standard formats like plain text, XML, JSON or YAML.
+
+Any class of this module can be used with a `print` statement.
+
+Example :
+```mint
+load serializer.jsonstream
+load system.file
+
+if stream = JsonStream(System.open('./target/path', 'w')) {
+	print (stream) {
+		{
+			'first': true,
+			'next': 0.5,
+			'last': 'foo'
+		}
+	}
+}
+```
+
+A stream class must, at least, provide 2 methods : `read` and `write` . It can
+also provides extra methods :
+* `readChar` for reading one character after the other
+* `readWord` for reading one word after the other
+* `readLine` for reading one line after the other
+* `readLines` to iterate over each lines
+
+An other stream can be used to construct a stream instance. It allow to create
+a stream chain to provide missing features. For example, the [[BufferedStream|serializer.bufferedstream#BufferedStream]]
+class add the extra methods to a class which anly provides `read` and `write` .
+An instance of this class can then be used to create a bridge between an instance
+of [[YamlStream|serializer.yamlstream#YamlStream]] and a custom stream class.
+
+Some other classes can act like a stream like [[System.File|system.file#SystemFile]].
 
 
 # Enums
@@ -11,8 +46,8 @@
 * [[BufferedStream|serializer.bufferedstream#BufferedStream]]
 * [[DataStream|serializer.datastream#DataStream]]
 * [[DocumentStream|serializer.documentstream#DocumentStream]]
+* [[DocumentStream.InvalidDocument|serializer.documentstream#DocumentStreamInvalidDocument]]
 * [[JsonStream|serializer.jsonstream#JsonStream]]
-* [[JsonStream.InvalidDocument|serializer.jsonstream#JsonStreamInvalidDocument]]
 * [[JsonStream.Parser|serializer.jsonstream#JsonStreamParser]]
 * [[StringStream|serializer.stringstream#StringStream]]
 * [[TextStream|serializer.textstream#TextStream]]
@@ -28,18 +63,17 @@
 * [[XmlDomText|serializer.xmldomstream#XmlDomText]]
 * [[XmlSaxHandle|serializer.xmlsaxstream#XmlSaxHandle]]
 * [[XmlSaxStream|serializer.xmlsaxstream#XmlSaxStream]]
-* [[XmlSaxStream.InvalidDocument|serializer.xmlsaxstream#XmlSaxStreamInvalidDocument]]
 * [[XmlSaxStream.Parser|serializer.xmlsaxstream#XmlSaxStreamParser]]
 * [[XmlSaxStream.Writer|serializer.xmlsaxstream#XmlSaxStreamWriter]]
+* [[YamlAlias|serializer.yamlstream#YamlAlias]]
+* [[YamlComment|serializer.yamlstream#YamlComment]]
+* [[YamlDirective|serializer.yamlstream#YamlDirective]]
+* [[YamlDocument|serializer.yamlstream#YamlDocument]]
+* [[YamlMapping|serializer.yamlstream#YamlMapping]]
+* [[YamlScalar|serializer.yamlstream#YamlScalar]]
+* [[YamlSequence|serializer.yamlstream#YamlSequence]]
 * [[YamlStream|serializer.yamlstream#YamlStream]]
-* [[YamlStream.InvalidDocument|serializer.yamlstream#YamlStreamInvalidDocument]]
 * [[YamlStream.Parser|serializer.yamlstream#YamlStreamParser]]
-* [[YamlStream.Parser.YamlAlias|serializer.yamlstream#YamlStreamParserYamlAlias]]
-* [[YamlStream.Parser.YamlComment|serializer.yamlstream#YamlStreamParserYamlComment]]
-* [[YamlStream.Parser.YamlDirective|serializer.yamlstream#YamlStreamParserYamlDirective]]
-* [[YamlStream.Parser.YamlDocument|serializer.yamlstream#YamlStreamParserYamlDocument]]
-* [[YamlStream.Parser.YamlMapping|serializer.yamlstream#YamlStreamParserYamlMapping]]
-* [[YamlStream.Parser.YamlScalar|serializer.yamlstream#YamlStreamParserYamlScalar]]
-* [[YamlStream.Parser.YamlSequence|serializer.yamlstream#YamlStreamParserYamlSequence]]
-* [[YamlStream.Parser.YamlTag|serializer.yamlstream#YamlStreamParserYamlTag]]
+* [[YamlTag|serializer.yamlstream#YamlTag]]
+* [[YamlTag.InvalidTag|serializer.yamlstream#YamlTagInvalidTag]]
 

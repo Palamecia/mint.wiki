@@ -42,7 +42,6 @@ performe inter-thread communication.
 * [[Event.Event|event.event#EventEvent]]
 * [[Event.File|event.file#EventFile]]
 * [[Event.Pipe|event.pipe#EventPipe]]
-* [[Event.Signal|event.signal#EventSignal]]
 * [[Event.Timer|event.timer#EventTimer]]
 * [[Event.Watcher|event.watcher#EventWatcher]]
 * [[Event.Watcher.PollDescriptor|event.watcher#EventWatcherPollDescriptor]]

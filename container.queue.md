@@ -25,19 +25,19 @@ without removing it.
 
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
-| `+`  | [isEmpty](#QueueisEmpty) | Returns `true` if the queue is empty; otherwise returns `false` .  |
-| `+`  | [new](#Queuenew) | Creates a new instance of Queue. The created queue is empty.  |
-| `+`  | [pop](#Queuepop) | Removes the head element in the queue and returns it. This function assumes t... |
-| `+`  | [push](#Queuepush) | Adds `value` to the tail of the queue.  |
-| `+`  | [top](#Queuetop) | Returns the queue's head element. This function assumes that the queue isn't ... |
-| `-`  | [values](#Queuevalues) |  |
+| `+` `const`  | [isEmpty](#QueueisEmpty) | Returns `true` if the queue is empty; otherwise returns `false` .  |
+| `+` `const`  | [new](#Queuenew) | Creates a new instance of Queue. The created queue is empty.  |
+| `+` `const`  | [pop](#Queuepop) | Removes the head element in the queue and returns it. This function assumes t... |
+| `+` `const`  | [push](#Queuepush) | Adds `value` to the tail of the queue.  |
+| `+` `const`  | [top](#Queuetop) | Returns the queue's head element. This function assumes that the queue isn't ... |
+| `-`  | [values](#Queuevalues) | Internal values representation. |
 
 
 # Descriptions
 
 ## Queue.isEmpty
 
-`def (self)`
+`def (const self)`
 
 
 Returns `true` if the queue is empty; otherwise returns `false` .
@@ -70,7 +70,7 @@ Adds `value` to the tail of the queue.
 
 ## Queue.top
 
-`def (self)`
+`def (const self)`
 
 
 Returns the queue's head element. This function assumes that the queue
@@ -81,5 +81,5 @@ isn't empty.
 
 `null`
 
-
+Internal values representation.
 

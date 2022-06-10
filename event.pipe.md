@@ -29,18 +29,18 @@ Pipes can also be used to performe inter-process communication.
 
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
-| `+`  | [delete](#EventPipedelete) | Cleans up the pipe instance.  |
-| `-`  | [event_handle_read](#EventPipeevent_handle_read) |  |
-| `-`  | [event_handle_write](#EventPipeevent_handle_write) |  |
-| `-` `@`  | [g_lib](#EventPipeg_lib) |  |
-| `+`  | [getHandle](#EventPipegetHandle) | Returns the handle used by Event.Watcher.  |
-| `+`  | [getReadHandle](#EventPipegetReadHandle) | Returns a handle useable by Event.Watcher to wait for data on the read end of... |
-| `+`  | [getWriteHandle](#EventPipegetWriteHandle) | Returns a handle useable by Event.Watcher to wait for data on the write end o... |
-| `+`  | [new](#EventPipenew) | Creates a new pipe. The created pipe is empty. If no pipe can be created, `n`... |
-| `+`  | [read](#EventPiperead) | Returns the data contained in the read end of the pipe. The pipe's data is co... |
-| `+`  | [reset](#EventPipereset) | Reset the internal event state  |
-| `+`  | [wait](#EventPipewait) | Waits until data is available on the read end of the pipe. If `timeout` is gi... |
-| `+`  | [write](#EventPipewrite) | Writes the `data` on the write end of the pipe.  |
+| `+` `const`  | [delete](#EventPipedelete) | Cleans up the pipe instance.  |
+| `-`  | [event_handle_read](#EventPipeevent_handle_read) | Internal read handle. |
+| `-`  | [event_handle_write](#EventPipeevent_handle_write) | Internal write handle. |
+| `-` `@`  | [g_lib](#EventPipeg_lib) | Global library handle. |
+| `+` `const`  | [getHandle](#EventPipegetHandle) | Returns the handle used by Event.Watcher.  |
+| `+` `const`  | [getReadHandle](#EventPipegetReadHandle) | Returns a handle useable by Event.Watcher to wait for data on the read end of... |
+| `+` `const`  | [getWriteHandle](#EventPipegetWriteHandle) | Returns a handle useable by Event.Watcher to wait for data on the write end o... |
+| `+` `const`  | [new](#EventPipenew) | Creates a new pipe. The created pipe is empty. If no pipe can be created, `n`... |
+| `+` `const`  | [read](#EventPiperead) | Returns the data contained in the read end of the pipe. The pipe's data is co... |
+| `+` `const`  | [reset](#EventPipereset) | Reset the internal event state  |
+| `+` `const`  | [wait](#EventPipewait) | Waits until data is available on the read end of the pipe. If `timeout` is gi... |
+| `+` `const`  | [write](#EventPipewrite) | Writes the `data` on the write end of the pipe.  |
 
 
 # Descriptions
@@ -57,23 +57,23 @@ Cleans up the pipe instance.
 
 `none`
 
-
+Internal read handle.
 
 ## Event.Pipe.event_handle_write
 
 `none`
 
-
+Internal write handle.
 
 ## Event.Pipe.g_lib
 
 `lib ('libmint-event')`
 
-
+Global library handle.
 
 ## Event.Pipe.getHandle
 
-`def (self)`
+`def (const self)`
 
 
 Returns the handle used by [[Event.Watcher|event.watcher#EventWatcher]].
@@ -81,7 +81,7 @@ Returns the handle used by [[Event.Watcher|event.watcher#EventWatcher]].
 
 ## Event.Pipe.getReadHandle
 
-`def (self)`
+`def (const self)`
 
 
 Returns a handle useable by [[Event.Watcher|event.watcher#EventWatcher]] to wait for data on the
@@ -90,7 +90,7 @@ read end of the pipe.
 
 ## Event.Pipe.getWriteHandle
 
-`def (self)`
+`def (const self)`
 
 
 Returns a handle useable by [[Event.Watcher|event.watcher#EventWatcher]] to wait for data on the

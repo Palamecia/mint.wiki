@@ -28,9 +28,8 @@
 | `+`  | [finalizeConnexion](#NetworkUdpIpfinalizeConnexion) |  |
 | `-` `@`  | [g_lib](#NetworkUdpIpg_lib) |  |
 | `+`  | [getAddress](#NetworkUdpIpgetAddress) |  |
-| `+`  | [getDescriptor](#NetworkUdpIpgetDescriptor) |  |
-| `+`  | [getHandle](#NetworkUdpIpgetHandle) |  |
 | `+`  | [getPort](#NetworkUdpIpgetPort) |  |
+| `+`  | [getSocket](#NetworkUdpIpgetSocket) |  |
 | `+`  | [isNonBlocking](#NetworkUdpIpisNonBlocking) |  |
 | `+`  | [listen](#NetworkUdpIplisten) |  |
 | `+`  | [new](#NetworkUdpIpnew) |  |
@@ -39,8 +38,7 @@
 | `+`  | [read](#NetworkUdpIpread) |  |
 | `+`  | [setNonBlocking](#NetworkUdpIpsetNonBlocking) |  |
 | `-`  | [setSocket](#NetworkUdpIpsetSocket) |  |
-| `-`  | [socket_fd](#NetworkUdpIpsocket_fd) |  |
-| `-`  | [socket_handle](#NetworkUdpIpsocket_handle) |  |
+| `-`  | [socket](#NetworkUdpIpsocket) |  |
 | `+`  | [write](#NetworkUdpIpwrite) |  |
 
 
@@ -78,31 +76,25 @@
 
 ## Network.UdpIp.getAddress
 
-`def (self)`
-
-
-
-## Network.UdpIp.getDescriptor
-
-`def (self)`
-
-
-
-## Network.UdpIp.getHandle
-
-`def (self)`
+`def (const self)`
 
 
 
 ## Network.UdpIp.getPort
 
-`def (self)`
+`def (const self)`
+
+
+
+## Network.UdpIp.getSocket
+
+`def (const self)`
 
 
 
 ## Network.UdpIp.isNonBlocking
 
-`def (self)`
+`def (const self)`
 
 
 
@@ -148,13 +140,7 @@
 
 
 
-## Network.UdpIp.socket_fd
-
-`none`
-
-
-
-## Network.UdpIp.socket_handle
+## Network.UdpIp.socket
 
 `none`
 

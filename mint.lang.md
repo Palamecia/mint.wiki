@@ -6,20 +6,46 @@
 This module provides functions to extend the language abilities.
 
 
+# Enums
+
+## ExitStatus
+
+
+This enum provides standard values to use with the `exit` keyword.
+
+
+| Constant | Value | Description |
+|----------|-------|-------------|
+| [Failure](#ExitStatusFailure) | `1` | Unsuccessful execution of the script. |
+| [Success](#ExitStatusSuccess) | `0` | Successful execution of the script. |
+
+
 # Functions
 
-* [create_global](#create_global)
+* [createGlobal](#createGlobal)
 * [eval](#eval)
 * [exec](#exec)
 * [globals](#globals)
-* [is_defined](#is_defined)
-* [is_main](#is_main)
+* [isDefined](#isDefined)
+* [isMain](#isMain)
 * [locals](#locals)
 * [types](#types)
 
 # Descriptions
 
-## create_global
+## ExitStatus.Failure
+
+`1`
+
+Unsuccessful execution of the script.
+
+## ExitStatus.Success
+
+`0`
+
+Successful execution of the script.
+
+## createGlobal
 
 `def (name, value = none, object = none)`
 
@@ -71,7 +97,7 @@ Returns an hash containing each global variables name mapped to its value. If
 otherwise the variables of the root package are used.
 
 
-## is_defined
+## isDefined
 
 `def (expr)`
 
@@ -81,13 +107,13 @@ allow to apply the `defined` operator to the result of an expression.
 
 Example :
 ```mint
-if is_defined(var = object.getOptionalValue()) {
+if isDefined(var = object.getOptionalValue()) {
     // use var
 }
 ```
 
 
-## is_main
+## isMain
 
 `def ()`
 

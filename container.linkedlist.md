@@ -24,48 +24,48 @@ list and iterators to items rather than indexes, use [[LinkedList|container.link
 
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
-| `-` `class` | [Data](#LinkedListData) |  |
-| `+` `class` | [Node](#LinkedListNode) | This class store the context of a node of a LinkedList|container.linkedlist#L... |
-| `+`  | [append](#LinkedListappend) | Inserts `value` at the end of the list.  |
-| `+`  | [clear](#LinkedListclear) | Removes all the elements of the list.  |
-| `+`  | [contains](#LinkedListcontains) | Returns `true` if the list contains `value` ; otherwise returns `false` .  |
-| `+`  | [count](#LinkedListcount) | Returns the number of occurrences of `value` in the list.  |
-| `+`  | [data](#LinkedListdata) | Returns an `array` containing each elements of the list.  |
-| `+`  | [delete](#LinkedListdelete) | Cleans up the list instance.  |
-| `+`  | [each](#LinkedListeach) | Apply the `func` function to each elements of the list.  |
-| `+`  | [first](#LinkedListfirst) | Returns the first element of the list. If the list is empty, `none` is return... |
-| `+`  | [firstNode](#LinkedListfirstNode) | Returns the first node of the list. If the list is empty, `none` is returned.  |
-| `+`  | [in](#LinkedListin) | Returns an `iterator` on the elements of the list.  |
-| `+`  | [insertAfter](#LinkedListinsertAfter) | Inserts a new node storing the given `value` after the given `node` .  |
-| `+`  | [insertBefore](#LinkedListinsertBefore) | Inserts a new node storing the given `value` before the given `node` .  |
-| `+`  | [isEmpty](#LinkedListisEmpty) | Returns `true` if the list is empty; otherwise returns `false` .  |
-| `+`  | [last](#LinkedListlast) | Returns the last element of the list. If the list is empty, `none` is returned.  |
-| `+`  | [lastNode](#LinkedListlastNode) | Returns the last node of the list. If the list is empty, `none` is returned.  |
-| `+`  | [moveAfter](#LinkedListmoveAfter) | Moves the `from` node after the `to` node.  |
-| `+`  | [moveBefore](#LinkedListmoveBefore) | Moves the `from` node before the `to` node.  |
-| `+`  | [new](#LinkedListnew) | Creates a new instance of LinkedList. If `values` is given, the list will be ... |
-| `+`  | [nodeOf](#LinkedListnodeOf) | Returns the node of the first occurrence of `value` in the list, searching fo... |
-| `+`  | [prepend](#LinkedListprepend) | Inserts `value` at the beginning of the list.  |
-| `+`  | [remove](#LinkedListremove) | Removes the `node` element of the list and returns the next node.  |
-| `+`  | [removeAll](#LinkedListremoveAll) | Removes all the occurences of `value` in the list.  |
-| `+`  | [removeFirst](#LinkedListremoveFirst) | Removes the first element of the list.  |
-| `+`  | [removeLast](#LinkedListremoveLast) | Removes the last element of the list.  |
-| `+`  | [removeOne](#LinkedListremoveOne) | Removes the first occurence of `value` in the list.  |
-| `+`  | [replace](#LinkedListreplace) | Replaces the `node` with a new node storing the given `value` .  |
-| `-`  | [root](#LinkedListroot) |  |
-| `+`  | [size](#LinkedListsize) | Returns the number of elements in the list.  |
-| `+`  | [toArray](#LinkedListtoArray) | Converts the list to an `array` .  |
+| `-` `class` | [Data](#LinkedListData) | Internal root element data structure. |
+| `+` `class` | [Node](#LinkedListNode) | This class store the context of a node of a LinkedList. It can be retrieved w... |
+| `+` `const`  | [append](#LinkedListappend) | Inserts `value` at the end of the list.  |
+| `+` `const`  | [clear](#LinkedListclear) | Removes all the elements of the list.  |
+| `+` `const`  | [contains](#LinkedListcontains) | Returns `true` if the list contains `value` ; otherwise returns `false` .  |
+| `+` `const`  | [count](#LinkedListcount) | Returns the number of occurrences of `value` in the list.  |
+| `+` `const`  | [data](#LinkedListdata) | Returns an `array` containing each elements of the list.  |
+| `+` `const`  | [delete](#LinkedListdelete) | Cleans up the list instance.  |
+| `+` `const`  | [each](#LinkedListeach) | Apply the `func` function to each elements of the list.  |
+| `+` `const`  | [first](#LinkedListfirst) | Returns the first element of the list. If the list is empty, `none` is return... |
+| `+` `const`  | [firstNode](#LinkedListfirstNode) | Returns the first node of the list. If the list is empty, `none` is returned.  |
+| `+` `const`  | [in](#LinkedListin) | Returns an `iterator` on the elements of the list.  |
+| `+` `const`  | [insertAfter](#LinkedListinsertAfter) | Inserts a new node storing the given `value` after the given `node` .  |
+| `+` `const`  | [insertBefore](#LinkedListinsertBefore) | Inserts a new node storing the given `value` before the given `node` .  |
+| `+` `const`  | [isEmpty](#LinkedListisEmpty) | Returns `true` if the list is empty; otherwise returns `false` .  |
+| `+` `const`  | [last](#LinkedListlast) | Returns the last element of the list. If the list is empty, `none` is returned.  |
+| `+` `const`  | [lastNode](#LinkedListlastNode) | Returns the last node of the list. If the list is empty, `none` is returned.  |
+| `+` `const`  | [moveAfter](#LinkedListmoveAfter) | Moves the `from` node after the `to` node.  |
+| `+` `const`  | [moveBefore](#LinkedListmoveBefore) | Moves the `from` node before the `to` node.  |
+| `+` `const`  | [new](#LinkedListnew) | Creates a new instance of LinkedList. If `values` is given, the list will be ... |
+| `+` `const`  | [nodeOf](#LinkedListnodeOf) | Returns the node of the first occurrence of `value` in the list, searching fo... |
+| `+` `const`  | [prepend](#LinkedListprepend) | Inserts `value` at the beginning of the list.  |
+| `+` `const`  | [remove](#LinkedListremove) | Removes the `node` element of the list and returns the next node.  |
+| `+` `const`  | [removeAll](#LinkedListremoveAll) | Removes all the occurences of `value` in the list.  |
+| `+` `const`  | [removeFirst](#LinkedListremoveFirst) | Removes the first element of the list.  |
+| `+` `const`  | [removeLast](#LinkedListremoveLast) | Removes the last element of the list.  |
+| `+` `const`  | [removeOne](#LinkedListremoveOne) | Removes the first occurence of `value` in the list.  |
+| `+` `const`  | [replace](#LinkedListreplace) | Replaces the `node` with a new node storing the given `value` .  |
+| `-`  | [root](#LinkedListroot) | Root element data. |
+| `+` `const`  | [size](#LinkedListsize) | Returns the number of elements in the list.  |
+| `+` `const`  | [toArray](#LinkedListtoArray) | Converts the list to an `array` .  |
 
 ## LinkedList.Data
 
-
+Internal root element data structure.
 
 ### Members
 
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
-| `+`  | [back](#LinkedListDataback) |  |
-| `+`  | [front](#LinkedListDatafront) |  |
+| `+`  | [back](#LinkedListDataback) | Last element of the list. |
+| `+`  | [front](#LinkedListDatafront) | First element of the list. |
 
 ## LinkedList.Node
 
@@ -78,18 +78,18 @@ retrieved with [[LinkedList.firstNode|container.linkedlist#LinkedListfirstNode]]
 
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
-| `+`  | [getNext](#LinkedListNodegetNext) | Returns the next node. If `self` is the last node, `none` is returned.  |
-| `+`  | [getPrevious](#LinkedListNodegetPrevious) | Returns the previous node. If `self` is the first node, `none` is returned.  |
-| `+`  | [getValue](#LinkedListNodegetValue) | Returns the value of the node.  |
-| `+`  | [insertNext](#LinkedListNodeinsertNext) | Inserts a next node.  |
-| `+`  | [insertPrevious](#LinkedListNodeinsertPrevious) | Inserts a previous node.  |
-| `-`  | [list](#LinkedListNodelist) |  |
-| `+`  | [new](#LinkedListNodenew) | Creates a new node storing `value` into the `list` context.  |
-| `-`  | [next](#LinkedListNodenext) |  |
-| `-`  | [prev](#LinkedListNodeprev) |  |
-| `+`  | [remove](#LinkedListNoderemove) | Removes the node.  |
-| `+`  | [replace](#LinkedListNodereplace) | Replaces the node.  |
-| `-`  | [value](#LinkedListNodevalue) |  |
+| `+` `const`  | [getNext](#LinkedListNodegetNext) | Returns the next node. If `self` is the last node, `none` is returned.  |
+| `+` `const`  | [getPrevious](#LinkedListNodegetPrevious) | Returns the previous node. If `self` is the first node, `none` is returned.  |
+| `+` `const`  | [getValue](#LinkedListNodegetValue) | Returns the value of the node.  |
+| `+` `const`  | [insertNext](#LinkedListNodeinsertNext) | Inserts a next node.  |
+| `+` `const`  | [insertPrevious](#LinkedListNodeinsertPrevious) | Inserts a previous node.  |
+| `-`  | [list](#LinkedListNodelist) | List element data |
+| `+` `const`  | [new](#LinkedListNodenew) | Creates a new node storing `value` into the `list` context.  |
+| `-`  | [next](#LinkedListNodenext) | Next node in the list |
+| `-`  | [prev](#LinkedListNodeprev) | Previous node in the list |
+| `+` `const`  | [remove](#LinkedListNoderemove) | Removes the node.  |
+| `+` `const`  | [replace](#LinkedListNodereplace) | Replaces the node.  |
+| `-`  | [value](#LinkedListNodevalue) | Node value |
 
 
 # Descriptions
@@ -98,17 +98,17 @@ retrieved with [[LinkedList.firstNode|container.linkedlist#LinkedListfirstNode]]
 
 `null`
 
-
+Last element of the list.
 
 ## LinkedList.Data.front
 
 `null`
 
-
+First element of the list.
 
 ## LinkedList.Node.getNext
 
-`def (self)`
+`def (const self)`
 
 
 Returns the next node. If `self` is the last node, `none` is
@@ -117,7 +117,7 @@ returned.
 
 ## LinkedList.Node.getPrevious
 
-`def (self)`
+`def (const self)`
 
 
 Returns the previous node. If `self` is the first node, `none` is
@@ -126,7 +126,7 @@ returned.
 
 ## LinkedList.Node.getValue
 
-`def (self)`
+`def (const self)`
 
 
 Returns the value of the node.
@@ -152,7 +152,7 @@ Inserts a previous node.
 
 `null`
 
-
+List element data
 
 ## LinkedList.Node.new
 
@@ -166,13 +166,13 @@ Creates a new node storing `value` into the `list` context.
 
 `null`
 
-
+Next node in the list
 
 ## LinkedList.Node.prev
 
 `null`
 
-
+Previous node in the list
 
 ## LinkedList.Node.remove
 
@@ -194,7 +194,7 @@ Replaces the node.
 
 `none`
 
-
+Node value
 
 ## LinkedList.append
 
@@ -214,7 +214,7 @@ Removes all the elements of the list.
 
 ## LinkedList.contains
 
-`def (self, value)`
+`def (const self, value)`
 
 
 Returns `true` if the list contains `value` ; otherwise returns `false` .
@@ -222,7 +222,7 @@ Returns `true` if the list contains `value` ; otherwise returns `false` .
 
 ## LinkedList.count
 
-`def (self, value)`
+`def (const self, value)`
 
 
 Returns the number of occurrences of `value` in the list.
@@ -230,7 +230,7 @@ Returns the number of occurrences of `value` in the list.
 
 ## LinkedList.data
 
-`def (self)`
+`def (const self)`
 
 
 Returns an `array` containing each elements of the list.
@@ -246,7 +246,7 @@ Cleans up the list instance.
 
 ## LinkedList.each
 
-`def (self, func)`
+`def (const self, func)`
 
 
 Apply the `func` function to each elements of the list.
@@ -254,7 +254,7 @@ Apply the `func` function to each elements of the list.
 
 ## LinkedList.first
 
-`def (self)`
+`def (const self)`
 
 
 Returns the first element of the list. If the list is empty, `none` is
@@ -263,7 +263,7 @@ returned.
 
 ## LinkedList.firstNode
 
-`def (self)`
+`def (const self)`
 
 
 Returns the first node of the list. If the list is empty, `none` is
@@ -272,13 +272,13 @@ returned.
 
 ## LinkedList.in
 
-`def (self)`
+`def (const self)`
 
 
 Returns an `iterator` on the elements of the list.
 
 
-`def (self, value)`
+`def (const self, const value)`
 
 
 Returns `true` if the list contains `value` ; otherwise returns `false` .
@@ -302,7 +302,7 @@ Inserts a new node storing the given `value` before the given `node` .
 
 ## LinkedList.isEmpty
 
-`def (self)`
+`def (const self)`
 
 
 Returns `true` if the list is empty; otherwise returns `false` .
@@ -310,7 +310,7 @@ Returns `true` if the list is empty; otherwise returns `false` .
 
 ## LinkedList.last
 
-`def (self)`
+`def (const self)`
 
 
 Returns the last element of the list. If the list is empty, `none` is
@@ -319,7 +319,7 @@ returned.
 
 ## LinkedList.lastNode
 
-`def (self)`
+`def (const self)`
 
 
 Returns the last node of the list. If the list is empty, `none` is
@@ -353,7 +353,7 @@ be initialized with the given values.
 
 ## LinkedList.nodeOf
 
-`def (self, value, from = none)`
+`def (const self, value, from = none)`
 
 
 Returns the node of the first occurrence of `value` in the list,
@@ -421,11 +421,11 @@ Replaces the `node` with a new node storing the given `value` .
 
 `null`
 
-
+Root element data.
 
 ## LinkedList.size
 
-`def (self)`
+`def (const self)`
 
 
 Returns the number of elements in the list.
@@ -433,7 +433,7 @@ Returns the number of elements in the list.
 
 ## LinkedList.toArray
 
-`def (self)`
+`def (const self)`
 
 
 Converts the list to an `array` .

@@ -1,82 +1,85 @@
-* [[codec|codec]]
-   * [[iconv|codec.iconv]]
-   * [[mimetypes|codec.mimetypes]]
-* [[container|container]]
-   * [[linkedlist|container.linkedlist]]
-   * [[list|container.list]]
-   * [[map|container.map]]
-   * [[queue|container.queue]]
-   * [[redblacktree|container.redblacktree]]
-   * [[set|container.set]]
-   * [[stack|container.stack]]
-* [[event|event]]
-   * [[event|event.event]]
-   * [[file|event.file]]
-   * [[pipe|event.pipe]]
-   * [[signal|event.signal]]
-   * [[timer|event.timer]]
-   * [[watcher|event.watcher]]
-* [[exception|exception]]
-   * [[container|exception.container]]
-   * [[exception|exception.exception]]
-* [[math|math]]
-* [[mint|mint]]
-   * [[assembly|mint.assembly]]
-   * [[function|mint.function]]
-   * [[garbagecollector|mint.garbagecollector]]
-   * [[inttypes|mint.inttypes]]
-   * [[lang|mint.lang]]
-   * [[lockguard|mint.lockguard]]
-   * [[operator|mint.operator]]
-   * [[range|mint.range]]
-   * [[regex|mint.regex]]
-   * [[string|mint.string]]
-   * [[type|mint.type]]
-* [[network|network]]
-   * [[channel|network.channel]]
-   * [[endpoint|network.endpoint]]
-   * [[endpoints|network.endpoints]]
-      * [[serialport|network.endpoints.serialport]]
-      * [[tcpip|network.endpoints.tcpip]]
-      * [[udpip|network.endpoints.udpip]]
-   * [[protocols|network.protocols]]
-      * [[ftp|network.protocols.ftp]]
-         * [[client|network.protocols.ftp.client]]
-         * [[message|network.protocols.ftp.message]]
-         * [[serializer|network.protocols.ftp.serializer]]
-         * [[server|network.protocols.ftp.server]]
-      * [[http|network.protocols.http]]
-         * [[client|network.protocols.http.client]]
-         * [[message|network.protocols.http.message]]
-         * [[serializer|network.protocols.http.serializer]]
-         * [[server|network.protocols.http.server]]
-   * [[scheduler|network.scheduler]]
-   * [[serializers|network.serializers]]
-      * [[data|network.serializers.data]]
-      * [[server|network.serializers.server]]
-      * [[text|network.serializers.text]]
-* [[serializer|serializer]]
-   * [[bufferedstream|serializer.bufferedstream]]
-   * [[datastream|serializer.datastream]]
-   * [[documentstream|serializer.documentstream]]
-   * [[jsonstream|serializer.jsonstream]]
-   * [[stringstream|serializer.stringstream]]
-   * [[textstream|serializer.textstream]]
-   * [[xmldomstream|serializer.xmldomstream]]
-   * [[xmlsaxstream|serializer.xmlsaxstream]]
-   * [[yamlstream|serializer.yamlstream]]
-* [[system|system]]
-   * [[date|system.date]]
-   * [[directory|system.directory]]
-   * [[file|system.file]]
-   * [[filesystem|system.filesystem]]
-   * [[locale|system.locale]]
-   * [[mutex|system.mutex]]
-   * [[os|system.os]]
-   * [[process|system.process]]
-   * [[terminal|system.terminal]]
-   * [[thread|system.thread]]
-   * [[timezone|system.timezone]]
-* [[test|test]]
-   * [[case|test.case]]
-   * [[suite|test.suite]]
+* [[codec|codec]] This module provides tool to manage data types and encodings. It allow to per...
+   * [[iconv|codec.iconv]] This module provides the Codec.Iconv class which provide a codec to convert t...
+   * [[mimetypes|codec.mimetypes]] This module provides tools to handle data mime type and encoding. It provides...
+* [[container|container]] This module provides container classes to store a set of objects with differe...
+   * [[linkedlist|container.linkedlist]] This module provides the LinkedList class which store objects with a constant...
+   * [[list|container.list]] This module provides the List class which store objects sequentially in memory. 
+   * [[map|container.map]] This module provides the Map class which store objects and provides fast look...
+   * [[queue|container.queue]] This module provides the Queue class which store objects and retrives them wi...
+   * [[redblacktree|container.redblacktree]] This module provides the RedBlackTree class which is a low level class to sto...
+   * [[set|container.set]] This module provides the Set class which store unique objects and provides fa...
+   * [[stack|container.stack]] This module provides the Stack class which store objects and retrives them wi...
+* [[event|event]] This module provides event driven classes and event scedulers. The core class...
+   * [[event|event.event]] This module provides the Event.Event class which provides a basic event imple...
+   * [[file|event.file]] This module provides the Event.File class which provides a waitable file impl...
+   * [[pipe|event.pipe]] This module provides the Event.Pipe class which provides a one-way waitable c...
+   * [[timer|event.timer]] This module provides the Event.Timer class which provides a waitable timer im...
+   * [[watcher|event.watcher]] This module provides the Event.Watcher class which is the main class of the E...
+* [[exception|exception]] This module provides classes to store the context of exceptions. Classes of t...
+   * [[container|exception.container]] This module provides classes to store exception contexts raised by the [[cont...
+   * [[exception|exception.exception]] This module provides the Exception class which is a base class to create exce...
+   * [[system|exception.system]] This module provides classes to store exception contexts raised by the [[syst...
+* [[math|math]] This module provides a set of functions to compute common mathematical operat...
+* [[mint|mint]] This module provides classes and functions to extends the language abilities.
+   * [[assembly|mint.assembly]] This module provides functions to extract the assembly from a mint object. 
+   * [[commandlineparser|mint.commandlineparser]] This module provides tools to parse the script's command line arguments. 
+   * [[enum|mint.enum]] This module provides a set of functions to perform extra operations on enums. 
+   * [[function|mint.function]] This module provides tools to extend functions capabilities. 
+   * [[garbagecollector|mint.garbagecollector]] This module provides tools to manage the garbage collector. 
+   * [[hash|mint.hash]] This module provides a set of functions to perform extra operations on hashes. 
+   * [[inttypes|mint.inttypes]] This module provides fixed size integer types. 
+   * [[lang|mint.lang]] This module provides functions to extend the language abilities. 
+   * [[lockguard|mint.lockguard]] This module provides the LockGuard class which allow to perform a scoped Syst...
+   * [[operator|mint.operator]] This module provides functions to perform operator calls. 
+   * [[range|mint.range]] This module provides a set of functions to perform operations on a range of e...
+   * [[regex|mint.regex]] This module provides tools to extend regular expressions capabilities. 
+   * [[string|mint.string]] This module provides a set of functions to perform extra operations on strings. 
+   * [[type|mint.type]] This module provides functions to manage types. 
+* [[network|network]] 
+   * [[channel|network.channel]] 
+   * [[endpoint|network.endpoint]] 
+   * [[endpoints|network.endpoints]] 
+      * [[serialport|network.endpoints.serialport]] 
+      * [[tcpip|network.endpoints.tcpip]] 
+      * [[udpip|network.endpoints.udpip]] 
+   * [[protocols|network.protocols]] 
+      * [[ftp|network.protocols.ftp]] 
+         * [[client|network.protocols.ftp.client]] 
+         * [[message|network.protocols.ftp.message]] 
+         * [[serializer|network.protocols.ftp.serializer]] 
+         * [[server|network.protocols.ftp.server]] 
+      * [[http|network.protocols.http]] 
+         * [[client|network.protocols.http.client]] 
+         * [[message|network.protocols.http.message]] 
+         * [[serializer|network.protocols.http.serializer]] 
+         * [[server|network.protocols.http.server]] 
+   * [[scheduler|network.scheduler]] 
+   * [[serializers|network.serializers]] 
+      * [[data|network.serializers.data]] 
+      * [[server|network.serializers.server]] 
+      * [[text|network.serializers.text]] 
+* [[serializer|serializer]] This module provides convenient classes for reading and writing data. It also...
+   * [[bufferedstream|serializer.bufferedstream]] This module provides the BufferedStream class which add reading conveniant me...
+   * [[datastream|serializer.datastream]] This module provides the DataStream class which allow to manipulate raw data. 
+   * [[documentstream|serializer.documentstream]] This module provides the DocumentStream class which add location informations...
+   * [[jsonstream|serializer.jsonstream]] This module provides the DataStream class which allow to read and write JSON ...
+   * [[stringstream|serializer.stringstream]] This module provides the StringStream class which allow to use a string objec...
+   * [[textstream|serializer.textstream]] This module provides the TextStream class which implement a stream interface ...
+   * [[xmldomstream|serializer.xmldomstream]] This module provides the XmlDomStream class which allow to read and write XML...
+   * [[xmlsaxstream|serializer.xmlsaxstream]] This module provides the XmlSaxStream class which allow to read and write XML...
+   * [[yamlstream|serializer.yamlstream]] This module provides the YamlStream class which allow to read and write YAML ...
+* [[system|system]] This module provides classes and functions to interacte with the operating sy...
+   * [[date|system.date]] This module provides the System.Date class which allow interactions with the ...
+   * [[directory|system.directory]] This module provides the System.Directory class which allow interactions with...
+   * [[file|system.file]] This module provides the System.File class which allow interactions with the ...
+   * [[filesystem|system.filesystem]] This module provides tools to manage the file system informations. 
+   * [[locale|system.locale]] This module provides the System.Locale class which provides access to the loc...
+   * [[mutex|system.mutex]] This module provides the System.Mutex class which provides access serializati...
+   * [[os|system.os]] This module provides tools to manage the operating system informations. 
+   * [[process|system.process]] This module provides classes and functions to manage external processes. 
+   * [[terminal|system.terminal]] This module provides tools to manage the terminal I/O. 
+   * [[thread|system.thread]] This module provides classes and functions to create multi-threaded applicati...
+   * [[timezone|system.timezone]] This module provides the System.TimeZone class which provides access to the t...
+* [[test|test]] This module provides classes allowing the implementation of unit tests. The m...
+   * [[case|test.case]] This module provides the Test.Case class which is a base class to implement t...
+   * [[suite|test.suite]] This module provides the Test.Suite class which schedule tests. 

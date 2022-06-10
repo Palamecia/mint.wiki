@@ -1,8 +1,8 @@
-* [[Codec|Package Codec]]
-* [[Event|Package Event]]
-* [[GarbageCollector|Package GarbageCollector]]
-* [[Network|Package Network]]
-   * [[Ftp|Package Network.Ftp]]
-   * [[Http|Package Network.Http]]
-* [[System|Package System]]
-* [[Test|Package Test]]
+* [[Codec|Package Codec]] The `Codec` package provides classes to convert text from/to UTF-8. It allow ...
+* [[Event|Package Event]] The `Event` package provides classes to send and schedule events. The core cl...
+* [[GarbageCollector|Package GarbageCollector]] The `GarbageCollector` package provides functions to manage the garbage colle...
+* [[Network|Package Network]] 
+   * [[Ftp|Package Network.Ftp]] 
+   * [[Http|Package Network.Http]] 
+* [[System|Package System]] The `System` package provides classes and functions to interacte with the ope...
+* [[Test|Package Test]] The `Test` package provides classes allowing the implementation of unit tests...

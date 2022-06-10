@@ -2,7 +2,7 @@
 
 
 
-The `Event` package provide classes to send and schedule events. The core class
+The `Event` package provides classes to send and schedule events. The core class
 of this package is [[Event.Watcher|event.watcher#EventWatcher]] which schedule events. Most of the classes
 of this package can be activated to trigger the watcher.
 
@@ -35,7 +35,6 @@ performe inter-thread communication.
 * [[Event.Event|event.event#EventEvent]]
 * [[Event.File|event.file#EventFile]]
 * [[Event.Pipe|event.pipe#EventPipe]]
-* [[Event.Signal|event.signal#EventSignal]]
 * [[Event.Timer|event.timer#EventTimer]]
 * [[Event.Watcher|event.watcher#EventWatcher]]
 

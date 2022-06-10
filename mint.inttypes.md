@@ -11,154 +11,178 @@ This module provides fixed size integer types.
 ## int16
 
 
-This class provides an integer representation encoded on 16 bits.
+This class provides a signed integer representation encoded on 16 bits.
 
 
 ### Members
 
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
-| `+`  | [!=](#int16-1) |  |
-| `+`  | [%](#int16-2) |  |
-| `+`  | [&](#int16-3) |  |
-| `+`  | [&&](#int16-4) |  |
-| `+`  | [*](#int16-5) |  |
-| `+`  | [**](#int16-6) |  |
-| `+`  | [+](#int16-7) |  |
-| `+`  | [++](#int16-8) |  |
-| `+`  | [-](#int16-) |  |
-| `+`  | [--](#int16--) |  |
-| `+`  | [/](#int16-9) |  |
-| `+`  | [:=](#int16-10) |  |
-| `+`  | [<](#int16-11) |  |
-| `+`  | [<<](#int16-12) |  |
-| `+`  | [<=](#int16-13) |  |
-| `+`  | [==](#int16-14) |  |
-| `+`  | [>](#int16-15) |  |
-| `+`  | [>=](#int16-16) |  |
-| `+`  | [>>](#int16-17) |  |
-| `+`  | [^](#int16-18) |  |
-| `-` `@`  | [g_lib](#int16g_lib) |  |
-| `+`  | [new](#int16new) | Creates a new integer initialized to `value` .  |
-| `+`  | [toNumber](#int16toNumber) |  |
-| `-`  | [value](#int16value) |  |
-| `+`  | [|](#int16-19) |  |
-| `+`  | [||](#int16-20) |  |
-| `+`  | [~](#int16-21) |  |
+| `+` `const`  | [!](#int16-1) | Returns the result of the `!` operator applied to `self` .  |
+| `+` `const`  | [!=](#int16-2) | Returns the result of the `!=` operator applied to `self` and `other` .  |
+| `+` `const`  | [%](#int16-3) | Returns the result of the `%` operator applied to `self` and `other` .  |
+| `+` `const`  | [&](#int16-4) | Returns the result of the `&` operator applied to `self` and `other` .  |
+| `+` `const`  | [&&](#int16-5) | Returns the result of the `&&` operator applied to `self` and `other` .  |
+| `+` `const`  | [()](#int16-6) | Returns the result of the `()` operator applied to `self` .  |
+| `+` `const`  | [*](#int16-7) | Returns the result of the `*` operator applied to `self` and `other` .  |
+| `+` `const`  | [**](#int16-8) | Returns the result of the `**` operator applied to `self` and `other` .  |
+| `+` `const`  | [+](#int16-9) | Returns the result of the `+` operator applied to `self` and `other` .  |
+| `+` `const`  | [++](#int16-10) | Returns the result of the `++` operator applied to `self` .  |
+| `+` `const`  | [-](#int16-) | Returns the result of the `-` operator applied to `self` and `other` .  |
+| `+` `const`  | [--](#int16--) | Returns the result of the `--` operator applied to `self` .  |
+| `+` `const`  | [..](#int16-11) | Returns the result of the `..` operator applied to `self` and `other` .  |
+| `+` `const`  | [...](#int16-12) | Returns the result of the `...` operator applied to `self` and `other` .  |
+| `+` `const`  | [/](#int16-13) | Returns the result of the `/` operator applied to `self` and `other` .  |
+| `+` `const`  | [:=](#int16-14) | Returns the result of the `:=` operator applied to `self` and `other` .  |
+| `+` `const`  | [<](#int16-15) | Returns the result of the `<` operator applied to `self` and `other` .  |
+| `+` `const`  | [<<](#int16-16) | Returns the result of the `<<` operator applied to `self` and `other` .  |
+| `+` `const`  | [<=](#int16-17) | Returns the result of the `<=` operator applied to `self` and `other` .  |
+| `+` `const`  | [==](#int16-18) | Returns the result of the `==` operator applied to `self` and `other` .  |
+| `+` `const`  | [>](#int16-19) | Returns the result of the `>` operator applied to `self` and `other` .  |
+| `+` `const`  | [>=](#int16-20) | Returns the result of the `>=` operator applied to `self` and `other` .  |
+| `+` `const`  | [>>](#int16-21) | Returns the result of the `>>` operator applied to `self` and `other` .  |
+| `+` `const`  | [[]](#int16-22) | Returns the result of the `[]` operator applied to `self` with the given `in`... |
+| `+` `const`  | [[]=](#int16-23) | Returns the result of the `[]=` operator applied to `self` with the given `i`... |
+| `+` `const`  | [^](#int16-24) | Returns the result of the `^` operator applied to `self` and `other` .  |
+| `-`  | [d_ptr](#int16d_ptr) | Object data. |
+| `-` `@`  | [g_lib](#int16g_lib) | Global library handle. |
+| `+` `const`  | [new](#int16new) | Creates a new integer initialized to `value` .  |
+| `+` `const`  | [toNumber](#int16toNumber) | Returns the value of the object as a number.  |
+| `+` `const`  | [&#124;](#int16-25) | Returns the result of the `&#124;` operator applied to `self` and `other` .  |
+| `+` `const`  | [&#124;&#124;](#int16-26) | Returns the result of the `&#124;&#124;` operator applied to `self` and `other` .  |
+| `+` `const`  | [~](#int16-27) | Returns the result of the `~` operator applied to `self` .  |
 
 ## int32
 
 
-This class provides an integer representation encoded on 32 bits.
+This class provides a signed integer representation encoded on 32 bits.
 
 
 ### Members
 
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
-| `+`  | [!=](#int32-1) |  |
-| `+`  | [%](#int32-2) |  |
-| `+`  | [&](#int32-3) |  |
-| `+`  | [&&](#int32-4) |  |
-| `+`  | [*](#int32-5) |  |
-| `+`  | [**](#int32-6) |  |
-| `+`  | [+](#int32-7) |  |
-| `+`  | [++](#int32-8) |  |
-| `+`  | [-](#int32-) |  |
-| `+`  | [--](#int32--) |  |
-| `+`  | [/](#int32-9) |  |
-| `+`  | [:=](#int32-10) |  |
-| `+`  | [<](#int32-11) |  |
-| `+`  | [<<](#int32-12) |  |
-| `+`  | [<=](#int32-13) |  |
-| `+`  | [==](#int32-14) |  |
-| `+`  | [>](#int32-15) |  |
-| `+`  | [>=](#int32-16) |  |
-| `+`  | [>>](#int32-17) |  |
-| `+`  | [^](#int32-18) |  |
-| `-` `@`  | [g_lib](#int32g_lib) |  |
-| `+`  | [new](#int32new) | Creates a new integer initialized to `value` .  |
-| `+`  | [toNumber](#int32toNumber) |  |
-| `-`  | [value](#int32value) |  |
-| `+`  | [|](#int32-19) |  |
-| `+`  | [||](#int32-20) |  |
-| `+`  | [~](#int32-21) |  |
+| `+` `const`  | [!](#int32-1) | Returns the result of the `!` operator applied to `self` .  |
+| `+` `const`  | [!=](#int32-2) | Returns the result of the `!=` operator applied to `self` and `other` .  |
+| `+` `const`  | [%](#int32-3) | Returns the result of the `%` operator applied to `self` and `other` .  |
+| `+` `const`  | [&](#int32-4) | Returns the result of the `&` operator applied to `self` and `other` .  |
+| `+` `const`  | [&&](#int32-5) | Returns the result of the `&&` operator applied to `self` and `other` .  |
+| `+` `const`  | [()](#int32-6) | Returns the result of the `()` operator applied to `self` .  |
+| `+` `const`  | [*](#int32-7) | Returns the result of the `*` operator applied to `self` and `other` .  |
+| `+` `const`  | [**](#int32-8) | Returns the result of the `**` operator applied to `self` and `other` .  |
+| `+` `const`  | [+](#int32-9) | Returns the result of the `+` operator applied to `self` and `other` .  |
+| `+` `const`  | [++](#int32-10) | Returns the result of the `++` operator applied to `self` .  |
+| `+` `const`  | [-](#int32-) | Returns the result of the `-` operator applied to `self` and `other` .  |
+| `+` `const`  | [--](#int32--) | Returns the result of the `--` operator applied to `self` .  |
+| `+` `const`  | [..](#int32-11) | Returns the result of the `..` operator applied to `self` and `other` .  |
+| `+` `const`  | [...](#int32-12) | Returns the result of the `...` operator applied to `self` and `other` .  |
+| `+` `const`  | [/](#int32-13) | Returns the result of the `/` operator applied to `self` and `other` .  |
+| `+` `const`  | [:=](#int32-14) | Returns the result of the `:=` operator applied to `self` and `other` .  |
+| `+` `const`  | [<](#int32-15) | Returns the result of the `<` operator applied to `self` and `other` .  |
+| `+` `const`  | [<<](#int32-16) | Returns the result of the `<<` operator applied to `self` and `other` .  |
+| `+` `const`  | [<=](#int32-17) | Returns the result of the `<=` operator applied to `self` and `other` .  |
+| `+` `const`  | [==](#int32-18) | Returns the result of the `==` operator applied to `self` and `other` .  |
+| `+` `const`  | [>](#int32-19) | Returns the result of the `>` operator applied to `self` and `other` .  |
+| `+` `const`  | [>=](#int32-20) | Returns the result of the `>=` operator applied to `self` and `other` .  |
+| `+` `const`  | [>>](#int32-21) | Returns the result of the `>>` operator applied to `self` and `other` .  |
+| `+` `const`  | [[]](#int32-22) | Returns the result of the `[]` operator applied to `self` with the given `in`... |
+| `+` `const`  | [[]=](#int32-23) | Returns the result of the `[]=` operator applied to `self` with the given `i`... |
+| `+` `const`  | [^](#int32-24) | Returns the result of the `^` operator applied to `self` and `other` .  |
+| `-`  | [d_ptr](#int32d_ptr) | Object data. |
+| `-` `@`  | [g_lib](#int32g_lib) | Global library handle. |
+| `+` `const`  | [new](#int32new) | Creates a new integer initialized to `value` .  |
+| `+` `const`  | [toNumber](#int32toNumber) | Returns the value of the object as a number.  |
+| `+` `const`  | [&#124;](#int32-25) | Returns the result of the `&#124;` operator applied to `self` and `other` .  |
+| `+` `const`  | [&#124;&#124;](#int32-26) | Returns the result of the `&#124;&#124;` operator applied to `self` and `other` .  |
+| `+` `const`  | [~](#int32-27) | Returns the result of the `~` operator applied to `self` .  |
 
 ## int64
 
 
-This class provides an integer representation encoded on 64 bits.
+This class provides a signed integer representation encoded on 64 bits.
 
 
 ### Members
 
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
-| `+`  | [!=](#int64-1) |  |
-| `+`  | [%](#int64-2) |  |
-| `+`  | [&](#int64-3) |  |
-| `+`  | [&&](#int64-4) |  |
-| `+`  | [*](#int64-5) |  |
-| `+`  | [**](#int64-6) |  |
-| `+`  | [+](#int64-7) |  |
-| `+`  | [++](#int64-8) |  |
-| `+`  | [-](#int64-) |  |
-| `+`  | [--](#int64--) |  |
-| `+`  | [/](#int64-9) |  |
-| `+`  | [:=](#int64-10) |  |
-| `+`  | [<](#int64-11) |  |
-| `+`  | [<<](#int64-12) |  |
-| `+`  | [<=](#int64-13) |  |
-| `+`  | [==](#int64-14) |  |
-| `+`  | [>](#int64-15) |  |
-| `+`  | [>=](#int64-16) |  |
-| `+`  | [>>](#int64-17) |  |
-| `+`  | [^](#int64-18) |  |
-| `-` `@`  | [g_lib](#int64g_lib) |  |
-| `+`  | [new](#int64new) | Creates a new integer initialized to `value` .  |
-| `+`  | [toNumber](#int64toNumber) |  |
-| `-`  | [value](#int64value) |  |
-| `+`  | [|](#int64-19) |  |
-| `+`  | [||](#int64-20) |  |
-| `+`  | [~](#int64-21) |  |
+| `+` `const`  | [!](#int64-1) | Returns the result of the `!` operator applied to `self` .  |
+| `+` `const`  | [!=](#int64-2) | Returns the result of the `!=` operator applied to `self` and `other` .  |
+| `+` `const`  | [%](#int64-3) | Returns the result of the `%` operator applied to `self` and `other` .  |
+| `+` `const`  | [&](#int64-4) | Returns the result of the `&` operator applied to `self` and `other` .  |
+| `+` `const`  | [&&](#int64-5) | Returns the result of the `&&` operator applied to `self` and `other` .  |
+| `+` `const`  | [()](#int64-6) | Returns the result of the `()` operator applied to `self` .  |
+| `+` `const`  | [*](#int64-7) | Returns the result of the `*` operator applied to `self` and `other` .  |
+| `+` `const`  | [**](#int64-8) | Returns the result of the `**` operator applied to `self` and `other` .  |
+| `+` `const`  | [+](#int64-9) | Returns the result of the `+` operator applied to `self` and `other` .  |
+| `+` `const`  | [++](#int64-10) | Returns the result of the `++` operator applied to `self` .  |
+| `+` `const`  | [-](#int64-) | Returns the result of the `-` operator applied to `self` and `other` .  |
+| `+` `const`  | [--](#int64--) | Returns the result of the `--` operator applied to `self` .  |
+| `+` `const`  | [..](#int64-11) | Returns the result of the `..` operator applied to `self` and `other` .  |
+| `+` `const`  | [...](#int64-12) | Returns the result of the `...` operator applied to `self` and `other` .  |
+| `+` `const`  | [/](#int64-13) | Returns the result of the `/` operator applied to `self` and `other` .  |
+| `+` `const`  | [:=](#int64-14) | Returns the result of the `:=` operator applied to `self` and `other` .  |
+| `+` `const`  | [<](#int64-15) | Returns the result of the `<` operator applied to `self` and `other` .  |
+| `+` `const`  | [<<](#int64-16) | Returns the result of the `<<` operator applied to `self` and `other` .  |
+| `+` `const`  | [<=](#int64-17) | Returns the result of the `<=` operator applied to `self` and `other` .  |
+| `+` `const`  | [==](#int64-18) | Returns the result of the `==` operator applied to `self` and `other` .  |
+| `+` `const`  | [>](#int64-19) | Returns the result of the `>` operator applied to `self` and `other` .  |
+| `+` `const`  | [>=](#int64-20) | Returns the result of the `>=` operator applied to `self` and `other` .  |
+| `+` `const`  | [>>](#int64-21) | Returns the result of the `>>` operator applied to `self` and `other` .  |
+| `+` `const`  | [[]](#int64-22) | Returns the result of the `[]` operator applied to `self` with the given `in`... |
+| `+` `const`  | [[]=](#int64-23) | Returns the result of the `[]=` operator applied to `self` with the given `i`... |
+| `+` `const`  | [^](#int64-24) | Returns the result of the `^` operator applied to `self` and `other` .  |
+| `-`  | [d_ptr](#int64d_ptr) | Object data. |
+| `-` `@`  | [g_lib](#int64g_lib) | Global library handle. |
+| `+` `const`  | [new](#int64new) | Creates a new integer initialized to `value` .  |
+| `+` `const`  | [toNumber](#int64toNumber) | Returns the value of the object as a number.  |
+| `+` `const`  | [&#124;](#int64-25) | Returns the result of the `&#124;` operator applied to `self` and `other` .  |
+| `+` `const`  | [&#124;&#124;](#int64-26) | Returns the result of the `&#124;&#124;` operator applied to `self` and `other` .  |
+| `+` `const`  | [~](#int64-27) | Returns the result of the `~` operator applied to `self` .  |
 
 ## int8
 
 
-This class provides an integer representation encoded on 8 bits.
+This class provides a signed integer representation encoded on 8 bits.
 
 
 ### Members
 
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
-| `+`  | [!=](#int8-1) |  |
-| `+`  | [%](#int8-2) |  |
-| `+`  | [&](#int8-3) |  |
-| `+`  | [&&](#int8-4) |  |
-| `+`  | [*](#int8-5) |  |
-| `+`  | [**](#int8-6) |  |
-| `+`  | [+](#int8-7) |  |
-| `+`  | [++](#int8-8) |  |
-| `+`  | [-](#int8-) |  |
-| `+`  | [--](#int8--) |  |
-| `+`  | [/](#int8-9) |  |
-| `+`  | [:=](#int8-10) |  |
-| `+`  | [<](#int8-11) |  |
-| `+`  | [<<](#int8-12) |  |
-| `+`  | [<=](#int8-13) |  |
-| `+`  | [==](#int8-14) |  |
-| `+`  | [>](#int8-15) |  |
-| `+`  | [>=](#int8-16) |  |
-| `+`  | [>>](#int8-17) |  |
-| `+`  | [^](#int8-18) |  |
-| `-` `@`  | [g_lib](#int8g_lib) |  |
-| `+`  | [new](#int8new) | Creates a new integer initialized to `value` .  |
-| `+`  | [toNumber](#int8toNumber) |  |
-| `-`  | [value](#int8value) |  |
-| `+`  | [|](#int8-19) |  |
-| `+`  | [||](#int8-20) |  |
-| `+`  | [~](#int8-21) |  |
+| `+` `const`  | [!](#int8-1) | Returns the result of the `!` operator applied to `self` .  |
+| `+` `const`  | [!=](#int8-2) | Returns the result of the `!=` operator applied to `self` and `other` .  |
+| `+` `const`  | [%](#int8-3) | Returns the result of the `%` operator applied to `self` and `other` .  |
+| `+` `const`  | [&](#int8-4) | Returns the result of the `&` operator applied to `self` and `other` .  |
+| `+` `const`  | [&&](#int8-5) | Returns the result of the `&&` operator applied to `self` and `other` .  |
+| `+` `const`  | [()](#int8-6) | Returns the result of the `()` operator applied to `self` .  |
+| `+` `const`  | [*](#int8-7) | Returns the result of the `*` operator applied to `self` and `other` .  |
+| `+` `const`  | [**](#int8-8) | Returns the result of the `**` operator applied to `self` and `other` .  |
+| `+` `const`  | [+](#int8-9) | Returns the result of the `+` operator applied to `self` and `other` .  |
+| `+` `const`  | [++](#int8-10) | Returns the result of the `++` operator applied to `self` .  |
+| `+` `const`  | [-](#int8-) | Returns the result of the `-` operator applied to `self` and `other` .  |
+| `+` `const`  | [--](#int8--) | Returns the result of the `--` operator applied to `self` .  |
+| `+` `const`  | [..](#int8-11) | Returns the result of the `..` operator applied to `self` and `other` .  |
+| `+` `const`  | [...](#int8-12) | Returns the result of the `...` operator applied to `self` and `other` .  |
+| `+` `const`  | [/](#int8-13) | Returns the result of the `/` operator applied to `self` and `other` .  |
+| `+` `const`  | [:=](#int8-14) | Returns the result of the `:=` operator applied to `self` and `other` .  |
+| `+` `const`  | [<](#int8-15) | Returns the result of the `<` operator applied to `self` and `other` .  |
+| `+` `const`  | [<<](#int8-16) | Returns the result of the `<<` operator applied to `self` and `other` .  |
+| `+` `const`  | [<=](#int8-17) | Returns the result of the `<=` operator applied to `self` and `other` .  |
+| `+` `const`  | [==](#int8-18) | Returns the result of the `==` operator applied to `self` and `other` .  |
+| `+` `const`  | [>](#int8-19) | Returns the result of the `>` operator applied to `self` and `other` .  |
+| `+` `const`  | [>=](#int8-20) | Returns the result of the `>=` operator applied to `self` and `other` .  |
+| `+` `const`  | [>>](#int8-21) | Returns the result of the `>>` operator applied to `self` and `other` .  |
+| `+` `const`  | [[]](#int8-22) | Returns the result of the `[]` operator applied to `self` with the given `in`... |
+| `+` `const`  | [[]=](#int8-23) | Returns the result of the `[]=` operator applied to `self` with the given `i`... |
+| `+` `const`  | [^](#int8-24) | Returns the result of the `^` operator applied to `self` and `other` .  |
+| `-`  | [d_ptr](#int8d_ptr) | Object data. |
+| `-` `@`  | [g_lib](#int8g_lib) | Global library handle. |
+| `+` `const`  | [new](#int8new) | Creates a new integer initialized to `value` .  |
+| `+` `const`  | [toNumber](#int8toNumber) | Returns the value of the object as a number.  |
+| `+` `const`  | [&#124;](#int8-25) | Returns the result of the `&#124;` operator applied to `self` and `other` .  |
+| `+` `const`  | [&#124;&#124;](#int8-26) | Returns the result of the `&#124;&#124;` operator applied to `self` and `other` .  |
+| `+` `const`  | [~](#int8-27) | Returns the result of the `~` operator applied to `self` .  |
 
 ## uint16
 
@@ -170,33 +194,39 @@ This class provides an unsigned integer representation encoded on 16 bits.
 
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
-| `+`  | [!=](#uint16-1) |  |
-| `+`  | [%](#uint16-2) |  |
-| `+`  | [&](#uint16-3) |  |
-| `+`  | [&&](#uint16-4) |  |
-| `+`  | [*](#uint16-5) |  |
-| `+`  | [**](#uint16-6) |  |
-| `+`  | [+](#uint16-7) |  |
-| `+`  | [++](#uint16-8) |  |
-| `+`  | [-](#uint16-) |  |
-| `+`  | [--](#uint16--) |  |
-| `+`  | [/](#uint16-9) |  |
-| `+`  | [:=](#uint16-10) |  |
-| `+`  | [<](#uint16-11) |  |
-| `+`  | [<<](#uint16-12) |  |
-| `+`  | [<=](#uint16-13) |  |
-| `+`  | [==](#uint16-14) |  |
-| `+`  | [>](#uint16-15) |  |
-| `+`  | [>=](#uint16-16) |  |
-| `+`  | [>>](#uint16-17) |  |
-| `+`  | [^](#uint16-18) |  |
-| `-` `@`  | [g_lib](#uint16g_lib) |  |
-| `+`  | [new](#uint16new) | Creates a new integer initialized to `value` .  |
-| `+`  | [toNumber](#uint16toNumber) |  |
-| `-`  | [value](#uint16value) |  |
-| `+`  | [|](#uint16-19) |  |
-| `+`  | [||](#uint16-20) |  |
-| `+`  | [~](#uint16-21) |  |
+| `+` `const`  | [!](#uint16-1) | Returns the result of the `!` operator applied to `self` .  |
+| `+` `const`  | [!=](#uint16-2) | Returns the result of the `!=` operator applied to `self` and `other` .  |
+| `+` `const`  | [%](#uint16-3) | Returns the result of the `%` operator applied to `self` and `other` .  |
+| `+` `const`  | [&](#uint16-4) | Returns the result of the `&` operator applied to `self` and `other` .  |
+| `+` `const`  | [&&](#uint16-5) | Returns the result of the `&&` operator applied to `self` and `other` .  |
+| `+` `const`  | [()](#uint16-6) | Returns the result of the `()` operator applied to `self` .  |
+| `+` `const`  | [*](#uint16-7) | Returns the result of the `*` operator applied to `self` and `other` .  |
+| `+` `const`  | [**](#uint16-8) | Returns the result of the `**` operator applied to `self` and `other` .  |
+| `+` `const`  | [+](#uint16-9) | Returns the result of the `+` operator applied to `self` and `other` .  |
+| `+` `const`  | [++](#uint16-10) | Returns the result of the `++` operator applied to `self` .  |
+| `+` `const`  | [-](#uint16-) | Returns the result of the `-` operator applied to `self` and `other` .  |
+| `+` `const`  | [--](#uint16--) | Returns the result of the `--` operator applied to `self` .  |
+| `+` `const`  | [..](#uint16-11) | Returns the result of the `..` operator applied to `self` and `other` .  |
+| `+` `const`  | [...](#uint16-12) | Returns the result of the `...` operator applied to `self` and `other` .  |
+| `+` `const`  | [/](#uint16-13) | Returns the result of the `/` operator applied to `self` and `other` .  |
+| `+` `const`  | [:=](#uint16-14) | Returns the result of the `:=` operator applied to `self` and `other` .  |
+| `+` `const`  | [<](#uint16-15) | Returns the result of the `<` operator applied to `self` and `other` .  |
+| `+` `const`  | [<<](#uint16-16) | Returns the result of the `<<` operator applied to `self` and `other` .  |
+| `+` `const`  | [<=](#uint16-17) | Returns the result of the `<=` operator applied to `self` and `other` .  |
+| `+` `const`  | [==](#uint16-18) | Returns the result of the `==` operator applied to `self` and `other` .  |
+| `+` `const`  | [>](#uint16-19) | Returns the result of the `>` operator applied to `self` and `other` .  |
+| `+` `const`  | [>=](#uint16-20) | Returns the result of the `>=` operator applied to `self` and `other` .  |
+| `+` `const`  | [>>](#uint16-21) | Returns the result of the `>>` operator applied to `self` and `other` .  |
+| `+` `const`  | [[]](#uint16-22) | Returns the result of the `[]` operator applied to `self` with the given `in`... |
+| `+` `const`  | [[]=](#uint16-23) | Returns the result of the `[]=` operator applied to `self` with the given `i`... |
+| `+` `const`  | [^](#uint16-24) | Returns the result of the `^` operator applied to `self` and `other` .  |
+| `-`  | [d_ptr](#uint16d_ptr) | Object data. |
+| `-` `@`  | [g_lib](#uint16g_lib) | Global library handle. |
+| `+` `const`  | [new](#uint16new) | Creates a new integer initialized to `value` .  |
+| `+` `const`  | [toNumber](#uint16toNumber) | Returns the value of the object as a number.  |
+| `+` `const`  | [&#124;](#uint16-25) | Returns the result of the `&#124;` operator applied to `self` and `other` .  |
+| `+` `const`  | [&#124;&#124;](#uint16-26) | Returns the result of the `&#124;&#124;` operator applied to `self` and `other` .  |
+| `+` `const`  | [~](#uint16-27) | Returns the result of the `~` operator applied to `self` .  |
 
 ## uint32
 
@@ -208,33 +238,39 @@ This class provides an unsigned integer representation encoded on 32 bits.
 
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
-| `+`  | [!=](#uint32-1) |  |
-| `+`  | [%](#uint32-2) |  |
-| `+`  | [&](#uint32-3) |  |
-| `+`  | [&&](#uint32-4) |  |
-| `+`  | [*](#uint32-5) |  |
-| `+`  | [**](#uint32-6) |  |
-| `+`  | [+](#uint32-7) |  |
-| `+`  | [++](#uint32-8) |  |
-| `+`  | [-](#uint32-) |  |
-| `+`  | [--](#uint32--) |  |
-| `+`  | [/](#uint32-9) |  |
-| `+`  | [:=](#uint32-10) |  |
-| `+`  | [<](#uint32-11) |  |
-| `+`  | [<<](#uint32-12) |  |
-| `+`  | [<=](#uint32-13) |  |
-| `+`  | [==](#uint32-14) |  |
-| `+`  | [>](#uint32-15) |  |
-| `+`  | [>=](#uint32-16) |  |
-| `+`  | [>>](#uint32-17) |  |
-| `+`  | [^](#uint32-18) |  |
-| `-` `@`  | [g_lib](#uint32g_lib) |  |
-| `+`  | [new](#uint32new) | Creates a new integer initialized to `value` .  |
-| `+`  | [toNumber](#uint32toNumber) |  |
-| `-`  | [value](#uint32value) |  |
-| `+`  | [|](#uint32-19) |  |
-| `+`  | [||](#uint32-20) |  |
-| `+`  | [~](#uint32-21) |  |
+| `+` `const`  | [!](#uint32-1) | Returns the result of the `!` operator applied to `self` .  |
+| `+` `const`  | [!=](#uint32-2) | Returns the result of the `!=` operator applied to `self` and `other` .  |
+| `+` `const`  | [%](#uint32-3) | Returns the result of the `%` operator applied to `self` and `other` .  |
+| `+` `const`  | [&](#uint32-4) | Returns the result of the `&` operator applied to `self` and `other` .  |
+| `+` `const`  | [&&](#uint32-5) | Returns the result of the `&&` operator applied to `self` and `other` .  |
+| `+` `const`  | [()](#uint32-6) | Returns the result of the `()` operator applied to `self` .  |
+| `+` `const`  | [*](#uint32-7) | Returns the result of the `*` operator applied to `self` and `other` .  |
+| `+` `const`  | [**](#uint32-8) | Returns the result of the `**` operator applied to `self` and `other` .  |
+| `+` `const`  | [+](#uint32-9) | Returns the result of the `+` operator applied to `self` and `other` .  |
+| `+` `const`  | [++](#uint32-10) | Returns the result of the `++` operator applied to `self` .  |
+| `+` `const`  | [-](#uint32-) | Returns the result of the `-` operator applied to `self` and `other` .  |
+| `+` `const`  | [--](#uint32--) | Returns the result of the `--` operator applied to `self` .  |
+| `+` `const`  | [..](#uint32-11) | Returns the result of the `..` operator applied to `self` and `other` .  |
+| `+` `const`  | [...](#uint32-12) | Returns the result of the `...` operator applied to `self` and `other` .  |
+| `+` `const`  | [/](#uint32-13) | Returns the result of the `/` operator applied to `self` and `other` .  |
+| `+` `const`  | [:=](#uint32-14) | Returns the result of the `:=` operator applied to `self` and `other` .  |
+| `+` `const`  | [<](#uint32-15) | Returns the result of the `<` operator applied to `self` and `other` .  |
+| `+` `const`  | [<<](#uint32-16) | Returns the result of the `<<` operator applied to `self` and `other` .  |
+| `+` `const`  | [<=](#uint32-17) | Returns the result of the `<=` operator applied to `self` and `other` .  |
+| `+` `const`  | [==](#uint32-18) | Returns the result of the `==` operator applied to `self` and `other` .  |
+| `+` `const`  | [>](#uint32-19) | Returns the result of the `>` operator applied to `self` and `other` .  |
+| `+` `const`  | [>=](#uint32-20) | Returns the result of the `>=` operator applied to `self` and `other` .  |
+| `+` `const`  | [>>](#uint32-21) | Returns the result of the `>>` operator applied to `self` and `other` .  |
+| `+` `const`  | [[]](#uint32-22) | Returns the result of the `[]` operator applied to `self` with the given `in`... |
+| `+` `const`  | [[]=](#uint32-23) | Returns the result of the `[]=` operator applied to `self` with the given `i`... |
+| `+` `const`  | [^](#uint32-24) | Returns the result of the `^` operator applied to `self` and `other` .  |
+| `-`  | [d_ptr](#uint32d_ptr) | Object data. |
+| `-` `@`  | [g_lib](#uint32g_lib) | Global library handle. |
+| `+` `const`  | [new](#uint32new) | Creates a new integer initialized to `value` .  |
+| `+` `const`  | [toNumber](#uint32toNumber) | Returns the value of the object as a number.  |
+| `+` `const`  | [&#124;](#uint32-25) | Returns the result of the `&#124;` operator applied to `self` and `other` .  |
+| `+` `const`  | [&#124;&#124;](#uint32-26) | Returns the result of the `&#124;&#124;` operator applied to `self` and `other` .  |
+| `+` `const`  | [~](#uint32-27) | Returns the result of the `~` operator applied to `self` .  |
 
 ## uint64
 
@@ -246,33 +282,39 @@ This class provides an unsigned integer representation encoded on 64 bits.
 
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
-| `+`  | [!=](#uint64-1) |  |
-| `+`  | [%](#uint64-2) |  |
-| `+`  | [&](#uint64-3) |  |
-| `+`  | [&&](#uint64-4) |  |
-| `+`  | [*](#uint64-5) |  |
-| `+`  | [**](#uint64-6) |  |
-| `+`  | [+](#uint64-7) |  |
-| `+`  | [++](#uint64-8) |  |
-| `+`  | [-](#uint64-) |  |
-| `+`  | [--](#uint64--) |  |
-| `+`  | [/](#uint64-9) |  |
-| `+`  | [:=](#uint64-10) |  |
-| `+`  | [<](#uint64-11) |  |
-| `+`  | [<<](#uint64-12) |  |
-| `+`  | [<=](#uint64-13) |  |
-| `+`  | [==](#uint64-14) |  |
-| `+`  | [>](#uint64-15) |  |
-| `+`  | [>=](#uint64-16) |  |
-| `+`  | [>>](#uint64-17) |  |
-| `+`  | [^](#uint64-18) |  |
-| `-` `@`  | [g_lib](#uint64g_lib) |  |
-| `+`  | [new](#uint64new) | Creates a new integer initialized to `value` .  |
-| `+`  | [toNumber](#uint64toNumber) |  |
-| `-`  | [value](#uint64value) |  |
-| `+`  | [|](#uint64-19) |  |
-| `+`  | [||](#uint64-20) |  |
-| `+`  | [~](#uint64-21) |  |
+| `+` `const`  | [!](#uint64-1) | Returns the result of the `!` operator applied to `self` .  |
+| `+` `const`  | [!=](#uint64-2) | Returns the result of the `!=` operator applied to `self` and `other` .  |
+| `+` `const`  | [%](#uint64-3) | Returns the result of the `%` operator applied to `self` and `other` .  |
+| `+` `const`  | [&](#uint64-4) | Returns the result of the `&` operator applied to `self` and `other` .  |
+| `+` `const`  | [&&](#uint64-5) | Returns the result of the `&&` operator applied to `self` and `other` .  |
+| `+` `const`  | [()](#uint64-6) | Returns the result of the `()` operator applied to `self` .  |
+| `+` `const`  | [*](#uint64-7) | Returns the result of the `*` operator applied to `self` and `other` .  |
+| `+` `const`  | [**](#uint64-8) | Returns the result of the `**` operator applied to `self` and `other` .  |
+| `+` `const`  | [+](#uint64-9) | Returns the result of the `+` operator applied to `self` and `other` .  |
+| `+` `const`  | [++](#uint64-10) | Returns the result of the `++` operator applied to `self` .  |
+| `+` `const`  | [-](#uint64-) | Returns the result of the `-` operator applied to `self` and `other` .  |
+| `+` `const`  | [--](#uint64--) | Returns the result of the `--` operator applied to `self` .  |
+| `+` `const`  | [..](#uint64-11) | Returns the result of the `..` operator applied to `self` and `other` .  |
+| `+` `const`  | [...](#uint64-12) | Returns the result of the `...` operator applied to `self` and `other` .  |
+| `+` `const`  | [/](#uint64-13) | Returns the result of the `/` operator applied to `self` and `other` .  |
+| `+` `const`  | [:=](#uint64-14) | Returns the result of the `:=` operator applied to `self` and `other` .  |
+| `+` `const`  | [<](#uint64-15) | Returns the result of the `<` operator applied to `self` and `other` .  |
+| `+` `const`  | [<<](#uint64-16) | Returns the result of the `<<` operator applied to `self` and `other` .  |
+| `+` `const`  | [<=](#uint64-17) | Returns the result of the `<=` operator applied to `self` and `other` .  |
+| `+` `const`  | [==](#uint64-18) | Returns the result of the `==` operator applied to `self` and `other` .  |
+| `+` `const`  | [>](#uint64-19) | Returns the result of the `>` operator applied to `self` and `other` .  |
+| `+` `const`  | [>=](#uint64-20) | Returns the result of the `>=` operator applied to `self` and `other` .  |
+| `+` `const`  | [>>](#uint64-21) | Returns the result of the `>>` operator applied to `self` and `other` .  |
+| `+` `const`  | [[]](#uint64-22) | Returns the result of the `[]` operator applied to `self` with the given `in`... |
+| `+` `const`  | [[]=](#uint64-23) | Returns the result of the `[]=` operator applied to `self` with the given `i`... |
+| `+` `const`  | [^](#uint64-24) | Returns the result of the `^` operator applied to `self` and `other` .  |
+| `-`  | [d_ptr](#uint64d_ptr) | Object data. |
+| `-` `@`  | [g_lib](#uint64g_lib) | Global library handle. |
+| `+` `const`  | [new](#uint64new) | Creates a new integer initialized to `value` .  |
+| `+` `const`  | [toNumber](#uint64toNumber) | Returns the value of the object as a number.  |
+| `+` `const`  | [&#124;](#uint64-25) | Returns the result of the `&#124;` operator applied to `self` and `other` .  |
+| `+` `const`  | [&#124;&#124;](#uint64-26) | Returns the result of the `&#124;&#124;` operator applied to `self` and `other` .  |
+| `+` `const`  | [~](#uint64-27) | Returns the result of the `~` operator applied to `self` .  |
 
 ## uint8
 
@@ -284,41 +326,57 @@ This class provides an unsigned integer representation encoded on 8 bits.
 
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
-| `+`  | [!=](#uint8-1) |  |
-| `+`  | [%](#uint8-2) |  |
-| `+`  | [&](#uint8-3) |  |
-| `+`  | [&&](#uint8-4) |  |
-| `+`  | [*](#uint8-5) |  |
-| `+`  | [**](#uint8-6) |  |
-| `+`  | [+](#uint8-7) |  |
-| `+`  | [++](#uint8-8) |  |
-| `+`  | [-](#uint8-) |  |
-| `+`  | [--](#uint8--) |  |
-| `+`  | [/](#uint8-9) |  |
-| `+`  | [:=](#uint8-10) |  |
-| `+`  | [<](#uint8-11) |  |
-| `+`  | [<<](#uint8-12) |  |
-| `+`  | [<=](#uint8-13) |  |
-| `+`  | [==](#uint8-14) |  |
-| `+`  | [>](#uint8-15) |  |
-| `+`  | [>=](#uint8-16) |  |
-| `+`  | [>>](#uint8-17) |  |
-| `+`  | [^](#uint8-18) |  |
-| `-` `@`  | [g_lib](#uint8g_lib) |  |
-| `+`  | [new](#uint8new) | Creates a new integer initialized to `value` .  |
-| `+`  | [toNumber](#uint8toNumber) |  |
-| `-`  | [value](#uint8value) |  |
-| `+`  | [|](#uint8-19) |  |
-| `+`  | [||](#uint8-20) |  |
-| `+`  | [~](#uint8-21) |  |
+| `+` `const`  | [!](#uint8-1) | Returns the result of the `!` operator applied to `self` .  |
+| `+` `const`  | [!=](#uint8-2) | Returns the result of the `!=` operator applied to `self` and `other` .  |
+| `+` `const`  | [%](#uint8-3) | Returns the result of the `%` operator applied to `self` and `other` .  |
+| `+` `const`  | [&](#uint8-4) | Returns the result of the `&` operator applied to `self` and `other` .  |
+| `+` `const`  | [&&](#uint8-5) | Returns the result of the `&&` operator applied to `self` and `other` .  |
+| `+` `const`  | [()](#uint8-6) | Returns the result of the `()` operator applied to `self` .  |
+| `+` `const`  | [*](#uint8-7) | Returns the result of the `*` operator applied to `self` and `other` .  |
+| `+` `const`  | [**](#uint8-8) | Returns the result of the `**` operator applied to `self` and `other` .  |
+| `+` `const`  | [+](#uint8-9) | Returns the result of the `+` operator applied to `self` and `other` .  |
+| `+` `const`  | [++](#uint8-10) | Returns the result of the `++` operator applied to `self` .  |
+| `+` `const`  | [-](#uint8-) | Returns the result of the `-` operator applied to `self` and `other` .  |
+| `+` `const`  | [--](#uint8--) | Returns the result of the `--` operator applied to `self` .  |
+| `+` `const`  | [..](#uint8-11) | Returns the result of the `..` operator applied to `self` and `other` .  |
+| `+` `const`  | [...](#uint8-12) | Returns the result of the `...` operator applied to `self` and `other` .  |
+| `+` `const`  | [/](#uint8-13) | Returns the result of the `/` operator applied to `self` and `other` .  |
+| `+` `const`  | [:=](#uint8-14) | Returns the result of the `:=` operator applied to `self` and `other` .  |
+| `+` `const`  | [<](#uint8-15) | Returns the result of the `<` operator applied to `self` and `other` .  |
+| `+` `const`  | [<<](#uint8-16) | Returns the result of the `<<` operator applied to `self` and `other` .  |
+| `+` `const`  | [<=](#uint8-17) | Returns the result of the `<=` operator applied to `self` and `other` .  |
+| `+` `const`  | [==](#uint8-18) | Returns the result of the `==` operator applied to `self` and `other` .  |
+| `+` `const`  | [>](#uint8-19) | Returns the result of the `>` operator applied to `self` and `other` .  |
+| `+` `const`  | [>=](#uint8-20) | Returns the result of the `>=` operator applied to `self` and `other` .  |
+| `+` `const`  | [>>](#uint8-21) | Returns the result of the `>>` operator applied to `self` and `other` .  |
+| `+` `const`  | [[]](#uint8-22) | Returns the result of the `[]` operator applied to `self` with the given `in`... |
+| `+` `const`  | [[]=](#uint8-23) | Returns the result of the `[]=` operator applied to `self` with the given `i`... |
+| `+` `const`  | [^](#uint8-24) | Returns the result of the `^` operator applied to `self` and `other` .  |
+| `-`  | [d_ptr](#uint8d_ptr) | Object data. |
+| `-` `@`  | [g_lib](#uint8g_lib) | Global library handle. |
+| `+` `const`  | [new](#uint8new) | Creates a new integer initialized to `value` .  |
+| `+` `const`  | [toNumber](#uint8toNumber) | Returns the value of the object as a number.  |
+| `+` `const`  | [&#124;](#uint8-25) | Returns the result of the `&#124;` operator applied to `self` and `other` .  |
+| `+` `const`  | [&#124;&#124;](#uint8-26) | Returns the result of the `&#124;&#124;` operator applied to `self` and `other` .  |
+| `+` `const`  | [~](#uint8-27) | Returns the result of the `~` operator applied to `self` .  |
 
 
 # Descriptions
+
+## int16.!
+
+`def (self)`
+
+
+Returns the result of the `!` operator applied to `self` .
+
 
 ## int16.!=
 
 `def (self, other)`
 
+
+Returns the result of the `!=` operator applied to `self` and `other` .
 
 
 ## int16.%
@@ -326,11 +384,15 @@ This class provides an unsigned integer representation encoded on 8 bits.
 `def (self, other)`
 
 
+Returns the result of the `%` operator applied to `self` and `other` .
+
 
 ## int16.&
 
 `def (self, other)`
 
+
+Returns the result of the `&` operator applied to `self` and `other` .
 
 
 ## int16.&&
@@ -338,11 +400,23 @@ This class provides an unsigned integer representation encoded on 8 bits.
 `def (self, other)`
 
 
+Returns the result of the `&&` operator applied to `self` and `other` .
+
+
+## int16.()
+
+`def (self)`
+
+
+Returns the result of the `()` operator applied to `self` .
+
 
 ## int16.*
 
 `def (self, other)`
 
+
+Returns the result of the `*` operator applied to `self` and `other` .
 
 
 ## int16.**
@@ -350,15 +424,21 @@ This class provides an unsigned integer representation encoded on 8 bits.
 `def (self, other)`
 
 
+Returns the result of the `**` operator applied to `self` and `other` .
+
 
 ## int16.+
+
+`def (self, other)`
+
+
+Returns the result of the `+` operator applied to `self` and `other` .
+
 
 `def (self)`
 
 
-
-`def (self, other)`
-
+Returns the result of the `+` operator applied to `self` .
 
 
 ## int16.++
@@ -366,15 +446,21 @@ This class provides an unsigned integer representation encoded on 8 bits.
 `def (self)`
 
 
+Returns the result of the `++` operator applied to `self` .
+
 
 ## int16.-
+
+`def (self, other)`
+
+
+Returns the result of the `-` operator applied to `self` and `other` .
+
 
 `def (self)`
 
 
-
-`def (self, other)`
-
+Returns the result of the `-` operator applied to `self` .
 
 
 ## int16.--
@@ -382,11 +468,31 @@ This class provides an unsigned integer representation encoded on 8 bits.
 `def (self)`
 
 
+Returns the result of the `--` operator applied to `self` .
+
+
+## int16...
+
+`def (self, other)`
+
+
+Returns the result of the `..` operator applied to `self` and `other` .
+
+
+## int16....
+
+`def (self, other)`
+
+
+Returns the result of the `...` operator applied to `self` and `other` .
+
 
 ## int16./
 
 `def (self, other)`
 
+
+Returns the result of the `/` operator applied to `self` and `other` .
 
 
 ## int16.:=
@@ -394,11 +500,15 @@ This class provides an unsigned integer representation encoded on 8 bits.
 `def (self, other)`
 
 
+Returns the result of the `:=` operator applied to `self` and `other` .
+
 
 ## int16.<
 
 `def (self, other)`
 
+
+Returns the result of the `<` operator applied to `self` and `other` .
 
 
 ## int16.<<
@@ -406,11 +516,15 @@ This class provides an unsigned integer representation encoded on 8 bits.
 `def (self, other)`
 
 
+Returns the result of the `<<` operator applied to `self` and `other` .
+
 
 ## int16.<=
 
 `def (self, other)`
 
+
+Returns the result of the `<=` operator applied to `self` and `other` .
 
 
 ## int16.==
@@ -418,11 +532,15 @@ This class provides an unsigned integer representation encoded on 8 bits.
 `def (self, other)`
 
 
+Returns the result of the `==` operator applied to `self` and `other` .
+
 
 ## int16.>
 
 `def (self, other)`
 
+
+Returns the result of the `>` operator applied to `self` and `other` .
 
 
 ## int16.>=
@@ -430,11 +548,33 @@ This class provides an unsigned integer representation encoded on 8 bits.
 `def (self, other)`
 
 
+Returns the result of the `>=` operator applied to `self` and `other` .
+
 
 ## int16.>>
 
 `def (self, other)`
 
+
+Returns the result of the `>>` operator applied to `self` and `other` .
+
+
+## int16.[]
+
+`def (self, index)`
+
+
+Returns the result of the `[]` operator applied to `self` with the given
+`index` .
+
+
+## int16.[]=
+
+`def (self, index, value)`
+
+
+Returns the result of the `[]=` operator applied to `self` with the given
+`index` to set the element to `value` .
 
 
 ## int16.^
@@ -442,12 +582,20 @@ This class provides an unsigned integer representation encoded on 8 bits.
 `def (self, other)`
 
 
+Returns the result of the `^` operator applied to `self` and `other` .
+
+
+## int16.d_ptr
+
+`null`
+
+Object data.
 
 ## int16.g_lib
 
 `lib ('libmint-mint')`
 
-
+Global library handle.
 
 ## int16.new
 
@@ -459,14 +607,10 @@ Creates a new integer initialized to `value` .
 
 ## int16.toNumber
 
-`def (self)`
+`def (const self)`
 
 
-
-## int16.value
-
-`null`
-
+Returns the value of the object as a number.
 
 
 ## int16.|
@@ -474,11 +618,15 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `|` operator applied to `self` and `other` .
+
 
 ## int16.||
 
 `def (self, other)`
 
+
+Returns the result of the `||` operator applied to `self` and `other` .
 
 
 ## int16.~
@@ -486,11 +634,23 @@ Creates a new integer initialized to `value` .
 `def (self)`
 
 
+Returns the result of the `~` operator applied to `self` .
+
+
+## int32.!
+
+`def (self)`
+
+
+Returns the result of the `!` operator applied to `self` .
+
 
 ## int32.!=
 
 `def (self, other)`
 
+
+Returns the result of the `!=` operator applied to `self` and `other` .
 
 
 ## int32.%
@@ -498,11 +658,15 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `%` operator applied to `self` and `other` .
+
 
 ## int32.&
 
 `def (self, other)`
 
+
+Returns the result of the `&` operator applied to `self` and `other` .
 
 
 ## int32.&&
@@ -510,11 +674,23 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `&&` operator applied to `self` and `other` .
+
+
+## int32.()
+
+`def (self)`
+
+
+Returns the result of the `()` operator applied to `self` .
+
 
 ## int32.*
 
 `def (self, other)`
 
+
+Returns the result of the `*` operator applied to `self` and `other` .
 
 
 ## int32.**
@@ -522,15 +698,21 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `**` operator applied to `self` and `other` .
+
 
 ## int32.+
+
+`def (self, other)`
+
+
+Returns the result of the `+` operator applied to `self` and `other` .
+
 
 `def (self)`
 
 
-
-`def (self, other)`
-
+Returns the result of the `+` operator applied to `self` .
 
 
 ## int32.++
@@ -538,15 +720,21 @@ Creates a new integer initialized to `value` .
 `def (self)`
 
 
+Returns the result of the `++` operator applied to `self` .
+
 
 ## int32.-
+
+`def (self, other)`
+
+
+Returns the result of the `-` operator applied to `self` and `other` .
+
 
 `def (self)`
 
 
-
-`def (self, other)`
-
+Returns the result of the `-` operator applied to `self` .
 
 
 ## int32.--
@@ -554,11 +742,31 @@ Creates a new integer initialized to `value` .
 `def (self)`
 
 
+Returns the result of the `--` operator applied to `self` .
+
+
+## int32...
+
+`def (self, other)`
+
+
+Returns the result of the `..` operator applied to `self` and `other` .
+
+
+## int32....
+
+`def (self, other)`
+
+
+Returns the result of the `...` operator applied to `self` and `other` .
+
 
 ## int32./
 
 `def (self, other)`
 
+
+Returns the result of the `/` operator applied to `self` and `other` .
 
 
 ## int32.:=
@@ -566,11 +774,15 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `:=` operator applied to `self` and `other` .
+
 
 ## int32.<
 
 `def (self, other)`
 
+
+Returns the result of the `<` operator applied to `self` and `other` .
 
 
 ## int32.<<
@@ -578,11 +790,15 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `<<` operator applied to `self` and `other` .
+
 
 ## int32.<=
 
 `def (self, other)`
 
+
+Returns the result of the `<=` operator applied to `self` and `other` .
 
 
 ## int32.==
@@ -590,11 +806,15 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `==` operator applied to `self` and `other` .
+
 
 ## int32.>
 
 `def (self, other)`
 
+
+Returns the result of the `>` operator applied to `self` and `other` .
 
 
 ## int32.>=
@@ -602,11 +822,33 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `>=` operator applied to `self` and `other` .
+
 
 ## int32.>>
 
 `def (self, other)`
 
+
+Returns the result of the `>>` operator applied to `self` and `other` .
+
+
+## int32.[]
+
+`def (self, index)`
+
+
+Returns the result of the `[]` operator applied to `self` with the given
+`index` .
+
+
+## int32.[]=
+
+`def (self, index, value)`
+
+
+Returns the result of the `[]=` operator applied to `self` with the given
+`index` to set the element to `value` .
 
 
 ## int32.^
@@ -614,12 +856,20 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `^` operator applied to `self` and `other` .
+
+
+## int32.d_ptr
+
+`null`
+
+Object data.
 
 ## int32.g_lib
 
 `lib ('libmint-mint')`
 
-
+Global library handle.
 
 ## int32.new
 
@@ -631,14 +881,10 @@ Creates a new integer initialized to `value` .
 
 ## int32.toNumber
 
-`def (self)`
+`def (const self)`
 
 
-
-## int32.value
-
-`null`
-
+Returns the value of the object as a number.
 
 
 ## int32.|
@@ -646,11 +892,15 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `|` operator applied to `self` and `other` .
+
 
 ## int32.||
 
 `def (self, other)`
 
+
+Returns the result of the `||` operator applied to `self` and `other` .
 
 
 ## int32.~
@@ -658,11 +908,23 @@ Creates a new integer initialized to `value` .
 `def (self)`
 
 
+Returns the result of the `~` operator applied to `self` .
+
+
+## int64.!
+
+`def (self)`
+
+
+Returns the result of the `!` operator applied to `self` .
+
 
 ## int64.!=
 
 `def (self, other)`
 
+
+Returns the result of the `!=` operator applied to `self` and `other` .
 
 
 ## int64.%
@@ -670,11 +932,15 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `%` operator applied to `self` and `other` .
+
 
 ## int64.&
 
 `def (self, other)`
 
+
+Returns the result of the `&` operator applied to `self` and `other` .
 
 
 ## int64.&&
@@ -682,11 +948,23 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `&&` operator applied to `self` and `other` .
+
+
+## int64.()
+
+`def (self)`
+
+
+Returns the result of the `()` operator applied to `self` .
+
 
 ## int64.*
 
 `def (self, other)`
 
+
+Returns the result of the `*` operator applied to `self` and `other` .
 
 
 ## int64.**
@@ -694,15 +972,21 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `**` operator applied to `self` and `other` .
+
 
 ## int64.+
+
+`def (self, other)`
+
+
+Returns the result of the `+` operator applied to `self` and `other` .
+
 
 `def (self)`
 
 
-
-`def (self, other)`
-
+Returns the result of the `+` operator applied to `self` .
 
 
 ## int64.++
@@ -710,15 +994,21 @@ Creates a new integer initialized to `value` .
 `def (self)`
 
 
+Returns the result of the `++` operator applied to `self` .
+
 
 ## int64.-
+
+`def (self, other)`
+
+
+Returns the result of the `-` operator applied to `self` and `other` .
+
 
 `def (self)`
 
 
-
-`def (self, other)`
-
+Returns the result of the `-` operator applied to `self` .
 
 
 ## int64.--
@@ -726,11 +1016,31 @@ Creates a new integer initialized to `value` .
 `def (self)`
 
 
+Returns the result of the `--` operator applied to `self` .
+
+
+## int64...
+
+`def (self, other)`
+
+
+Returns the result of the `..` operator applied to `self` and `other` .
+
+
+## int64....
+
+`def (self, other)`
+
+
+Returns the result of the `...` operator applied to `self` and `other` .
+
 
 ## int64./
 
 `def (self, other)`
 
+
+Returns the result of the `/` operator applied to `self` and `other` .
 
 
 ## int64.:=
@@ -738,11 +1048,15 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `:=` operator applied to `self` and `other` .
+
 
 ## int64.<
 
 `def (self, other)`
 
+
+Returns the result of the `<` operator applied to `self` and `other` .
 
 
 ## int64.<<
@@ -750,11 +1064,15 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `<<` operator applied to `self` and `other` .
+
 
 ## int64.<=
 
 `def (self, other)`
 
+
+Returns the result of the `<=` operator applied to `self` and `other` .
 
 
 ## int64.==
@@ -762,11 +1080,15 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `==` operator applied to `self` and `other` .
+
 
 ## int64.>
 
 `def (self, other)`
 
+
+Returns the result of the `>` operator applied to `self` and `other` .
 
 
 ## int64.>=
@@ -774,11 +1096,33 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `>=` operator applied to `self` and `other` .
+
 
 ## int64.>>
 
 `def (self, other)`
 
+
+Returns the result of the `>>` operator applied to `self` and `other` .
+
+
+## int64.[]
+
+`def (self, index)`
+
+
+Returns the result of the `[]` operator applied to `self` with the given
+`index` .
+
+
+## int64.[]=
+
+`def (self, index, value)`
+
+
+Returns the result of the `[]=` operator applied to `self` with the given
+`index` to set the element to `value` .
 
 
 ## int64.^
@@ -786,12 +1130,20 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `^` operator applied to `self` and `other` .
+
+
+## int64.d_ptr
+
+`null`
+
+Object data.
 
 ## int64.g_lib
 
 `lib ('libmint-mint')`
 
-
+Global library handle.
 
 ## int64.new
 
@@ -803,14 +1155,10 @@ Creates a new integer initialized to `value` .
 
 ## int64.toNumber
 
-`def (self)`
+`def (const self)`
 
 
-
-## int64.value
-
-`null`
-
+Returns the value of the object as a number.
 
 
 ## int64.|
@@ -818,11 +1166,15 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `|` operator applied to `self` and `other` .
+
 
 ## int64.||
 
 `def (self, other)`
 
+
+Returns the result of the `||` operator applied to `self` and `other` .
 
 
 ## int64.~
@@ -830,11 +1182,23 @@ Creates a new integer initialized to `value` .
 `def (self)`
 
 
+Returns the result of the `~` operator applied to `self` .
+
+
+## int8.!
+
+`def (self)`
+
+
+Returns the result of the `!` operator applied to `self` .
+
 
 ## int8.!=
 
 `def (self, other)`
 
+
+Returns the result of the `!=` operator applied to `self` and `other` .
 
 
 ## int8.%
@@ -842,11 +1206,15 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `%` operator applied to `self` and `other` .
+
 
 ## int8.&
 
 `def (self, other)`
 
+
+Returns the result of the `&` operator applied to `self` and `other` .
 
 
 ## int8.&&
@@ -854,11 +1222,23 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `&&` operator applied to `self` and `other` .
+
+
+## int8.()
+
+`def (self)`
+
+
+Returns the result of the `()` operator applied to `self` .
+
 
 ## int8.*
 
 `def (self, other)`
 
+
+Returns the result of the `*` operator applied to `self` and `other` .
 
 
 ## int8.**
@@ -866,15 +1246,21 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `**` operator applied to `self` and `other` .
+
 
 ## int8.+
+
+`def (self, other)`
+
+
+Returns the result of the `+` operator applied to `self` and `other` .
+
 
 `def (self)`
 
 
-
-`def (self, other)`
-
+Returns the result of the `+` operator applied to `self` .
 
 
 ## int8.++
@@ -882,15 +1268,21 @@ Creates a new integer initialized to `value` .
 `def (self)`
 
 
+Returns the result of the `++` operator applied to `self` .
+
 
 ## int8.-
+
+`def (self, other)`
+
+
+Returns the result of the `-` operator applied to `self` and `other` .
+
 
 `def (self)`
 
 
-
-`def (self, other)`
-
+Returns the result of the `-` operator applied to `self` .
 
 
 ## int8.--
@@ -898,11 +1290,31 @@ Creates a new integer initialized to `value` .
 `def (self)`
 
 
+Returns the result of the `--` operator applied to `self` .
+
+
+## int8...
+
+`def (self, other)`
+
+
+Returns the result of the `..` operator applied to `self` and `other` .
+
+
+## int8....
+
+`def (self, other)`
+
+
+Returns the result of the `...` operator applied to `self` and `other` .
+
 
 ## int8./
 
 `def (self, other)`
 
+
+Returns the result of the `/` operator applied to `self` and `other` .
 
 
 ## int8.:=
@@ -910,11 +1322,15 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `:=` operator applied to `self` and `other` .
+
 
 ## int8.<
 
 `def (self, other)`
 
+
+Returns the result of the `<` operator applied to `self` and `other` .
 
 
 ## int8.<<
@@ -922,11 +1338,15 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `<<` operator applied to `self` and `other` .
+
 
 ## int8.<=
 
 `def (self, other)`
 
+
+Returns the result of the `<=` operator applied to `self` and `other` .
 
 
 ## int8.==
@@ -934,11 +1354,15 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `==` operator applied to `self` and `other` .
+
 
 ## int8.>
 
 `def (self, other)`
 
+
+Returns the result of the `>` operator applied to `self` and `other` .
 
 
 ## int8.>=
@@ -946,11 +1370,33 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `>=` operator applied to `self` and `other` .
+
 
 ## int8.>>
 
 `def (self, other)`
 
+
+Returns the result of the `>>` operator applied to `self` and `other` .
+
+
+## int8.[]
+
+`def (self, index)`
+
+
+Returns the result of the `[]` operator applied to `self` with the given
+`index` .
+
+
+## int8.[]=
+
+`def (self, index, value)`
+
+
+Returns the result of the `[]=` operator applied to `self` with the given
+`index` to set the element to `value` .
 
 
 ## int8.^
@@ -958,12 +1404,20 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `^` operator applied to `self` and `other` .
+
+
+## int8.d_ptr
+
+`null`
+
+Object data.
 
 ## int8.g_lib
 
 `lib ('libmint-mint')`
 
-
+Global library handle.
 
 ## int8.new
 
@@ -975,14 +1429,10 @@ Creates a new integer initialized to `value` .
 
 ## int8.toNumber
 
-`def (self)`
+`def (const self)`
 
 
-
-## int8.value
-
-`null`
-
+Returns the value of the object as a number.
 
 
 ## int8.|
@@ -990,11 +1440,15 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `|` operator applied to `self` and `other` .
+
 
 ## int8.||
 
 `def (self, other)`
 
+
+Returns the result of the `||` operator applied to `self` and `other` .
 
 
 ## int8.~
@@ -1002,11 +1456,23 @@ Creates a new integer initialized to `value` .
 `def (self)`
 
 
+Returns the result of the `~` operator applied to `self` .
+
+
+## uint16.!
+
+`def (self)`
+
+
+Returns the result of the `!` operator applied to `self` .
+
 
 ## uint16.!=
 
 `def (self, other)`
 
+
+Returns the result of the `!=` operator applied to `self` and `other` .
 
 
 ## uint16.%
@@ -1014,11 +1480,15 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `%` operator applied to `self` and `other` .
+
 
 ## uint16.&
 
 `def (self, other)`
 
+
+Returns the result of the `&` operator applied to `self` and `other` .
 
 
 ## uint16.&&
@@ -1026,11 +1496,23 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `&&` operator applied to `self` and `other` .
+
+
+## uint16.()
+
+`def (self)`
+
+
+Returns the result of the `()` operator applied to `self` .
+
 
 ## uint16.*
 
 `def (self, other)`
 
+
+Returns the result of the `*` operator applied to `self` and `other` .
 
 
 ## uint16.**
@@ -1038,15 +1520,21 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `**` operator applied to `self` and `other` .
+
 
 ## uint16.+
+
+`def (self, other)`
+
+
+Returns the result of the `+` operator applied to `self` and `other` .
+
 
 `def (self)`
 
 
-
-`def (self, other)`
-
+Returns the result of the `+` operator applied to `self` .
 
 
 ## uint16.++
@@ -1054,15 +1542,21 @@ Creates a new integer initialized to `value` .
 `def (self)`
 
 
+Returns the result of the `++` operator applied to `self` .
+
 
 ## uint16.-
+
+`def (self, other)`
+
+
+Returns the result of the `-` operator applied to `self` and `other` .
+
 
 `def (self)`
 
 
-
-`def (self, other)`
-
+Returns the result of the `-` operator applied to `self` .
 
 
 ## uint16.--
@@ -1070,11 +1564,31 @@ Creates a new integer initialized to `value` .
 `def (self)`
 
 
+Returns the result of the `--` operator applied to `self` .
+
+
+## uint16...
+
+`def (self, other)`
+
+
+Returns the result of the `..` operator applied to `self` and `other` .
+
+
+## uint16....
+
+`def (self, other)`
+
+
+Returns the result of the `...` operator applied to `self` and `other` .
+
 
 ## uint16./
 
 `def (self, other)`
 
+
+Returns the result of the `/` operator applied to `self` and `other` .
 
 
 ## uint16.:=
@@ -1082,11 +1596,15 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `:=` operator applied to `self` and `other` .
+
 
 ## uint16.<
 
 `def (self, other)`
 
+
+Returns the result of the `<` operator applied to `self` and `other` .
 
 
 ## uint16.<<
@@ -1094,11 +1612,15 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `<<` operator applied to `self` and `other` .
+
 
 ## uint16.<=
 
 `def (self, other)`
 
+
+Returns the result of the `<=` operator applied to `self` and `other` .
 
 
 ## uint16.==
@@ -1106,11 +1628,15 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `==` operator applied to `self` and `other` .
+
 
 ## uint16.>
 
 `def (self, other)`
 
+
+Returns the result of the `>` operator applied to `self` and `other` .
 
 
 ## uint16.>=
@@ -1118,11 +1644,33 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `>=` operator applied to `self` and `other` .
+
 
 ## uint16.>>
 
 `def (self, other)`
 
+
+Returns the result of the `>>` operator applied to `self` and `other` .
+
+
+## uint16.[]
+
+`def (self, index)`
+
+
+Returns the result of the `[]` operator applied to `self` with the given
+`index` .
+
+
+## uint16.[]=
+
+`def (self, index, value)`
+
+
+Returns the result of the `[]=` operator applied to `self` with the given
+`index` to set the element to `value` .
 
 
 ## uint16.^
@@ -1130,12 +1678,20 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `^` operator applied to `self` and `other` .
+
+
+## uint16.d_ptr
+
+`null`
+
+Object data.
 
 ## uint16.g_lib
 
 `lib ('libmint-mint')`
 
-
+Global library handle.
 
 ## uint16.new
 
@@ -1147,14 +1703,10 @@ Creates a new integer initialized to `value` .
 
 ## uint16.toNumber
 
-`def (self)`
+`def (const self)`
 
 
-
-## uint16.value
-
-`null`
-
+Returns the value of the object as a number.
 
 
 ## uint16.|
@@ -1162,11 +1714,15 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `|` operator applied to `self` and `other` .
+
 
 ## uint16.||
 
 `def (self, other)`
 
+
+Returns the result of the `||` operator applied to `self` and `other` .
 
 
 ## uint16.~
@@ -1174,11 +1730,23 @@ Creates a new integer initialized to `value` .
 `def (self)`
 
 
+Returns the result of the `~` operator applied to `self` .
+
+
+## uint32.!
+
+`def (self)`
+
+
+Returns the result of the `!` operator applied to `self` .
+
 
 ## uint32.!=
 
 `def (self, other)`
 
+
+Returns the result of the `!=` operator applied to `self` and `other` .
 
 
 ## uint32.%
@@ -1186,11 +1754,15 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `%` operator applied to `self` and `other` .
+
 
 ## uint32.&
 
 `def (self, other)`
 
+
+Returns the result of the `&` operator applied to `self` and `other` .
 
 
 ## uint32.&&
@@ -1198,11 +1770,23 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `&&` operator applied to `self` and `other` .
+
+
+## uint32.()
+
+`def (self)`
+
+
+Returns the result of the `()` operator applied to `self` .
+
 
 ## uint32.*
 
 `def (self, other)`
 
+
+Returns the result of the `*` operator applied to `self` and `other` .
 
 
 ## uint32.**
@@ -1210,15 +1794,21 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `**` operator applied to `self` and `other` .
+
 
 ## uint32.+
+
+`def (self, other)`
+
+
+Returns the result of the `+` operator applied to `self` and `other` .
+
 
 `def (self)`
 
 
-
-`def (self, other)`
-
+Returns the result of the `+` operator applied to `self` .
 
 
 ## uint32.++
@@ -1226,15 +1816,21 @@ Creates a new integer initialized to `value` .
 `def (self)`
 
 
+Returns the result of the `++` operator applied to `self` .
+
 
 ## uint32.-
+
+`def (self, other)`
+
+
+Returns the result of the `-` operator applied to `self` and `other` .
+
 
 `def (self)`
 
 
-
-`def (self, other)`
-
+Returns the result of the `-` operator applied to `self` .
 
 
 ## uint32.--
@@ -1242,11 +1838,31 @@ Creates a new integer initialized to `value` .
 `def (self)`
 
 
+Returns the result of the `--` operator applied to `self` .
+
+
+## uint32...
+
+`def (self, other)`
+
+
+Returns the result of the `..` operator applied to `self` and `other` .
+
+
+## uint32....
+
+`def (self, other)`
+
+
+Returns the result of the `...` operator applied to `self` and `other` .
+
 
 ## uint32./
 
 `def (self, other)`
 
+
+Returns the result of the `/` operator applied to `self` and `other` .
 
 
 ## uint32.:=
@@ -1254,11 +1870,15 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `:=` operator applied to `self` and `other` .
+
 
 ## uint32.<
 
 `def (self, other)`
 
+
+Returns the result of the `<` operator applied to `self` and `other` .
 
 
 ## uint32.<<
@@ -1266,11 +1886,15 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `<<` operator applied to `self` and `other` .
+
 
 ## uint32.<=
 
 `def (self, other)`
 
+
+Returns the result of the `<=` operator applied to `self` and `other` .
 
 
 ## uint32.==
@@ -1278,11 +1902,15 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `==` operator applied to `self` and `other` .
+
 
 ## uint32.>
 
 `def (self, other)`
 
+
+Returns the result of the `>` operator applied to `self` and `other` .
 
 
 ## uint32.>=
@@ -1290,11 +1918,33 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `>=` operator applied to `self` and `other` .
+
 
 ## uint32.>>
 
 `def (self, other)`
 
+
+Returns the result of the `>>` operator applied to `self` and `other` .
+
+
+## uint32.[]
+
+`def (self, index)`
+
+
+Returns the result of the `[]` operator applied to `self` with the given
+`index` .
+
+
+## uint32.[]=
+
+`def (self, index, value)`
+
+
+Returns the result of the `[]=` operator applied to `self` with the given
+`index` to set the element to `value` .
 
 
 ## uint32.^
@@ -1302,12 +1952,20 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `^` operator applied to `self` and `other` .
+
+
+## uint32.d_ptr
+
+`null`
+
+Object data.
 
 ## uint32.g_lib
 
 `lib ('libmint-mint')`
 
-
+Global library handle.
 
 ## uint32.new
 
@@ -1319,14 +1977,10 @@ Creates a new integer initialized to `value` .
 
 ## uint32.toNumber
 
-`def (self)`
+`def (const self)`
 
 
-
-## uint32.value
-
-`null`
-
+Returns the value of the object as a number.
 
 
 ## uint32.|
@@ -1334,11 +1988,15 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `|` operator applied to `self` and `other` .
+
 
 ## uint32.||
 
 `def (self, other)`
 
+
+Returns the result of the `||` operator applied to `self` and `other` .
 
 
 ## uint32.~
@@ -1346,11 +2004,23 @@ Creates a new integer initialized to `value` .
 `def (self)`
 
 
+Returns the result of the `~` operator applied to `self` .
+
+
+## uint64.!
+
+`def (self)`
+
+
+Returns the result of the `!` operator applied to `self` .
+
 
 ## uint64.!=
 
 `def (self, other)`
 
+
+Returns the result of the `!=` operator applied to `self` and `other` .
 
 
 ## uint64.%
@@ -1358,11 +2028,15 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `%` operator applied to `self` and `other` .
+
 
 ## uint64.&
 
 `def (self, other)`
 
+
+Returns the result of the `&` operator applied to `self` and `other` .
 
 
 ## uint64.&&
@@ -1370,11 +2044,23 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `&&` operator applied to `self` and `other` .
+
+
+## uint64.()
+
+`def (self)`
+
+
+Returns the result of the `()` operator applied to `self` .
+
 
 ## uint64.*
 
 `def (self, other)`
 
+
+Returns the result of the `*` operator applied to `self` and `other` .
 
 
 ## uint64.**
@@ -1382,15 +2068,21 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `**` operator applied to `self` and `other` .
+
 
 ## uint64.+
+
+`def (self, other)`
+
+
+Returns the result of the `+` operator applied to `self` and `other` .
+
 
 `def (self)`
 
 
-
-`def (self, other)`
-
+Returns the result of the `+` operator applied to `self` .
 
 
 ## uint64.++
@@ -1398,15 +2090,21 @@ Creates a new integer initialized to `value` .
 `def (self)`
 
 
+Returns the result of the `++` operator applied to `self` .
+
 
 ## uint64.-
+
+`def (self, other)`
+
+
+Returns the result of the `-` operator applied to `self` and `other` .
+
 
 `def (self)`
 
 
-
-`def (self, other)`
-
+Returns the result of the `-` operator applied to `self` .
 
 
 ## uint64.--
@@ -1414,11 +2112,31 @@ Creates a new integer initialized to `value` .
 `def (self)`
 
 
+Returns the result of the `--` operator applied to `self` .
+
+
+## uint64...
+
+`def (self, other)`
+
+
+Returns the result of the `..` operator applied to `self` and `other` .
+
+
+## uint64....
+
+`def (self, other)`
+
+
+Returns the result of the `...` operator applied to `self` and `other` .
+
 
 ## uint64./
 
 `def (self, other)`
 
+
+Returns the result of the `/` operator applied to `self` and `other` .
 
 
 ## uint64.:=
@@ -1426,11 +2144,15 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `:=` operator applied to `self` and `other` .
+
 
 ## uint64.<
 
 `def (self, other)`
 
+
+Returns the result of the `<` operator applied to `self` and `other` .
 
 
 ## uint64.<<
@@ -1438,11 +2160,15 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `<<` operator applied to `self` and `other` .
+
 
 ## uint64.<=
 
 `def (self, other)`
 
+
+Returns the result of the `<=` operator applied to `self` and `other` .
 
 
 ## uint64.==
@@ -1450,11 +2176,15 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `==` operator applied to `self` and `other` .
+
 
 ## uint64.>
 
 `def (self, other)`
 
+
+Returns the result of the `>` operator applied to `self` and `other` .
 
 
 ## uint64.>=
@@ -1462,11 +2192,33 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `>=` operator applied to `self` and `other` .
+
 
 ## uint64.>>
 
 `def (self, other)`
 
+
+Returns the result of the `>>` operator applied to `self` and `other` .
+
+
+## uint64.[]
+
+`def (self, index)`
+
+
+Returns the result of the `[]` operator applied to `self` with the given
+`index` .
+
+
+## uint64.[]=
+
+`def (self, index, value)`
+
+
+Returns the result of the `[]=` operator applied to `self` with the given
+`index` to set the element to `value` .
 
 
 ## uint64.^
@@ -1474,12 +2226,20 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `^` operator applied to `self` and `other` .
+
+
+## uint64.d_ptr
+
+`null`
+
+Object data.
 
 ## uint64.g_lib
 
 `lib ('libmint-mint')`
 
-
+Global library handle.
 
 ## uint64.new
 
@@ -1491,14 +2251,10 @@ Creates a new integer initialized to `value` .
 
 ## uint64.toNumber
 
-`def (self)`
+`def (const self)`
 
 
-
-## uint64.value
-
-`null`
-
+Returns the value of the object as a number.
 
 
 ## uint64.|
@@ -1506,11 +2262,15 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `|` operator applied to `self` and `other` .
+
 
 ## uint64.||
 
 `def (self, other)`
 
+
+Returns the result of the `||` operator applied to `self` and `other` .
 
 
 ## uint64.~
@@ -1518,11 +2278,23 @@ Creates a new integer initialized to `value` .
 `def (self)`
 
 
+Returns the result of the `~` operator applied to `self` .
+
+
+## uint8.!
+
+`def (self)`
+
+
+Returns the result of the `!` operator applied to `self` .
+
 
 ## uint8.!=
 
 `def (self, other)`
 
+
+Returns the result of the `!=` operator applied to `self` and `other` .
 
 
 ## uint8.%
@@ -1530,11 +2302,15 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `%` operator applied to `self` and `other` .
+
 
 ## uint8.&
 
 `def (self, other)`
 
+
+Returns the result of the `&` operator applied to `self` and `other` .
 
 
 ## uint8.&&
@@ -1542,11 +2318,23 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `&&` operator applied to `self` and `other` .
+
+
+## uint8.()
+
+`def (self)`
+
+
+Returns the result of the `()` operator applied to `self` .
+
 
 ## uint8.*
 
 `def (self, other)`
 
+
+Returns the result of the `*` operator applied to `self` and `other` .
 
 
 ## uint8.**
@@ -1554,15 +2342,21 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `**` operator applied to `self` and `other` .
+
 
 ## uint8.+
+
+`def (self, other)`
+
+
+Returns the result of the `+` operator applied to `self` and `other` .
+
 
 `def (self)`
 
 
-
-`def (self, other)`
-
+Returns the result of the `+` operator applied to `self` .
 
 
 ## uint8.++
@@ -1570,15 +2364,21 @@ Creates a new integer initialized to `value` .
 `def (self)`
 
 
+Returns the result of the `++` operator applied to `self` .
+
 
 ## uint8.-
+
+`def (self, other)`
+
+
+Returns the result of the `-` operator applied to `self` and `other` .
+
 
 `def (self)`
 
 
-
-`def (self, other)`
-
+Returns the result of the `-` operator applied to `self` .
 
 
 ## uint8.--
@@ -1586,11 +2386,31 @@ Creates a new integer initialized to `value` .
 `def (self)`
 
 
+Returns the result of the `--` operator applied to `self` .
+
+
+## uint8...
+
+`def (self, other)`
+
+
+Returns the result of the `..` operator applied to `self` and `other` .
+
+
+## uint8....
+
+`def (self, other)`
+
+
+Returns the result of the `...` operator applied to `self` and `other` .
+
 
 ## uint8./
 
 `def (self, other)`
 
+
+Returns the result of the `/` operator applied to `self` and `other` .
 
 
 ## uint8.:=
@@ -1598,11 +2418,15 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `:=` operator applied to `self` and `other` .
+
 
 ## uint8.<
 
 `def (self, other)`
 
+
+Returns the result of the `<` operator applied to `self` and `other` .
 
 
 ## uint8.<<
@@ -1610,11 +2434,15 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `<<` operator applied to `self` and `other` .
+
 
 ## uint8.<=
 
 `def (self, other)`
 
+
+Returns the result of the `<=` operator applied to `self` and `other` .
 
 
 ## uint8.==
@@ -1622,11 +2450,15 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `==` operator applied to `self` and `other` .
+
 
 ## uint8.>
 
 `def (self, other)`
 
+
+Returns the result of the `>` operator applied to `self` and `other` .
 
 
 ## uint8.>=
@@ -1634,11 +2466,33 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `>=` operator applied to `self` and `other` .
+
 
 ## uint8.>>
 
 `def (self, other)`
 
+
+Returns the result of the `>>` operator applied to `self` and `other` .
+
+
+## uint8.[]
+
+`def (self, index)`
+
+
+Returns the result of the `[]` operator applied to `self` with the given
+`index` .
+
+
+## uint8.[]=
+
+`def (self, index, value)`
+
+
+Returns the result of the `[]=` operator applied to `self` with the given
+`index` to set the element to `value` .
 
 
 ## uint8.^
@@ -1646,12 +2500,20 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `^` operator applied to `self` and `other` .
+
+
+## uint8.d_ptr
+
+`null`
+
+Object data.
 
 ## uint8.g_lib
 
 `lib ('libmint-mint')`
 
-
+Global library handle.
 
 ## uint8.new
 
@@ -1663,14 +2525,10 @@ Creates a new integer initialized to `value` .
 
 ## uint8.toNumber
 
-`def (self)`
+`def (const self)`
 
 
-
-## uint8.value
-
-`null`
-
+Returns the value of the object as a number.
 
 
 ## uint8.|
@@ -1678,16 +2536,22 @@ Creates a new integer initialized to `value` .
 `def (self, other)`
 
 
+Returns the result of the `|` operator applied to `self` and `other` .
+
 
 ## uint8.||
 
 `def (self, other)`
 
 
+Returns the result of the `||` operator applied to `self` and `other` .
+
 
 ## uint8.~
 
 `def (self)`
 
+
+Returns the result of the `~` operator applied to `self` .
 
 

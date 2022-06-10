@@ -24,12 +24,12 @@ an invalid key. It provides the container and the key used.
 
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
-| `-`  | [container](#InvalidKeycontainer) |  |
-| `+`  | [getContainer](#InvalidKeygetContainer) | Returns the container associated to the exception.  |
-| `+`  | [getKey](#InvalidKeygetKey) | Returns the key associated to the exception.  |
-| `-`  | [key](#InvalidKeykey) |  |
-| `+`  | [new](#InvalidKeynew) | Creates a new context. The `container` parameter must be the container used w... |
-| `+`  | [show](#InvalidKeyshow) | Prints the exception informations on the error output.  |
+| `-`  | [container](#InvalidKeycontainer) | Internal container. |
+| `+` `const`  | [getContainer](#InvalidKeygetContainer) | Returns the container that raised the error or `none` if not specified.  |
+| `+` `const`  | [getKey](#InvalidKeygetKey) | Returns the key associated to the exception.  |
+| `-`  | [key](#InvalidKeykey) | Internal key. |
+| `+` `const`  | [new](#InvalidKeynew) | Creates a new context. The `key` parameter is the key used when the exception... |
+| `+` `const`  | [show](#InvalidKeyshow) | Prints the exception informations on the error output.  |
 
 ## NoItem
 
@@ -46,12 +46,11 @@ existing element. It provides the container used and the action performed.
 
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
-| `-`  | [action](#NoItemaction) |  |
-| `-`  | [container](#NoItemcontainer) |  |
-| `+`  | [getAction](#NoItemgetAction) | Returns the action associated to the exception.  |
-| `+`  | [getContainer](#NoItemgetContainer) | Returns the container associated to the exception.  |
-| `+`  | [new](#NoItemnew) | Creates a new context. The `container` parameter must be the container used w... |
-| `+`  | [show](#NoItemshow) | Prints the exception informations on the error output.  |
+| `-`  | [function](#NoItemfunction) | Internal function infos. |
+| `+` `const`  | [getContainer](#NoItemgetContainer) | Returns the container that raised the error.  |
+| `+` `const`  | [getMethod](#NoItemgetMethod) | Returns the method associated to the exception.  |
+| `+` `const`  | [new](#NoItemnew) | Creates a new context. The `method` parameter is the method used when the exc... |
+| `+` `const`  | [show](#NoItemshow) | Prints the exception informations on the error output.  |
 
 ## OutOfRange
 
@@ -68,33 +67,33 @@ of range. It provides the container and the index used.
 
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
-| `-`  | [container](#OutOfRangecontainer) |  |
-| `+`  | [getContainer](#OutOfRangegetContainer) | Returns the container associated to the exception.  |
-| `+`  | [getIndex](#OutOfRangegetIndex) | Returns the index associated to the exception.  |
-| `-`  | [index](#OutOfRangeindex) |  |
-| `+`  | [new](#OutOfRangenew) | Creates a new context. The `container` parameter must be the container used w... |
-| `+`  | [show](#OutOfRangeshow) | Prints the exception informations on the error output.  |
+| `-`  | [container](#OutOfRangecontainer) | Internal container. |
+| `+` `const`  | [getContainer](#OutOfRangegetContainer) | Returns the container that raised the error or `none` if not specified.  |
+| `+` `const`  | [getIndex](#OutOfRangegetIndex) | Returns the index associated to the exception.  |
+| `-`  | [index](#OutOfRangeindex) | Internal index. |
+| `+` `const`  | [new](#OutOfRangenew) | Creates a new context. The `index` parameter is the index used when the excep... |
+| `+` `const`  | [show](#OutOfRangeshow) | Prints the exception informations on the error output.  |
 
 
 # Descriptions
 
 ## InvalidKey.container
 
-`null`
+`none`
 
-
+Internal container.
 
 ## InvalidKey.getContainer
 
-`def (self)`
+`def (const self)`
 
 
-Returns the container associated to the exception.
+Returns the container that raised the error or `none` if not specified.
 
 
 ## InvalidKey.getKey
 
-`def (self)`
+`def (const self)`
 
 
 Returns the key associated to the exception.
@@ -104,15 +103,16 @@ Returns the key associated to the exception.
 
 `none`
 
-
+Internal key.
 
 ## InvalidKey.new
 
-`def (self, container, key)`
+`def (self, key, container = none)`
 
 
-Creates a new context. The `container` parameter must be the container
-used when the exception was raised and `key` the used key.
+Creates a new context. The `key` parameter is the key used when the
+exception was raised. The `container` parameter is the container that
+raised the error.
 
 
 ## InvalidKey.show
@@ -123,41 +123,36 @@ used when the exception was raised and `key` the used key.
 Prints the exception informations on the error output.
 
 
-## NoItem.action
+## NoItem.function
 
-`''`
+`none`
 
-
-
-## NoItem.container
-
-`null`
-
-
-
-## NoItem.getAction
-
-`def (self)`
-
-
-Returns the action associated to the exception.
-
+Internal function infos.
 
 ## NoItem.getContainer
 
-`def (self)`
+`def (const self)`
 
 
-Returns the container associated to the exception.
+Returns the container that raised the error.
+
+
+## NoItem.getMethod
+
+`def (const self)`
+
+
+Returns the method associated to the exception.
 
 
 ## NoItem.new
 
-`def (self, container, action)`
+`def (self, container, % method)`
 
 
-Creates a new context. The `container` parameter must be the container
-used when the exception was raised and `action` the performed action.
+Creates a new context. The `method` parameter is the method used when the
+exception was raised. The `container` parameter is the container that
+raised the error.
 
 
 ## NoItem.show
@@ -170,21 +165,21 @@ Prints the exception informations on the error output.
 
 ## OutOfRange.container
 
-`null`
+`none`
 
-
+Internal container.
 
 ## OutOfRange.getContainer
 
-`def (self)`
+`def (const self)`
 
 
-Returns the container associated to the exception.
+Returns the container that raised the error or `none` if not specified.
 
 
 ## OutOfRange.getIndex
 
-`def (self)`
+`def (const self)`
 
 
 Returns the index associated to the exception.
@@ -194,15 +189,16 @@ Returns the index associated to the exception.
 
 `0`
 
-
+Internal index.
 
 ## OutOfRange.new
 
-`def (self, container, index)`
+`def (self, index, container = none)`
 
 
-Creates a new context. The `container` parameter must be the container
-used when the exception was raised and `index` the used index.
+Creates a new context. The `index` parameter is the index used when the
+exception was raised. The `container` parameter is the container that
+raised the error.
 
 
 ## OutOfRange.show

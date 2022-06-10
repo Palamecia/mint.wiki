@@ -25,19 +25,19 @@ without removing it.
 
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
-| `+`  | [isEmpty](#StackisEmpty) | Returns `true` if the stack is empty; otherwise returns `false` .  |
-| `+`  | [new](#Stacknew) | Creates a new instance of Stack. The created stack is empty.  |
-| `+`  | [pop](#Stackpop) | Removes the top element from the stack and returns it. This function assumes ... |
-| `+`  | [push](#Stackpush) | Adds `value` to the top of the stack.  |
-| `+`  | [top](#Stacktop) | Returns the stack's top element. This function assumes that the stack isn't e... |
-| `-`  | [values](#Stackvalues) |  |
+| `+` `const`  | [isEmpty](#StackisEmpty) | Returns `true` if the stack is empty; otherwise returns `false` .  |
+| `+` `const`  | [new](#Stacknew) | Creates a new instance of Stack. The created stack is empty.  |
+| `+` `const`  | [pop](#Stackpop) | Removes the top element from the stack and returns it. This function assumes ... |
+| `+` `const`  | [push](#Stackpush) | Adds `value` to the top of the stack.  |
+| `+` `const`  | [top](#Stacktop) | Returns the stack's top element. This function assumes that the stack isn't e... |
+| `-`  | [values](#Stackvalues) | Internal values representation. |
 
 
 # Descriptions
 
 ## Stack.isEmpty
 
-`def (self)`
+`def (const self)`
 
 
 Returns `true` if the stack is empty; otherwise returns `false` .
@@ -70,7 +70,7 @@ Adds `value` to the top of the stack.
 
 ## Stack.top
 
-`def (self)`
+`def (const self)`
 
 
 Returns the stack's top element. This function assumes that the stack
@@ -81,5 +81,5 @@ isn't empty.
 
 `null`
 
-
+Internal values representation.
 

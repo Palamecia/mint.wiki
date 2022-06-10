@@ -15,6 +15,6 @@ perform data types checks and conversions.
 # Classes
 
 * [[Codec.Iconv|codec.iconv#CodecIconv]]
-* [[Codec.Iconv.InvalideByteSequence|codec.iconv#CodecIconvInvalideByteSequence]]
+* [[Codec.Iconv.InvalidByteSequence|codec.iconv#CodecIconvInvalidByteSequence]]
 * [[Codec.MimeTypes|codec.mimetypes#CodecMimeTypes]]
 

@@ -21,27 +21,12 @@
 |-----------|--------|-------------|
 | `-`  | [channel](#NetworkHttpServerchannel) |  |
 | `+`  | [close](#NetworkHttpServerclose) |  |
-| `+`  | [getDescriptor](#NetworkHttpServergetDescriptor) |  |
 | `+`  | [getEndpoint](#NetworkHttpServergetEndpoint) |  |
 | `+`  | [getEvents](#NetworkHttpServergetEvents) |  |
 | `+`  | [getHandle](#NetworkHttpServergetHandle) |  |
 | `+`  | [getRootDirectory](#NetworkHttpServergetRootDirectory) |  |
+| `+`  | [getSocket](#NetworkHttpServergetSocket) |  |
 | `+`  | [getStatus](#NetworkHttpServergetStatus) |  |
-| `#`  | [handleBadRequest](#NetworkHttpServerhandleBadRequest) |  |
-| `#`  | [handleClose](#NetworkHttpServerhandleClose) |  |
-| `#`  | [handleConnectRequest](#NetworkHttpServerhandleConnectRequest) |  |
-| `#`  | [handleConnection](#NetworkHttpServerhandleConnection) |  |
-| `#`  | [handleDeleteRequest](#NetworkHttpServerhandleDeleteRequest) |  |
-| `#`  | [handleDisconnection](#NetworkHttpServerhandleDisconnection) |  |
-| `#`  | [handleError](#NetworkHttpServerhandleError) |  |
-| `#`  | [handleGetRequest](#NetworkHttpServerhandleGetRequest) |  |
-| `#`  | [handleHeadRequest](#NetworkHttpServerhandleHeadRequest) |  |
-| `#`  | [handleMessage](#NetworkHttpServerhandleMessage) |  |
-| `#`  | [handleOptionsRequest](#NetworkHttpServerhandleOptionsRequest) |  |
-| `#`  | [handlePatchRequest](#NetworkHttpServerhandlePatchRequest) |  |
-| `#`  | [handlePostRequest](#NetworkHttpServerhandlePostRequest) |  |
-| `#`  | [handlePutRequest](#NetworkHttpServerhandlePutRequest) |  |
-| `#`  | [handleTraceRequest](#NetworkHttpServerhandleTraceRequest) |  |
 | `+`  | [isNonBlocking](#NetworkHttpServerisNonBlocking) |  |
 | `+`  | [listen](#NetworkHttpServerlisten) |  |
 | `+`  | [new](#NetworkHttpServernew) |  |
@@ -50,6 +35,21 @@
 | `+`  | [notifyError](#NetworkHttpServernotifyError) |  |
 | `+`  | [notifyReadable](#NetworkHttpServernotifyReadable) |  |
 | `+`  | [notifyWritable](#NetworkHttpServernotifyWritable) |  |
+| `#`  | [onBadRequest](#NetworkHttpServeronBadRequest) |  |
+| `#`  | [onClose](#NetworkHttpServeronClose) |  |
+| `#`  | [onConnectRequest](#NetworkHttpServeronConnectRequest) |  |
+| `#`  | [onConnection](#NetworkHttpServeronConnection) |  |
+| `#`  | [onDeleteRequest](#NetworkHttpServeronDeleteRequest) |  |
+| `#`  | [onDisconnection](#NetworkHttpServeronDisconnection) |  |
+| `#`  | [onError](#NetworkHttpServeronError) |  |
+| `#`  | [onGetRequest](#NetworkHttpServeronGetRequest) |  |
+| `#`  | [onHeadRequest](#NetworkHttpServeronHeadRequest) |  |
+| `#`  | [onMessage](#NetworkHttpServeronMessage) |  |
+| `#`  | [onOptionsRequest](#NetworkHttpServeronOptionsRequest) |  |
+| `#`  | [onPatchRequest](#NetworkHttpServeronPatchRequest) |  |
+| `#`  | [onPostRequest](#NetworkHttpServeronPostRequest) |  |
+| `#`  | [onPutRequest](#NetworkHttpServeronPutRequest) |  |
+| `#`  | [onTraceRequest](#NetworkHttpServeronTraceRequest) |  |
 | `+`  | [read](#NetworkHttpServerread) |  |
 | `-`  | [rootDirectory](#NetworkHttpServerrootDirectory) |  |
 | `+`  | [setNonBlocking](#NetworkHttpServersetNonBlocking) |  |
@@ -73,135 +73,45 @@
 
 
 
-## Network.Http.Server.getDescriptor
-
-`def (self)`
-
-
-
 ## Network.Http.Server.getEndpoint
 
-`def (self)`
+`def (const self)`
 
 
 
 ## Network.Http.Server.getEvents
 
-`def (self)`
+`def (const self)`
 
 
 
 ## Network.Http.Server.getHandle
 
-`def (self)`
+`def (const self)`
 
 
 
 ## Network.Http.Server.getRootDirectory
 
-`def (self)`
+`def (const self)`
+
+
+
+## Network.Http.Server.getSocket
+
+`def (const self)`
 
 
 
 ## Network.Http.Server.getStatus
 
-`def (self)`
-
-
-
-## Network.Http.Server.handleBadRequest
-
-`def (self, channel, message)`
-
-
-
-## Network.Http.Server.handleClose
-
-`def (self, channel)`
-
-
-
-## Network.Http.Server.handleConnectRequest
-
-`def (self, channel, message)`
-
-
-
-## Network.Http.Server.handleConnection
-
-`def (self, channel)`
-
-
-
-## Network.Http.Server.handleDeleteRequest
-
-`def (self, channel, message)`
-
-
-
-## Network.Http.Server.handleDisconnection
-
-`def (self, channel)`
-
-
-
-## Network.Http.Server.handleError
-
-`def (self, channel)`
-
-
-
-## Network.Http.Server.handleGetRequest
-
-`def (self, channel, message)`
-
-
-
-## Network.Http.Server.handleHeadRequest
-
-`def (self, channel, message)`
-
-
-
-## Network.Http.Server.handleMessage
-
-`def (self, channel)`
-
-
-
-## Network.Http.Server.handleOptionsRequest
-
-`def (self, channel, message)`
-
-
-
-## Network.Http.Server.handlePatchRequest
-
-`def (self, channel, message)`
-
-
-
-## Network.Http.Server.handlePostRequest
-
-`def (self, channel, message)`
-
-
-
-## Network.Http.Server.handlePutRequest
-
-`def (self, channel, message)`
-
-
-
-## Network.Http.Server.handleTraceRequest
-
-`def (self, channel, message)`
+`def (const self)`
 
 
 
 ## Network.Http.Server.isNonBlocking
 
-`def (self)`
+`def (const self)`
 
 
 
@@ -244,6 +154,96 @@
 ## Network.Http.Server.notifyWritable
 
 `def (self)`
+
+
+
+## Network.Http.Server.onBadRequest
+
+`def (self, channel, message)`
+
+
+
+## Network.Http.Server.onClose
+
+`def (self, channel)`
+
+
+
+## Network.Http.Server.onConnectRequest
+
+`def (self, channel, message)`
+
+
+
+## Network.Http.Server.onConnection
+
+`def (self, channel)`
+
+
+
+## Network.Http.Server.onDeleteRequest
+
+`def (self, channel, message)`
+
+
+
+## Network.Http.Server.onDisconnection
+
+`def (self, channel)`
+
+
+
+## Network.Http.Server.onError
+
+`def (self, channel)`
+
+
+
+## Network.Http.Server.onGetRequest
+
+`def (self, channel, message)`
+
+
+
+## Network.Http.Server.onHeadRequest
+
+`def (self, channel, message)`
+
+
+
+## Network.Http.Server.onMessage
+
+`def (self, channel)`
+
+
+
+## Network.Http.Server.onOptionsRequest
+
+`def (self, channel, message)`
+
+
+
+## Network.Http.Server.onPatchRequest
+
+`def (self, channel, message)`
+
+
+
+## Network.Http.Server.onPostRequest
+
+`def (self, channel, message)`
+
+
+
+## Network.Http.Server.onPutRequest
+
+`def (self, channel, message)`
+
+
+
+## Network.Http.Server.onTraceRequest
+
+`def (self, channel, message)`
 
 
 

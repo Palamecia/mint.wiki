@@ -65,6 +65,7 @@
 | `-`  | [handle](#NetworkSchedulerPollDescriptorhandle) |  |
 | `+`  | [new](#NetworkSchedulerPollDescriptornew) |  |
 | `+`  | [poll](#NetworkSchedulerPollDescriptorpoll) |  |
+| `+`  | [setEvents](#NetworkSchedulerPollDescriptorsetEvents) |  |
 
 
 # Descriptions
@@ -77,13 +78,13 @@
 
 ## Network.Scheduler.PollDescriptor.getEvents
 
-`def (self)`
+`def (const self)`
 
 
 
 ## Network.Scheduler.PollDescriptor.getHandle
 
-`def (self)`
+`def (const self)`
 
 
 
@@ -95,13 +96,19 @@
 
 ## Network.Scheduler.PollDescriptor.new
 
-`def (self, endpoint, events)`
+`def (self, channel)`
 
 
 
 ## Network.Scheduler.PollDescriptor.poll
 
 `def (self, timeout = 500)`
+
+
+
+## Network.Scheduler.PollDescriptor.setEvents
+
+`def (self, events)`
 
 
 
@@ -137,7 +144,7 @@
 
 ## Network.Scheduler.channels
 
-`null`
+`{}`
 
 
 

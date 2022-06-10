@@ -26,16 +26,16 @@ or reseted.
 
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
-| `+`  | [clear](#EventEventclear) | Resets the event.  |
-| `+`  | [delete](#EventEventdelete) | Cleans up the event instance.  |
-| `-`  | [event_handle](#EventEventevent_handle) |  |
-| `-` `@`  | [g_lib](#EventEventg_lib) |  |
-| `+`  | [getHandle](#EventEventgetHandle) | Returns the handle used by Event.Watcher.  |
-| `+`  | [isSet](#EventEventisSet) | Returns `true` if the event is set; otherwise returns `false` .  |
-| `+`  | [new](#EventEventnew) | Creates a new event. The created event is not setted. If no event can be crea... |
-| `+`  | [reset](#EventEventreset) | Reset the internal event state  |
-| `+`  | [set](#EventEventset) | Sets the event.  |
-| `+`  | [wait](#EventEventwait) | Waits until the event is set. If `timeout` is given, the wait stop after `ti`... |
+| `+` `const`  | [clear](#EventEventclear) | Resets the event.  |
+| `+` `const`  | [delete](#EventEventdelete) | Cleans up the event instance.  |
+| `-`  | [event_handle](#EventEventevent_handle) | Internal handle. |
+| `-` `@`  | [g_lib](#EventEventg_lib) | Global library handle. |
+| `+` `const`  | [getHandle](#EventEventgetHandle) | Returns the handle used by Event.Watcher.  |
+| `+` `const`  | [isSet](#EventEventisSet) | Returns `true` if the event is set; otherwise returns `false` .  |
+| `+` `const`  | [new](#EventEventnew) | Creates a new event. The created event is not setted. If no event can be crea... |
+| `+` `const`  | [reset](#EventEventreset) | Reset the internal event state  |
+| `+` `const`  | [set](#EventEventset) | Sets the event.  |
+| `+` `const`  | [wait](#EventEventwait) | Waits until the event is set. If `timeout` is given, the wait stop after `ti`... |
 
 
 # Descriptions
@@ -60,17 +60,17 @@ Cleans up the event instance.
 
 `none`
 
-
+Internal handle.
 
 ## Event.Event.g_lib
 
 `lib ('libmint-event')`
 
-
+Global library handle.
 
 ## Event.Event.getHandle
 
-`def (self)`
+`def (const self)`
 
 
 Returns the handle used by [[Event.Watcher|event.watcher#EventWatcher]].
@@ -78,7 +78,7 @@ Returns the handle used by [[Event.Watcher|event.watcher#EventWatcher]].
 
 ## Event.Event.isSet
 
-`def (self)`
+`def (const self)`
 
 
 Returns `true` if the event is set; otherwise returns `false` .

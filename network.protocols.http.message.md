@@ -61,7 +61,7 @@
 
 ## Network.Http.Message.decode
 
-`def (self, stream)`
+`def (self, stream, length)`
 
 
 
@@ -73,37 +73,37 @@
 
 ## Network.Http.Message.getAttribute
 
-`def (self, name)`
+`def (const self, name)`
 
 
 
 ## Network.Http.Message.getBody
 
-`def (self)`
+`def (const self)`
 
 
 
 ## Network.Http.Message.getMethode
 
-`def (self)`
+`def (const self)`
 
 
 
 ## Network.Http.Message.getStatusCode
 
-`def (self)`
+`def (const self)`
 
 
 
 ## Network.Http.Message.getStatusText
 
-`def (self)`
+`def (const self)`
 
 
 
 ## Network.Http.Message.getTarget
 
-`def (self)`
+`def (const self)`
 
 
 

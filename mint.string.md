@@ -8,156 +8,156 @@ This module provides a set of functions to perform extra operations on strings.
 
 # Functions
 
-* [is_alnum](#is_alnum)
-* [is_alpha](#is_alpha)
-* [is_ascii](#is_ascii)
-* [is_blank](#is_blank)
-* [is_capitalized](#is_capitalized)
-* [is_cntrl](#is_cntrl)
-* [is_digit](#is_digit)
-* [is_graph](#is_graph)
-* [is_lower](#is_lower)
-* [is_print](#is_print)
-* [is_punct](#is_punct)
-* [is_space](#is_space)
-* [is_upper](#is_upper)
-* [is_word](#is_word)
+* [isAlnum](#isAlnum)
+* [isAlpha](#isAlpha)
+* [isAscii](#isAscii)
+* [isBlank](#isBlank)
+* [isCapitalized](#isCapitalized)
+* [isCntrl](#isCntrl)
+* [isDigit](#isDigit)
+* [isGraph](#isGraph)
+* [isLower](#isLower)
+* [isPrint](#isPrint)
+* [isPunct](#isPunct)
+* [isSpace](#isSpace)
+* [isUpper](#isUpper)
+* [isWord](#isWord)
 * [ltrim](#ltrim)
 * [rtrim](#rtrim)
-* [to_capitalized](#to_capitalized)
-* [to_lower](#to_lower)
-* [to_upper](#to_upper)
+* [toCapitalized](#toCapitalized)
+* [toLower](#toLower)
+* [toUpper](#toUpper)
 * [trim](#trim)
 
 # Descriptions
 
-## is_alnum
+## isAlnum
 
-`def (str)`
+`def (const self)`
 
 
-Returns `true` if any character in `str` a decimal digit or a letter; otherwise
+Returns `true` if any character in `self` a decimal digit or a letter; otherwise
 returns `false` .
 
 
-## is_alpha
+## isAlpha
 
-`def (str)`
-
-
-Returns `true` if any character in `str` a letter; otherwise returns `false` .
+`def (const self)`
 
 
-## is_ascii
-
-`def (str)`
+Returns `true` if any character in `self` a letter; otherwise returns `false` .
 
 
-Returns `true` if any character in `str` is ASCII; otherwise returns `false` .
+## isAscii
+
+`def (const self)`
 
 
-## is_blank
-
-`def (str)`
+Returns `true` if any character in `self` is ASCII; otherwise returns `false` .
 
 
-Returns `true` if any character in `str` a blank character; otherwise
+## isBlank
+
+`def (const self)`
+
+
+Returns `true` if any character in `self` a blank character; otherwise
 returns `false` .
 
 
-## is_capitalized
+## isCapitalized
 
-`def (str)`
+`def (const self)`
 
 
-Returns `true` if `str` is capitalized (the first character of each word is
+Returns `true` if `self` is capitalized (the first character of each word is
 uppercase and remaining characters are lowercase); otherwise returns `false` .
 
 
-## is_cntrl
+## isCntrl
 
-`def (str)`
+`def (const self)`
 
 
-Returns `true` if any character in `str` a control character; otherwise
+Returns `true` if any character in `self` a control character; otherwise
 returns `false` .
 
 
-## is_digit
+## isDigit
 
-`def (str)`
+`def (const self)`
 
 
-Returns `true` if any character in `str` a decimal digit; otherwise returns
+Returns `true` if any character in `self` a decimal digit; otherwise returns
 `false` .
 
 
-## is_graph
+## isGraph
 
-`def (str)`
+`def (const self)`
 
 
-Returns `true` if any character in `str` has a graphical representation;
+Returns `true` if any character in `self` has a graphical representation;
 otherwise returns `false` .
 
 
-## is_lower
+## isLower
 
-`def (str)`
+`def (const self)`
 
 
-Returns `true` if any character in `str` is lowercase; otherwise
+Returns `true` if any character in `self` is lowercase; otherwise
 returns `false` .
 
 
-## is_print
+## isPrint
 
-`def (str)`
+`def (const self)`
 
 
-Returns `true` if any character in `str` is printable; otherwise returns
+Returns `true` if any character in `self` is printable; otherwise returns
 `false` .
 
 
-## is_punct
+## isPunct
 
-`def (str)`
+`def (const self)`
 
 
-Returns `true` if any character in `str` is a punctuation character; otherwise
+Returns `true` if any character in `self` is a punctuation character; otherwise
 returns `false` .
 
 
-## is_space
+## isSpace
 
-`def (str)`
+`def (const self)`
 
 
-Returns `true` if any character in `str` a space character; otherwise
+Returns `true` if any character in `self` a space character; otherwise
 returns `false` .
 
 
-## is_upper
+## isUpper
 
-`def (str)`
+`def (const self)`
 
 
-Returns `true` if any character in `str` is uppercase; otherwise
+Returns `true` if any character in `self` is uppercase; otherwise
 returns `false` .
 
 
-## is_word
+## isWord
 
-`def (str)`
+`def (const self)`
 
 
-Returns `true` if any character in `str` a decimal digit, a letter, or an
+Returns `true` if any character in `self` a decimal digit, a letter, or an
 underscore (`'_'` ); otherwise returns `false` .
 
 
 ## ltrim
 
-`def (str)`
+`def (self)`
 
 
 Returns a new string after removing any leading whitespaces.
@@ -165,32 +165,32 @@ Returns a new string after removing any leading whitespaces.
 
 ## rtrim
 
-`def (str)`
+`def (self)`
 
 
 Returns a new string after removing any trailing whitespaces.
 
 
-## to_capitalized
+## toCapitalized
 
-`def (str)`
+`def (const self)`
 
 
 Returns a new string after replacing each first character of each word by
 uppercase and remaining characters by lowercase.
 
 
-## to_lower
+## toLower
 
-`def (str)`
+`def (const self)`
 
 
 Returns a new string after replacing each character by lowercase.
 
 
-## to_upper
+## toUpper
 
-`def (str)`
+`def (const self)`
 
 
 Returns a new string after replacing each character by uppercase.
@@ -198,7 +198,7 @@ Returns a new string after replacing each character by uppercase.
 
 ## trim
 
-`def (str)`
+`def (self)`
 
 
 Returns a new string after removing any leading and trailing whitespaces.

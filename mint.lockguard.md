@@ -30,9 +30,9 @@ def thread_safe_operation(mutex) {
 
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
-| `+`  | [delete](#LockGuarddelete) | Releases the lock when the object is deleted.  |
-| `-`  | [mutex](#LockGuardmutex) |  |
-| `+`  | [new](#LockGuardnew) | Creates a new lock on the `mutex` .  |
+| `+` `const`  | [delete](#LockGuarddelete) | Releases the lock when the object is deleted.  |
+| `-`  | [mutex](#LockGuardmutex) | Internal mutex. |
+| `+` `const`  | [new](#LockGuardnew) | Creates a new lock on the `mutex` .  |
 
 
 # Descriptions
@@ -49,7 +49,7 @@ Releases the lock when the object is deleted.
 
 `null`
 
-
+Internal mutex.
 
 ## LockGuard.new
 

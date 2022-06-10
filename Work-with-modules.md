@@ -32,7 +32,7 @@ Once a module is loaded, any global symbol declared by the module is accessible 
 
 The module started with the mint interpreter is called the main module. This module is started with a `va_args` variable initialized to an [[iterator|Built-in-types#iterator]] to each parameters passed to the script (using a command line). The first value contained in this variables is always the path to the main module as passed to the interpreter.
 
-> **Note** : the [[mint.lang]] module provides a function `is_main` to check if the current module is the main module.
+> **Note** : the [[mint.lang]] module provides a function `isMain` to check if the current module is the main module.
 
 Once the main module's execution has finished, the interpreter stop with the `0` exit status. The execution of the main module can also be stopped immediately from anywhere (including other modules) by using the `exit` keyword. An optional expression can follow the keyword to set the interpreter exit status.
 

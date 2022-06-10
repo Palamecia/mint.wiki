@@ -8,50 +8,50 @@ This module provides functions to perform operator calls.
 
 # Functions
 
-* [add_operator](#add_operator)
-* [and_operator](#and_operator)
-* [band_operator](#band_operator)
-* [bor_operator](#bor_operator)
-* [call_member_operator](#call_member_operator)
-* [call_operator](#call_operator)
-* [compl_operator](#compl_operator)
-* [copy_operator](#copy_operator)
-* [div_operator](#div_operator)
-* [eq_operator](#eq_operator)
-* [exclusive_range_operator](#exclusive_range_operator)
-* [ge_operator](#ge_operator)
-* [gt_operator](#gt_operator)
-* [hash_key_compare_operator](#hash_key_compare_operator)
-* [in_operator](#in_operator)
-* [inclusive_range_operator](#inclusive_range_operator)
-* [is_operator](#is_operator)
-* [le_operator](#le_operator)
-* [lt_operator](#lt_operator)
-* [membersof_operator](#membersof_operator)
-* [mod_operator](#mod_operator)
-* [move_operator](#move_operator)
-* [mul_operator](#mul_operator)
-* [ne_operator](#ne_operator)
-* [neg_operator](#neg_operator)
-* [not_operator](#not_operator)
-* [or_operator](#or_operator)
-* [pos_operator](#pos_operator)
-* [post_dec_operator](#post_dec_operator)
-* [post_inc_operator](#post_inc_operator)
-* [pow_operator](#pow_operator)
-* [pre_dec_operator](#pre_dec_operator)
-* [pre_inc_operator](#pre_inc_operator)
-* [shift_left_operator](#shift_left_operator)
-* [shift_right_operator](#shift_right_operator)
-* [sub_operator](#sub_operator)
-* [subscript_move_operator](#subscript_move_operator)
-* [subscript_operator](#subscript_operator)
-* [typeof_operator](#typeof_operator)
-* [xor_operator](#xor_operator)
+* [addOperator](#addOperator)
+* [andOperator](#andOperator)
+* [bandOperator](#bandOperator)
+* [borOperator](#borOperator)
+* [callMemberOperator](#callMemberOperator)
+* [callOperator](#callOperator)
+* [complOperator](#complOperator)
+* [copyOperator](#copyOperator)
+* [divOperator](#divOperator)
+* [eqOperator](#eqOperator)
+* [exclusiveRangeOperator](#exclusiveRangeOperator)
+* [geOperator](#geOperator)
+* [gtOperator](#gtOperator)
+* [hashKeyCompareOperator](#hashKeyCompareOperator)
+* [inOperator](#inOperator)
+* [inclusiveRangeOperator](#inclusiveRangeOperator)
+* [isOperator](#isOperator)
+* [leOperator](#leOperator)
+* [ltOperator](#ltOperator)
+* [membersofOperator](#membersofOperator)
+* [modOperator](#modOperator)
+* [moveOperator](#moveOperator)
+* [mulOperator](#mulOperator)
+* [neOperator](#neOperator)
+* [negOperator](#negOperator)
+* [notOperator](#notOperator)
+* [orOperator](#orOperator)
+* [posOperator](#posOperator)
+* [postDecOperator](#postDecOperator)
+* [postIncOperator](#postIncOperator)
+* [powOperator](#powOperator)
+* [preDecOperator](#preDecOperator)
+* [preIncOperator](#preIncOperator)
+* [shiftLeftOperator](#shiftLeftOperator)
+* [shiftRightOperator](#shiftRightOperator)
+* [subOperator](#subOperator)
+* [subscriptMoveOperator](#subscriptMoveOperator)
+* [subscriptOperator](#subscriptOperator)
+* [typeofOperator](#typeofOperator)
+* [xorOperator](#xorOperator)
 
 # Descriptions
 
-## add_operator
+## addOperator
 
 `def (left, right)`
 
@@ -59,7 +59,7 @@ This module provides functions to perform operator calls.
 Returns the result of the `+` operator applied to `left` and `right` .
 
 
-## and_operator
+## andOperator
 
 `def (left, right)`
 
@@ -67,7 +67,7 @@ Returns the result of the `+` operator applied to `left` and `right` .
 Returns the result of the `&&` operator applied to `left` and `right` .
 
 
-## band_operator
+## bandOperator
 
 `def (left, right)`
 
@@ -75,7 +75,7 @@ Returns the result of the `&&` operator applied to `left` and `right` .
 Returns the result of the `&` operator applied to `left` and `right` .
 
 
-## bor_operator
+## borOperator
 
 `def (left, right)`
 
@@ -83,7 +83,7 @@ Returns the result of the `&` operator applied to `left` and `right` .
 Returns the result of the `|` operator applied to `left` and `right` .
 
 
-## call_member_operator
+## callMemberOperator
 
 `def (object, member, ...)`
 
@@ -93,7 +93,7 @@ as a member call. The `member` parameter can either be a member name of a
 member function of `object` . Extra arguments will be passed to the operator.
 
 
-## call_operator
+## callOperator
 
 `def (func, ...)`
 
@@ -102,7 +102,7 @@ Returns the result of the `()` operator applied to `func` . Extra arguments
 will be passed to the operator.
 
 
-## compl_operator
+## complOperator
 
 `def (value)`
 
@@ -110,7 +110,7 @@ will be passed to the operator.
 Returns the result of the `~` operator applied to `value` .
 
 
-## copy_operator
+## copyOperator
 
 `def (left, right)`
 
@@ -118,7 +118,7 @@ Returns the result of the `~` operator applied to `value` .
 Returns the result of the `:=` operator applied to `left` and `right` .
 
 
-## div_operator
+## divOperator
 
 `def (left, right)`
 
@@ -126,7 +126,7 @@ Returns the result of the `:=` operator applied to `left` and `right` .
 Returns the result of the `/` operator applied to `left` and `right` .
 
 
-## eq_operator
+## eqOperator
 
 `def (left, right)`
 
@@ -134,7 +134,7 @@ Returns the result of the `/` operator applied to `left` and `right` .
 Returns the result of the `==` operator applied to `left` and `right` .
 
 
-## exclusive_range_operator
+## exclusiveRangeOperator
 
 `def (left, right)`
 
@@ -142,7 +142,7 @@ Returns the result of the `==` operator applied to `left` and `right` .
 Returns the result of the `...` operator applied to `left` and `right` .
 
 
-## ge_operator
+## geOperator
 
 `def (left, right)`
 
@@ -150,7 +150,7 @@ Returns the result of the `...` operator applied to `left` and `right` .
 Returns the result of the `>=` operator applied to `left` and `right` .
 
 
-## gt_operator
+## gtOperator
 
 `def (left, right)`
 
@@ -158,7 +158,7 @@ Returns the result of the `>=` operator applied to `left` and `right` .
 Returns the result of the `>` operator applied to `left` and `right` .
 
 
-## hash_key_compare_operator
+## hashKeyCompareOperator
 
 `def (left, right)`
 
@@ -166,7 +166,7 @@ Returns the result of the `>` operator applied to `left` and `right` .
 Returns the priority of the hash of `left` on the hash of `right` .
 
 
-## in_operator
+## inOperator
 
 `def (range)`
 
@@ -181,7 +181,7 @@ Returns an iterator on the elements provided by the `in` operator applied to
 Returns the result of the `in` operator applied to `range` to search for `value` .
 
 
-## inclusive_range_operator
+## inclusiveRangeOperator
 
 `def (left, right)`
 
@@ -189,7 +189,7 @@ Returns the result of the `in` operator applied to `range` to search for `value`
 Returns the result of the `..` operator applied to `left` and `right` .
 
 
-## is_operator
+## isOperator
 
 `def (left, right)`
 
@@ -197,7 +197,7 @@ Returns the result of the `..` operator applied to `left` and `right` .
 Returns the result of the `is` operator applied to `left` and `right` .
 
 
-## le_operator
+## leOperator
 
 `def (left, right)`
 
@@ -205,7 +205,7 @@ Returns the result of the `is` operator applied to `left` and `right` .
 Returns the result of the `<=` operator applied to `left` and `right` .
 
 
-## lt_operator
+## ltOperator
 
 `def (left, right)`
 
@@ -213,7 +213,7 @@ Returns the result of the `<=` operator applied to `left` and `right` .
 Returns the result of the `<` operator applied to `left` and `right` .
 
 
-## membersof_operator
+## membersofOperator
 
 `def (value)`
 
@@ -221,7 +221,7 @@ Returns the result of the `<` operator applied to `left` and `right` .
 Returns the result of the `membersof` operator applied to `value` .
 
 
-## mod_operator
+## modOperator
 
 `def (left, right)`
 
@@ -229,7 +229,7 @@ Returns the result of the `membersof` operator applied to `value` .
 Returns the result of the `%` operator applied to `left` and `right` .
 
 
-## move_operator
+## moveOperator
 
 `def (left, right)`
 
@@ -237,7 +237,7 @@ Returns the result of the `%` operator applied to `left` and `right` .
 Returns the result of the `=` operator applied to `left` and `right` .
 
 
-## mul_operator
+## mulOperator
 
 `def (left, right)`
 
@@ -245,7 +245,7 @@ Returns the result of the `=` operator applied to `left` and `right` .
 Returns the result of the `*` operator applied to `left` and `right` .
 
 
-## ne_operator
+## neOperator
 
 `def (left, right)`
 
@@ -253,7 +253,7 @@ Returns the result of the `*` operator applied to `left` and `right` .
 Returns the result of the `!=` operator applied to `left` and `right` .
 
 
-## neg_operator
+## negOperator
 
 `def (value)`
 
@@ -261,7 +261,7 @@ Returns the result of the `!=` operator applied to `left` and `right` .
 Returns the result of the `-` operator applied to `value` .
 
 
-## not_operator
+## notOperator
 
 `def (value)`
 
@@ -269,7 +269,7 @@ Returns the result of the `-` operator applied to `value` .
 Returns the result of the `!` operator applied to `value` .
 
 
-## or_operator
+## orOperator
 
 `def (left, right)`
 
@@ -277,7 +277,7 @@ Returns the result of the `!` operator applied to `value` .
 Returns the result of the `||` operator applied to `left` and `right` .
 
 
-## pos_operator
+## posOperator
 
 `def (value)`
 
@@ -285,7 +285,7 @@ Returns the result of the `||` operator applied to `left` and `right` .
 Returns the result of the `+` operator applied to `value` .
 
 
-## post_dec_operator
+## postDecOperator
 
 `def (value)`
 
@@ -293,7 +293,7 @@ Returns the result of the `+` operator applied to `value` .
 Returns the result of the sufix `--` operator applied to `value` .
 
 
-## post_inc_operator
+## postIncOperator
 
 `def (value)`
 
@@ -301,7 +301,7 @@ Returns the result of the sufix `--` operator applied to `value` .
 Returns the result of the sufix `++` operator applied to `value` .
 
 
-## pow_operator
+## powOperator
 
 `def (left, right)`
 
@@ -309,7 +309,7 @@ Returns the result of the sufix `++` operator applied to `value` .
 Returns the result of the `**` operator applied to `left` and `right` .
 
 
-## pre_dec_operator
+## preDecOperator
 
 `def (value)`
 
@@ -317,7 +317,7 @@ Returns the result of the `**` operator applied to `left` and `right` .
 Returns the result of the prefix `--` operator applied to `value` .
 
 
-## pre_inc_operator
+## preIncOperator
 
 `def (value)`
 
@@ -325,7 +325,7 @@ Returns the result of the prefix `--` operator applied to `value` .
 Returns the result of the prefix `++` operator applied to `value` .
 
 
-## shift_left_operator
+## shiftLeftOperator
 
 `def (left, right)`
 
@@ -333,7 +333,7 @@ Returns the result of the prefix `++` operator applied to `value` .
 Returns the result of the `<<` operator applied to `left` and `right` .
 
 
-## shift_right_operator
+## shiftRightOperator
 
 `def (left, right)`
 
@@ -341,7 +341,7 @@ Returns the result of the `<<` operator applied to `left` and `right` .
 Returns the result of the `>>` operator applied to `left` and `right` .
 
 
-## sub_operator
+## subOperator
 
 `def (left, right)`
 
@@ -349,7 +349,7 @@ Returns the result of the `>>` operator applied to `left` and `right` .
 Returns the result of the `-` operator applied to `left` and `right` .
 
 
-## subscript_move_operator
+## subscriptMoveOperator
 
 `def (container, index, value)`
 
@@ -358,7 +358,7 @@ Returns the result of the `[]=` operator applied to `container` with the given
 `index` to set the element to `value` .
 
 
-## subscript_operator
+## subscriptOperator
 
 `def (container, index)`
 
@@ -367,7 +367,7 @@ Returns the result of the `[]` operator applied to `container` with the given
 `index` .
 
 
-## typeof_operator
+## typeofOperator
 
 `def (value)`
 
@@ -375,7 +375,7 @@ Returns the result of the `[]` operator applied to `container` with the given
 Returns the result of the `typeof` operator applied to `value` .
 
 
-## xor_operator
+## xorOperator
 
 `def (left, right)`
 

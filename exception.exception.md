@@ -21,8 +21,8 @@ on the error output.
 
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
-| `#`  | [printError](#ExceptionprintError) | Prints an `error` message on the error output. The generated message has a st... |
-| `+`  | [show](#Exceptionshow) | Prints the exception informations on the error output when the exception is n... |
+| `#` `const`  | [printError](#ExceptionprintError) | Prints an `error` message on the error output. The generated message has a st... |
+| `+` `const`  | [show](#Exceptionshow) | Prints the exception informations on the error output when the exception is n... |
 
 
 # Descriptions

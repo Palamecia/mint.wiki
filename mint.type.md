@@ -6,22 +6,31 @@
 This module provides functions to manage types.
 
 
+# Constants
+
+* [toArray](#toArray)
+* [toBoolean](#toBoolean)
+* [toHash](#toHash)
+* [toNumber](#toNumber)
+* [toRegex](#toRegex)
+* [toString](#toString)
+
 # Functions
 
 * [array](#array)
 * [boolean](#boolean)
 * [copy](#copy)
-* [disable_copy](#disable_copy)
-* [get_member_owner](#get_member_owner)
+* [disableCopy](#disableCopy)
+* [getMemberOwner](#getMemberOwner)
 * [hash](#hash)
-* [is_base_of](#is_base_of)
-* [is_class](#is_class)
-* [is_copyable](#is_copyable)
-* [is_object](#is_object)
+* [isBaseOf](#isBaseOf)
+* [isClass](#isClass)
+* [isCopyable](#isCopyable)
+* [isObject](#isObject)
 * [new](#new)
 * [number](#number)
 * [regex](#regex)
-* [set_member_owner](#set_member_owner)
+* [setMemberOwner](#setMemberOwner)
 * [string](#string)
 * [super](#super)
 
@@ -57,7 +66,7 @@ of the method call is returned; otherwise a built-in copy operation is
 performed.
 
 
-## disable_copy
+## disableCopy
 
 `def (type)`
 
@@ -67,7 +76,7 @@ copy operation can be disabled; otherwise returns `false` . The `type`
 parameter can either be a class or an object.
 
 
-## get_member_owner
+## getMemberOwner
 
 `def (type, member_name)`
 
@@ -86,7 +95,7 @@ returned; otherwise, if it provides a `toHash` method, the result of the
 method call is returned; otherwise, a built-in cast is performed.
 
 
-## is_base_of
+## isBaseOf
 
 `def (base, type)`
 
@@ -94,7 +103,7 @@ method call is returned; otherwise, a built-in cast is performed.
 Returns `true` if `base` is a base class of `type` ; otherwise returns `false` .
 
 
-## is_class
+## isClass
 
 `def (object)`
 
@@ -102,7 +111,7 @@ Returns `true` if `base` is a base class of `type` ; otherwise returns `false` .
 Returns `true` if `object` is a non instanciated class; otherwise returns `false` .
 
 
-## is_copyable
+## isCopyable
 
 `def (type)`
 
@@ -111,7 +120,7 @@ Returns `true` if the built-in copy operation can be applied to `type` ; otherwi
 returns `false` . The `type` parameter can either be a class or an object.
 
 
-## is_object
+## isObject
 
 `def (object)`
 
@@ -148,7 +157,7 @@ method call is returned; otherwise, a built-in cast is performed.
 
 ## regex
 
-`def (value = /.* /)`
+`def (value = /.*/)`
 
 
 Converts `value` to `regex` . If `value` is already a `regex` , it is
@@ -156,7 +165,7 @@ returned; otherwise, if it provides a `toRegex` method, the result of the
 method call is returned; otherwise, a built-in cast is performed.
 
 
-## set_member_owner
+## setMemberOwner
 
 `def (type, member_name, owner)`
 
@@ -182,5 +191,59 @@ method call is returned; otherwise, a built-in cast is performed.
 
 
 Returns an array containing the base classes of `type` .
+
+
+## toArray
+
+`array`
+
+
+Fallback to [[array|mint.type#array]] function when calling `toArray` on an object without
+the method.
+
+
+## toBoolean
+
+`boolean`
+
+
+Fallback to [[boolean|mint.type#boolean]] function when calling `toBoolean` on an object without
+the method.
+
+
+## toHash
+
+`hash`
+
+
+Fallback to [[hash|mint.type#hash]] function when calling `toHash` on an object without
+the method.
+
+
+## toNumber
+
+`number`
+
+
+Fallback to [[number|mint.type#number]] function when calling `toNumber` on an object without
+the method.
+
+
+## toRegex
+
+`regex`
+
+
+Fallback to [[regex|mint.type#regex]] function when calling `toRegex` on an object without
+the method.
+
+
+## toString
+
+`string`
+
+
+Fallback to [[string|mint.type#string]] function when calling `toString` on an object without
+the method.
 
 

@@ -20,46 +20,46 @@ indexes based access and always stores its items sequentially in memory.
 
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
-| `+`  | [!=](#List-1) | Returns `true` if `other` is not equal to this list; otherwise returns `fals`... |
-| `+`  | [&](#List-2) | Returns a list corresponding to the intersection `self` and `value` .  |
-| `+`  | [*](#List-3) | Returns a list with each elements of this list repeated `value` times.  |
-| `+`  | [+](#List-4) | Returns a list which is the result of concatenating `self` and `value` .  |
-| `+`  | [-](#List-) | Returns a list with each occurence of `value` removed.  |
-| `+`  | [<<](#List-5) | Appends `value` to the list and returns `self` .  |
-| `+`  | [==](#List-6) | Returns `true` if `other` is equal to this list; otherwise returns `false` . ... |
-| `+`  | [[]](#List-7) | Returns the elements at the specified `index` in the list. If `index` is nega... |
-| `+`  | [[]=](#List-8) | Replace the elements at the specified `index` in the list with the elements o... |
-| `+`  | [append](#Listappend) | Inserts `value` at the end of the list.  |
-| `+`  | [clear](#Listclear) | Removes all the elements of the list.  |
-| `+`  | [contains](#Listcontains) | Returns `true` if the list contains `value` ; otherwise returns `false` .  |
-| `+`  | [count](#Listcount) | Returns the number of occurrences of `value` in the list.  |
-| `+`  | [data](#Listdata) | Returns an `array` containing each elements of the list.  |
-| `+`  | [each](#Listeach) | Apply the `func` function to each elements of the list.  |
-| `+`  | [first](#Listfirst) | Returns the first element of the list. If the list is empty, an instance of N... |
-| `+`  | [in](#Listin) | Returns an `iterator` on the elements of the list.  |
-| `+`  | [indexOf](#ListindexOf) | Returns the index position of the first occurrence of `value` in the list, se... |
-| `+`  | [insert](#Listinsert) | Inserts `value` in the list at the specified `index` . If `index` is negative... |
-| `+`  | [isEmpty](#ListisEmpty) | Returns `true` if the list is empty; otherwise returns `false` .  |
-| `+`  | [last](#Listlast) | Returns the last element of the list. If the list is empty, an instance of No... |
-| `+`  | [lastIndexOf](#ListlastIndexOf) | Returns the index position of the last occurrence of `value` in the list, sea... |
-| `+`  | [move](#Listmove) | Moves the element at index position `from` to index position `to` .  |
-| `+`  | [new](#Listnew) | Creates a new instance of List. If `values` is given, the list will be initia... |
-| `+`  | [prepend](#Listprepend) | Inserts `value` at the beginning of the list.  |
-| `+`  | [remove](#Listremove) | Removes the element at the given `index` in the list.  |
-| `+`  | [removeAll](#ListremoveAll) | Removes all the occurences of `value` in the list.  |
-| `+`  | [removeOne](#ListremoveOne) | Removes the first occurence of `value` in the list.  |
-| `+`  | [replace](#Listreplace) | Replace the elements at the specified `index` in the list with the elements o... |
-| `+`  | [size](#Listsize) | Returns the number of elements in the list.  |
-| `+`  | [toArray](#ListtoArray) | Converts the list to an `array` .  |
-| `+`  | [toHash](#ListtoHash) | Converts the list to an `hash` .  |
-| `-`  | [values](#Listvalues) |  |
+| `+` `const`  | [!=](#List-1) | Returns `true` if `other` is not equal to this list; otherwise returns `fals`... |
+| `+` `const`  | [&](#List-2) | Returns a list corresponding to the intersection `self` and `value` .  |
+| `+` `const`  | [*](#List-3) | Returns a list with each elements of this list repeated `value` times.  |
+| `+` `const`  | [+](#List-4) | Returns a list which is the result of concatenating `self` and `value` .  |
+| `+` `const`  | [-](#List-) | Returns a list with each occurence of `value` removed.  |
+| `+` `const`  | [<<](#List-5) | Appends `value` to the list and returns `self` .  |
+| `+` `const`  | [==](#List-6) | Returns `true` if `other` is equal to this list; otherwise returns `false` . ... |
+| `+` `const`  | [[]](#List-7) | Returns the elements at the specified `index` in the list. If `index` is nega... |
+| `+` `const`  | [[]=](#List-8) | Replace the elements at the specified `index` in the list with the elements o... |
+| `+` `const`  | [append](#Listappend) | Inserts `value` at the end of the list.  |
+| `+` `const`  | [clear](#Listclear) | Removes all the elements of the list.  |
+| `+` `const`  | [contains](#Listcontains) | Returns `true` if the list contains `value` ; otherwise returns `false` .  |
+| `+` `const`  | [count](#Listcount) | Returns the number of occurrences of `value` in the list.  |
+| `+` `const`  | [data](#Listdata) | Returns an `array` containing each elements of the list.  |
+| `+` `const`  | [each](#Listeach) | Apply the `func` function to each elements of the list.  |
+| `+` `const`  | [first](#Listfirst) | Returns the first element of the list. If the list is empty, an instance of N... |
+| `+` `const`  | [in](#Listin) | Returns an `iterator` on the elements of the list.  |
+| `+` `const`  | [indexOf](#ListindexOf) | Returns the index position of the first occurrence of `value` in the list, se... |
+| `+` `const`  | [insert](#Listinsert) | Inserts `value` in the list at the specified `index` . If `index` is negative... |
+| `+` `const`  | [isEmpty](#ListisEmpty) | Returns `true` if the list is empty; otherwise returns `false` .  |
+| `+` `const`  | [last](#Listlast) | Returns the last element of the list. If the list is empty, an instance of No... |
+| `+` `const`  | [lastIndexOf](#ListlastIndexOf) | Returns the index position of the last occurrence of `value` in the list, sea... |
+| `+` `const`  | [move](#Listmove) | Moves the element at index position `from` to index position `to` .  |
+| `+` `const`  | [new](#Listnew) | Creates a new instance of List. If `values` is given, the list will be initia... |
+| `+` `const`  | [prepend](#Listprepend) | Inserts `value` at the beginning of the list.  |
+| `+` `const`  | [remove](#Listremove) | Removes the element at the given `index` in the list.  |
+| `+` `const`  | [removeAll](#ListremoveAll) | Removes all the occurences of `value` in the list.  |
+| `+` `const`  | [removeOne](#ListremoveOne) | Removes the first occurence of `value` in the list.  |
+| `+` `const`  | [replace](#Listreplace) | Replace the elements at the specified `index` in the list with the elements o... |
+| `+` `const`  | [size](#Listsize) | Returns the number of elements in the list.  |
+| `+` `const`  | [toArray](#ListtoArray) | Converts the list to an `array` .  |
+| `+` `const`  | [toHash](#ListtoHash) | Converts the list to an `hash` .  |
+| `-`  | [values](#Listvalues) | Internal values representation. |
 
 
 # Descriptions
 
 ## List.!=
 
-`def (self, other)`
+`def (const self, const other)`
 
 
 Returns `true` if `other` is not equal to this list; otherwise returns `false` .
@@ -113,7 +113,7 @@ Appends `value` to the list and returns `self` .
 
 ## List.==
 
-`def (self, other)`
+`def (const self, const other)`
 
 
 Returns `true` if `other` is equal to this list; otherwise returns `false` .
@@ -127,7 +127,7 @@ operator.
 
 ## List.[]
 
-`def (self, index)`
+`def (const self, index)`
 
 
 Returns the elements at the specified `index` in the list. If `index` is
@@ -170,7 +170,7 @@ Removes all the elements of the list.
 
 ## List.contains
 
-`def (self, value)`
+`def (const self, value)`
 
 
 Returns `true` if the list contains `value` ; otherwise returns `false` .
@@ -178,7 +178,7 @@ Returns `true` if the list contains `value` ; otherwise returns `false` .
 
 ## List.count
 
-`def (self, value)`
+`def (const self, value)`
 
 
 Returns the number of occurrences of `value` in the list.
@@ -186,7 +186,7 @@ Returns the number of occurrences of `value` in the list.
 
 ## List.data
 
-`def (self)`
+`def (const self)`
 
 
 Returns an `array` containing each elements of the list.
@@ -194,7 +194,7 @@ Returns an `array` containing each elements of the list.
 
 ## List.each
 
-`def (self, func)`
+`def (const self, func)`
 
 
 Apply the `func` function to each elements of the list.
@@ -202,7 +202,7 @@ Apply the `func` function to each elements of the list.
 
 ## List.first
 
-`def (self)`
+`def (const self)`
 
 
 Returns the first element of the list. If the list is empty, an instance
@@ -211,13 +211,13 @@ of [[NoItem|exception.container#NoItem]] is raised.
 
 ## List.in
 
-`def (self)`
+`def (const self)`
 
 
 Returns an `iterator` on the elements of the list.
 
 
-`def (self, value)`
+`def (const self, const value)`
 
 
 Returns `true` if the list contains `value` ; otherwise returns `false` .
@@ -225,7 +225,7 @@ Returns `true` if the list contains `value` ; otherwise returns `false` .
 
 ## List.indexOf
 
-`def (self, value, from = 0)`
+`def (const self, value, from = 0)`
 
 
 Returns the index position of the first occurrence of `value` in the list,
@@ -246,7 +246,7 @@ not a valid index of the list (ie. `index` is not contained in the range
 
 ## List.isEmpty
 
-`def (self)`
+`def (const self)`
 
 
 Returns `true` if the list is empty; otherwise returns `false` .
@@ -254,7 +254,7 @@ Returns `true` if the list is empty; otherwise returns `false` .
 
 ## List.last
 
-`def (self)`
+`def (const self)`
 
 
 Returns the last element of the list. If the list is empty, an instance
@@ -263,7 +263,7 @@ of [[NoItem|exception.container#NoItem]] is raised.
 
 ## List.lastIndexOf
 
-`def (self, value, from = none)`
+`def (const self, value, from = none)`
 
 
 Returns the index position of the last occurrence of `value` in the list,
@@ -334,7 +334,7 @@ to the end of the list. If `index` is not a valid index of the list (ie.
 
 ## List.size
 
-`def (self)`
+`def (const self)`
 
 
 Returns the number of elements in the list.
@@ -342,7 +342,7 @@ Returns the number of elements in the list.
 
 ## List.toArray
 
-`def (self)`
+`def (const self)`
 
 
 Converts the list to an `array` .
@@ -350,7 +350,7 @@ Converts the list to an `array` .
 
 ## List.toHash
 
-`def (self)`
+`def (const self)`
 
 
 Converts the list to an `hash` .
@@ -360,5 +360,5 @@ Converts the list to an `hash` .
 
 `[]`
 
-
+Internal values representation.
 

@@ -24,8 +24,8 @@ and retrieve informations about it.
 
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
-| `+` `@`  | [fromData](#CodecMimeTypesfromData) | Returns the mime type of the given `data` . If the `data` provides a `read` m... |
-| `-` `@`  | [g_lib](#CodecMimeTypesg_lib) |  |
+| `+` `@` `const`  | [fromData](#CodecMimeTypesfromData) | Returns the mime type of the given `data` . If the `data` provides a `read` m... |
+| `-` `@`  | [g_lib](#CodecMimeTypesg_lib) | Global library handle. |
 
 
 # Descriptions
@@ -44,5 +44,5 @@ type contains the type of the data and the encoding if any.
 
 `lib ('libmint-codec')`
 
-
+Global library handle.
 

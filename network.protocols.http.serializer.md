@@ -23,6 +23,7 @@
 | `+`  | [containsMessage](#NetworkHttpSerializercontainsMessage) |  |
 | `+`  | [new](#NetworkHttpSerializernew) |  |
 | `+`  | [nextMessage](#NetworkHttpSerializernextMessage) |  |
+| `-` `const`  | [nextMessageLength](#NetworkHttpSerializernextMessageLength) |  |
 | `+`  | [read](#NetworkHttpSerializerread) |  |
 | `+`  | [remove](#NetworkHttpSerializerremove) |  |
 | `-`  | [stream](#NetworkHttpSerializerstream) |  |
@@ -39,7 +40,7 @@
 
 ## Network.Http.Serializer.containsMessage
 
-`def (self)`
+`def (const self)`
 
 
 
@@ -50,6 +51,12 @@
 
 
 ## Network.Http.Serializer.nextMessage
+
+`def (self)`
+
+
+
+## Network.Http.Serializer.nextMessageLength
 
 `def (self)`
 

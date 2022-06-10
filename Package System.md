@@ -2,12 +2,19 @@
 
 
 
+The `System` package provides classes and functions to interacte with the operating
+system. The [[System.OperatingSystem|system.os#SystemOperatingSystem]] class provides informations on what kind of
+system is running but most of the operation can be made without wondering about that.
+
 
 # Enums
 
+* [[System.DateFormat|system.locale#SystemDateFormat]]
+* [[System.DateType|system.locale#SystemDateType]]
+* [[System.Month|system.locale#SystemMonth]]
 * [[System.OSType|system.os#SystemOSType]]
 * [[System.StandardPath|system.filesystem#SystemStandardPath]]
-* [[System.WeekDay|system.timezone#SystemWeekDay]]
+* [[System.WeekDay|system.locale#SystemWeekDay]]
 
 # Classes
 

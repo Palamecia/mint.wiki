@@ -9,10 +9,15 @@ of exceptions.
 This module also provides classes for common exceptions context.
 
 
+# Enums
+
+* [[SystemError.Errno|exception.system#SystemErrorErrno]]
+
 # Classes
 
 * [[Exception|exception.exception#Exception]]
 * [[InvalidKey|exception.container#InvalidKey]]
 * [[NoItem|exception.container#NoItem]]
 * [[OutOfRange|exception.container#OutOfRange]]
+* [[SystemError|exception.system#SystemError]]
 

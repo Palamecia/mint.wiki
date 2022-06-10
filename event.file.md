@@ -22,9 +22,9 @@ on a file.
 
 | Constant | Value | Description |
 |----------|-------|-------------|
-| [attributes](#EventFileChangeattributes) | `2` | The attributes of the file has changed |
-| [data](#EventFileChangedata) | `1` | The content of the file has changed |
-| [name](#EventFileChangename) | `0` | The file name has changed |
+| [Attributes](#EventFileChangeAttributes) | `2` | The attributes of the file has changed |
+| [Data](#EventFileChangeData) | `1` | The content of the file has changed |
+| [Name](#EventFileChangeName) | `0` | The file name has changed |
 
 
 # Classes
@@ -46,33 +46,33 @@ To perform extanded operations on files, use [[System.File|system.file#SystemFil
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
 | `+` `enum` | [Change](#EventFileChange) | This enum describes the differents modifications that can be watched on a file.  |
-| `+`  | [delete](#EventFiledelete) | Cleans up the file instance.  |
-| `-`  | [event_handle](#EventFileevent_handle) |  |
-| `-`  | [file_handle](#EventFilefile_handle) |  |
-| `-` `@`  | [g_lib](#EventFileg_lib) |  |
-| `+`  | [getHandle](#EventFilegetHandle) | Returns the handle used by Event.Watcher.  |
-| `+`  | [new](#EventFilenew) | Creates a new file. The file is automaticaly opened. The `path` parameter mus... |
-| `+`  | [read](#EventFileread) | Returns the data contained in the file from the current position to the end o... |
-| `+`  | [reset](#EventFilereset) | Reset the internal event state  |
-| `+`  | [wait](#EventFilewait) | Waits until the file is modified. If `timeout` is given, the wait stop after ... |
-| `+`  | [write](#EventFilewrite) | Writes the `data` in the file at the current position. This method moves the ... |
+| `+` `const`  | [delete](#EventFiledelete) | Cleans up the file instance.  |
+| `-`  | [event_handle](#EventFileevent_handle) | Internal handle. |
+| `-`  | [file_handle](#EventFilefile_handle) | Internal file access handle. |
+| `-` `@`  | [g_lib](#EventFileg_lib) | Global library handle. |
+| `+` `const`  | [getHandle](#EventFilegetHandle) | Returns the handle used by Event.Watcher.  |
+| `+` `const`  | [new](#EventFilenew) | Creates a new file. The file is automaticaly opened. The `path` parameter mus... |
+| `+` `const`  | [read](#EventFileread) | Returns the data contained in the file from the current position to the end o... |
+| `+` `const`  | [reset](#EventFilereset) | Reset the internal event state  |
+| `+` `const`  | [wait](#EventFilewait) | Waits until the file is modified. If `timeout` is given, the wait stop after ... |
+| `+` `const`  | [write](#EventFilewrite) | Writes the `data` in the file at the current position. This method moves the ... |
 
 
 # Descriptions
 
-## Event.File.Change.attributes
+## Event.File.Change.Attributes
 
 `2`
 
 The attributes of the file has changed
 
-## Event.File.Change.data
+## Event.File.Change.Data
 
 `1`
 
 The content of the file has changed
 
-## Event.File.Change.name
+## Event.File.Change.Name
 
 `0`
 
@@ -90,23 +90,23 @@ Cleans up the file instance.
 
 `none`
 
-
+Internal handle.
 
 ## Event.File.file_handle
 
 `none`
 
-
+Internal file access handle.
 
 ## Event.File.g_lib
 
 `lib ('libmint-event')`
 
-
+Global library handle.
 
 ## Event.File.getHandle
 
-`def (self)`
+`def (const self)`
 
 
 Returns the handle used by [[Event.Watcher|event.watcher#EventWatcher]].
@@ -114,7 +114,7 @@ Returns the handle used by [[Event.Watcher|event.watcher#EventWatcher]].
 
 ## Event.File.new
 
-`def (self, path, mode, flags = File.Change.data)`
+`def (self, path, mode, flags = File.Change.Data)`
 
 
 Creates a new file. The file is automaticaly opened.

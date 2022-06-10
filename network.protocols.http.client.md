@@ -19,31 +19,46 @@
 
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
+| `-`  | [attributes](#NetworkHttpClientattributes) |  |
 | `-`  | [channel](#NetworkHttpClientchannel) |  |
 | `+`  | [close](#NetworkHttpClientclose) |  |
 | `+`  | [connect](#NetworkHttpClientconnect) |  |
-| `+`  | [getDescriptor](#NetworkHttpClientgetDescriptor) |  |
+| `+`  | [getDefaultAttribute](#NetworkHttpClientgetDefaultAttribute) |  |
+| `+`  | [getDefaultMethode](#NetworkHttpClientgetDefaultMethode) |  |
+| `+`  | [getDefaultTarget](#NetworkHttpClientgetDefaultTarget) |  |
 | `+`  | [getEvents](#NetworkHttpClientgetEvents) |  |
-| `+`  | [getHandle](#NetworkHttpClientgetHandle) |  |
+| `+`  | [getSocket](#NetworkHttpClientgetSocket) |  |
 | `+`  | [getStatus](#NetworkHttpClientgetStatus) |  |
-| `#`  | [handleClose](#NetworkHttpClienthandleClose) |  |
-| `#`  | [handleError](#NetworkHttpClienthandleError) |  |
-| `#`  | [handleMessage](#NetworkHttpClienthandleMessage) |  |
 | `+`  | [isNonBlocking](#NetworkHttpClientisNonBlocking) |  |
+| `-`  | [methode](#NetworkHttpClientmethode) |  |
 | `+`  | [new](#NetworkHttpClientnew) |  |
 | `+`  | [notifyClosed](#NetworkHttpClientnotifyClosed) |  |
 | `+`  | [notifyConnexion](#NetworkHttpClientnotifyConnexion) |  |
 | `+`  | [notifyError](#NetworkHttpClientnotifyError) |  |
 | `+`  | [notifyReadable](#NetworkHttpClientnotifyReadable) |  |
 | `+`  | [notifyWritable](#NetworkHttpClientnotifyWritable) |  |
+| `+`  | [onClose](#NetworkHttpClientonClose) |  |
+| `+`  | [onError](#NetworkHttpClientonError) |  |
+| `+`  | [onMessage](#NetworkHttpClientonMessage) |  |
+| `+`  | [onStatusChange](#NetworkHttpClientonStatusChange) |  |
 | `+`  | [read](#NetworkHttpClientread) |  |
+| `+`  | [setDefaultAttribute](#NetworkHttpClientsetDefaultAttribute) |  |
+| `+`  | [setDefaultMethode](#NetworkHttpClientsetDefaultMethode) |  |
+| `+`  | [setDefaultTarget](#NetworkHttpClientsetDefaultTarget) |  |
 | `+`  | [setNonBlocking](#NetworkHttpClientsetNonBlocking) |  |
+| `-`  | [target](#NetworkHttpClienttarget) |  |
 | `+`  | [unwatch](#NetworkHttpClientunwatch) |  |
 | `+`  | [watch](#NetworkHttpClientwatch) |  |
 | `+`  | [write](#NetworkHttpClientwrite) |  |
 
 
 # Descriptions
+
+## Network.Http.Client.attributes
+
+`{}`
+
+
 
 ## Network.Http.Client.channel
 
@@ -63,51 +78,51 @@
 
 
 
-## Network.Http.Client.getDescriptor
+## Network.Http.Client.getDefaultAttribute
 
-`def (self)`
+`def (const self, name)`
+
+
+
+## Network.Http.Client.getDefaultMethode
+
+`def (const self)`
+
+
+
+## Network.Http.Client.getDefaultTarget
+
+`def (const self)`
 
 
 
 ## Network.Http.Client.getEvents
 
-`def (self)`
+`def (const self)`
 
 
 
-## Network.Http.Client.getHandle
+## Network.Http.Client.getSocket
 
-`def (self)`
+`def (const self)`
 
 
 
 ## Network.Http.Client.getStatus
 
-`def (self)`
-
-
-
-## Network.Http.Client.handleClose
-
-`def (self, channel)`
-
-
-
-## Network.Http.Client.handleError
-
-`def (self, channel)`
-
-
-
-## Network.Http.Client.handleMessage
-
-`def (self, channel)`
+`def (const self)`
 
 
 
 ## Network.Http.Client.isNonBlocking
 
-`def (self)`
+`def (const self)`
+
+
+
+## Network.Http.Client.methode
+
+`'POST'`
 
 
 
@@ -147,15 +162,63 @@
 
 
 
+## Network.Http.Client.onClose
+
+`def (self, channel)`
+
+
+
+## Network.Http.Client.onError
+
+`def (self, channel)`
+
+
+
+## Network.Http.Client.onMessage
+
+`def (self, channel)`
+
+
+
+## Network.Http.Client.onStatusChange
+
+`def (self, channel, % status)`
+
+
+
 ## Network.Http.Client.read
 
 `def (self)`
 
 
 
+## Network.Http.Client.setDefaultAttribute
+
+`def (self, name, value)`
+
+
+
+## Network.Http.Client.setDefaultMethode
+
+`def (self, methode)`
+
+
+
+## Network.Http.Client.setDefaultTarget
+
+`def (self, target)`
+
+
+
 ## Network.Http.Client.setNonBlocking
 
 `def (self, enabled)`
+
+
+
+## Network.Http.Client.target
+
+`'/'`
 
 
 

@@ -21,24 +21,24 @@ path to the file system.
 
 | Constant | Value | Description |
 |----------|-------|-------------|
-| [applications](#SystemStandardPathapplications) | `8` | An application location like `'/usr/bin'` or `'C:/Program Files'` |
-| [cache](#SystemStandardPathcache) | `11` | A cache location like `'~/.cache'` or `'C:/Users/<user>/AppData/Local/Cache'` |
-| [config](#SystemStandardPathconfig) | `16` | A configuration location like `'~/.config'` or `'C:/Users/<user>/AppData/Local/???'` |
-| [data](#SystemStandardPathdata) | `13` | A data location like `'~/???'` or `'C:/Users/<user>/AppData/Roaming'` |
-| [desktop](#SystemStandardPathdesktop) | `2` | A desktop location like `'~/Desktop'` or `'C:/Users/<user>/Desktop'` |
-| [documents](#SystemStandardPathdocuments) | `3` | A document location like `'~/Documents'` or `'C:/Users/<user>/Documents'` |
-| [download](#SystemStandardPathdownload) | `7` | A download location like `'~/Downloads'` or `'C:/Users/<user>/Downloads'` |
-| [fonts](#SystemStandardPathfonts) | `10` | A font location like `'/usr/share/fonts'` or `'C:/Windows/Fonts'` |
-| [global_cache](#SystemStandardPathglobal_cache) | `12` | A global cache location like `'/var/cache'` or `'C:/ProgramData/???'` |
-| [global_config](#SystemStandardPathglobal_config) | `17` | A global configuration location like `'/???'` or `'C:/ProgramData/???'` |
-| [global_data](#SystemStandardPathglobal_data) | `15` | A global data location like `'/usr/share'` or `'C:/ProgramData'` |
-| [home](#SystemStandardPathhome) | `1` | An home location like `'~'` or `'C:/Users/<user>'` |
-| [local_data](#SystemStandardPathlocal_data) | `14` | A local data location like `'~/.local/share'` or `'C:/Users/<user>/AppData/Local'` |
-| [movies](#SystemStandardPathmovies) | `5` | A document location like `'~/Movies'` or `'C:/Users/<user>/Movies'` |
-| [musics](#SystemStandardPathmusics) | `4` | A music location like `'~/Musics'` or `'C:/Users/<user>/Musics'` |
-| [pictures](#SystemStandardPathpictures) | `6` | A picture location like `'~/Pictures'` or `'C:/Users/<user>/Pictures'` |
-| [root](#SystemStandardPathroot) | `0` | The system root location like `'/'` or `'C:'` |
-| [temporary](#SystemStandardPathtemporary) | `9` | A temporary location like `'/tmp'` or `'C:/Users/<user>/AppData/Local/Temp'` |
+| [Applications](#SystemStandardPathApplications) | `8` | An application location like `'/usr/bin'` or `'C:/Program Files'` |
+| [Cache](#SystemStandardPathCache) | `11` | A cache location like `'~/.cache'` or `'C:/Users/<user>/AppData/Local/Cache'` |
+| [Config](#SystemStandardPathConfig) | `16` | A configuration location like `'~/.config'` or `'C:/Users/<user>/AppData/Loc`... |
+| [Data](#SystemStandardPathData) | `13` | A data location like `'~/???'` or `'C:/Users/<user>/AppData/Roaming'` |
+| [Desktop](#SystemStandardPathDesktop) | `2` | A desktop location like `'~/Desktop'` or `'C:/Users/<user>/Desktop'` |
+| [Documents](#SystemStandardPathDocuments) | `3` | A document location like `'~/Documents'` or `'C:/Users/<user>/Documents'` |
+| [Download](#SystemStandardPathDownload) | `7` | A download location like `'~/Downloads'` or `'C:/Users/<user>/Downloads'` |
+| [Fonts](#SystemStandardPathFonts) | `10` | A font location like `'/usr/share/fonts'` or `'C:/Windows/Fonts'` |
+| [GlobalCache](#SystemStandardPathGlobalCache) | `12` | A global cache location like `'/var/cache'` or `'C:/ProgramData/???'` |
+| [GlobalConfig](#SystemStandardPathGlobalConfig) | `17` | A global configuration location like `'/???'` or `'C:/ProgramData/???'` |
+| [GlobalData](#SystemStandardPathGlobalData) | `15` | A global data location like `'/usr/share'` or `'C:/ProgramData'` |
+| [Home](#SystemStandardPathHome) | `1` | An home location like `'~'` or `'C:/Users/<user>'` |
+| [LocalData](#SystemStandardPathLocalData) | `14` | A local data location like `'~/.local/share'` or `'C:/Users/<user>/AppData/L`... |
+| [Movies](#SystemStandardPathMovies) | `5` | A document location like `'~/Movies'` or `'C:/Users/<user>/Movies'` |
+| [Musics](#SystemStandardPathMusics) | `4` | A music location like `'~/Musics'` or `'C:/Users/<user>/Musics'` |
+| [Pictures](#SystemStandardPathPictures) | `6` | A picture location like `'~/Pictures'` or `'C:/Users/<user>/Pictures'` |
+| [Root](#SystemStandardPathRoot) | `0` | The system root location like `'/'` or `'C:'` |
+| [Temporary](#SystemStandardPathTemporary) | `9` | A temporary location like `'/tmp'` or `'C:/Users/<user>/AppData/Local/Temp'` |
 
 
 # Classes
@@ -46,19 +46,20 @@ path to the file system.
 ## System.FileSystem
 
 
-This class provides an interface to
+This class provides an interface to interact with the file system and
+access standard locations.
 
 
 ### Members
 
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
-| `+`  | [findStandardPath](#SystemFileSystemfindStandardPath) | Returns the most significant existing `path` under a root that matches the gi... |
-| `+`  | [findStandardPaths](#SystemFileSystemfindStandardPaths) | Returns an array of each existing `path` under a root that matches the givent... |
-| `-` `@`  | [g_lib](#SystemFileSystemg_lib) |  |
-| `+`  | [getStandardPath](#SystemFileSystemgetStandardPath) | Returns the most significant path that matches the givent `type` . The `type`... |
-| `+`  | [getStandardPaths](#SystemFileSystemgetStandardPaths) | Returns an array of each path that matches the givent `type` . The `type` par... |
-| `~`  | [new](#SystemFileSystemnew) |  |
+| `+` `const`  | [findStandardPath](#SystemFileSystemfindStandardPath) | Returns the most significant existing `path` under a root that matches the gi... |
+| `+` `const`  | [findStandardPaths](#SystemFileSystemfindStandardPaths) | Returns an array of each existing `path` under a root that matches the givent... |
+| `-` `@`  | [g_lib](#SystemFileSystemg_lib) | Global library handle. |
+| `+` `const`  | [getStandardPath](#SystemFileSystemgetStandardPath) | Returns the most significant path that matches the givent `type` . The `type`... |
+| `+` `const`  | [getStandardPaths](#SystemFileSystemgetStandardPaths) | Returns an array of each path that matches the givent `type` . The `type` par... |
+| `~` `const`  | [new](#SystemFileSystemnew) | Internal constructor. |
 
 
 # Constants
@@ -75,7 +76,7 @@ Global file system instance
 
 ## System.FileSystem.findStandardPath
 
-`def (self, type, path)`
+`def (const self, % type, path)`
 
 
 Returns the most significant existing `path` under a root that matches
@@ -85,7 +86,7 @@ the givent `type` . The `type` parameter must be a value from
 
 ## System.FileSystem.findStandardPaths
 
-`def (self, type, path)`
+`def (const self, % type, path)`
 
 
 Returns an array of each existing `path` under a root that matches the
@@ -97,18 +98,18 @@ givent `type` . The `type` parameter must be a value from
 
 `lib ('libmint-system')`
 
-
+Global library handle.
 
 ## System.FileSystem.getStandardPath
 
-`def (self, type)`
+`def (const self, % type)`
 
 
 Returns the most significant path that matches the givent `type` . The
 `type` parameter must be a value from [[System.StandardPath|system.filesystem#SystemStandardPath]].
 
 
-`def (self, type, path)`
+`def (const self, % type, path)`
 
 
 Returns the most significant `path` with a root that matches the givent
@@ -117,7 +118,7 @@ Returns the most significant `path` with a root that matches the givent
 
 ## System.FileSystem.getStandardPaths
 
-`def (self, type)`
+`def (const self, % type)`
 
 
 Returns an array of each path that matches the givent `type` . The `type`
@@ -128,111 +129,111 @@ parameter must be a value from [[System.StandardPath|system.filesystem#SystemSta
 
 `none`
 
+Internal constructor.
 
-
-## System.StandardPath.applications
+## System.StandardPath.Applications
 
 `8`
 
 An application location like `'/usr/bin'` or `'C:/Program Files'`
 
-## System.StandardPath.cache
+## System.StandardPath.Cache
 
 `11`
 
 A cache location like `'~/.cache'` or `'C:/Users/<user>/AppData/Local/Cache'`
 
-## System.StandardPath.config
+## System.StandardPath.Config
 
 `16`
 
 A configuration location like `'~/.config'` or `'C:/Users/<user>/AppData/Local/???'`
 
-## System.StandardPath.data
+## System.StandardPath.Data
 
 `13`
 
 A data location like `'~/???'` or `'C:/Users/<user>/AppData/Roaming'`
 
-## System.StandardPath.desktop
+## System.StandardPath.Desktop
 
 `2`
 
 A desktop location like `'~/Desktop'` or `'C:/Users/<user>/Desktop'`
 
-## System.StandardPath.documents
+## System.StandardPath.Documents
 
 `3`
 
 A document location like `'~/Documents'` or `'C:/Users/<user>/Documents'`
 
-## System.StandardPath.download
+## System.StandardPath.Download
 
 `7`
 
 A download location like `'~/Downloads'` or `'C:/Users/<user>/Downloads'`
 
-## System.StandardPath.fonts
+## System.StandardPath.Fonts
 
 `10`
 
 A font location like `'/usr/share/fonts'` or `'C:/Windows/Fonts'`
 
-## System.StandardPath.global_cache
+## System.StandardPath.GlobalCache
 
 `12`
 
 A global cache location like `'/var/cache'` or `'C:/ProgramData/???'`
 
-## System.StandardPath.global_config
+## System.StandardPath.GlobalConfig
 
 `17`
 
 A global configuration location like `'/???'` or `'C:/ProgramData/???'`
 
-## System.StandardPath.global_data
+## System.StandardPath.GlobalData
 
 `15`
 
 A global data location like `'/usr/share'` or `'C:/ProgramData'`
 
-## System.StandardPath.home
+## System.StandardPath.Home
 
 `1`
 
 An home location like `'~'` or `'C:/Users/<user>'`
 
-## System.StandardPath.local_data
+## System.StandardPath.LocalData
 
 `14`
 
 A local data location like `'~/.local/share'` or `'C:/Users/<user>/AppData/Local'`
 
-## System.StandardPath.movies
+## System.StandardPath.Movies
 
 `5`
 
 A document location like `'~/Movies'` or `'C:/Users/<user>/Movies'`
 
-## System.StandardPath.musics
+## System.StandardPath.Musics
 
 `4`
 
 A music location like `'~/Musics'` or `'C:/Users/<user>/Musics'`
 
-## System.StandardPath.pictures
+## System.StandardPath.Pictures
 
 `6`
 
 A picture location like `'~/Pictures'` or `'C:/Users/<user>/Pictures'`
 
-## System.StandardPath.root
+## System.StandardPath.Root
 
 `0`
 
 The system root location like `'/'` or `'C:'`
 
-## System.StandardPath.temporary
+## System.StandardPath.Temporary
 
 `9`
 

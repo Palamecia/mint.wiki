@@ -29,9 +29,8 @@
 | `+`  | [finalizeConnexion](#NetworkTcpIpfinalizeConnexion) |  |
 | `-` `@`  | [g_lib](#NetworkTcpIpg_lib) |  |
 | `+`  | [getAddress](#NetworkTcpIpgetAddress) |  |
-| `+`  | [getDescriptor](#NetworkTcpIpgetDescriptor) |  |
-| `+`  | [getHandle](#NetworkTcpIpgetHandle) |  |
 | `+`  | [getPort](#NetworkTcpIpgetPort) |  |
+| `+`  | [getSocket](#NetworkTcpIpgetSocket) |  |
 | `+`  | [isNonBlocking](#NetworkTcpIpisNonBlocking) |  |
 | `+`  | [listen](#NetworkTcpIplisten) |  |
 | `+`  | [new](#NetworkTcpIpnew) |  |
@@ -39,8 +38,7 @@
 | `+`  | [read](#NetworkTcpIpread) |  |
 | `+`  | [setNonBlocking](#NetworkTcpIpsetNonBlocking) |  |
 | `-`  | [setSocket](#NetworkTcpIpsetSocket) |  |
-| `-`  | [socket_fd](#NetworkTcpIpsocket_fd) |  |
-| `-`  | [socket_handle](#NetworkTcpIpsocket_handle) |  |
+| `-`  | [socket](#NetworkTcpIpsocket) |  |
 | `+`  | [write](#NetworkTcpIpwrite) |  |
 
 
@@ -84,31 +82,25 @@
 
 ## Network.TcpIp.getAddress
 
-`def (self)`
-
-
-
-## Network.TcpIp.getDescriptor
-
-`def (self)`
-
-
-
-## Network.TcpIp.getHandle
-
-`def (self)`
+`def (const self)`
 
 
 
 ## Network.TcpIp.getPort
 
-`def (self)`
+`def (const self)`
+
+
+
+## Network.TcpIp.getSocket
+
+`def (const self)`
 
 
 
 ## Network.TcpIp.isNonBlocking
 
-`def (self)`
+`def (const self)`
 
 
 
@@ -148,13 +140,7 @@
 
 
 
-## Network.TcpIp.socket_fd
-
-`none`
-
-
-
-## Network.TcpIp.socket_handle
+## Network.TcpIp.socket
 
 `none`
 

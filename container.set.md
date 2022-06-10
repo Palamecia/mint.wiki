@@ -25,17 +25,17 @@ function.
 
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
-| `+`  | [clear](#Setclear) | Removes all the elements of the set.  |
-| `+`  | [each](#Seteach) | Apply the `func` function to each elements of the set.  |
-| `+`  | [in](#Setin) | Returns an `iterator` on each element of the set.  |
-| `+`  | [insert](#Setinsert) | Inserts `value` in the set. If `value` is already contained in the set, this ... |
-| `+`  | [isEmpty](#SetisEmpty) | Returns `true` if the set is empty; otherwise returns `false` .  |
-| `+`  | [new](#Setnew) | Creates a new instance of Set. If `values` is given, the set will be initiali... |
-| `+`  | [remove](#Setremove) | Removes `value` from the set. If `value` is not contained in the set, `false`... |
-| `-`  | [root](#Setroot) |  |
-| `+`  | [size](#Setsize) | Returns the number of elements in the set.  |
-| `+`  | [toArray](#SettoArray) | Converts the set to an `array` .  |
-| `+`  | [values](#Setvalues) | Returns an `array` containing each elements of the set.  |
+| `+` `const`  | [clear](#Setclear) | Removes all the elements of the set.  |
+| `+` `const`  | [each](#Seteach) | Apply the `func` function to each elements of the set.  |
+| `+` `const`  | [in](#Setin) | Returns an `iterator` on each element of the set.  |
+| `+` `const`  | [insert](#Setinsert) | Inserts `value` in the set. If `value` is already contained in the set, this ... |
+| `+` `const`  | [isEmpty](#SetisEmpty) | Returns `true` if the set is empty; otherwise returns `false` .  |
+| `+` `const`  | [new](#Setnew) | Creates a new instance of Set. If `values` is given, the set will be initiali... |
+| `+` `const`  | [remove](#Setremove) | Removes `value` from the set. If `value` is not contained in the set, `false`... |
+| `-`  | [root](#Setroot) | Root element node. |
+| `+` `const`  | [size](#Setsize) | Returns the number of elements in the set.  |
+| `+` `const`  | [toArray](#SettoArray) | Converts the set to an `array` .  |
+| `+` `const`  | [values](#Setvalues) | Returns an `array` containing each elements of the set.  |
 
 
 # Descriptions
@@ -50,7 +50,7 @@ Removes all the elements of the set.
 
 ## Set.each
 
-`def (self, func)`
+`def (const self, func)`
 
 
 Apply the `func` function to each elements of the set.
@@ -58,13 +58,13 @@ Apply the `func` function to each elements of the set.
 
 ## Set.in
 
-`def (self)`
+`def (const self)`
 
 
 Returns an `iterator` on each element of the set.
 
 
-`def (self, value)`
+`def (const self, const value)`
 
 
 Returns `true` if the set contains the `value` value; otherwise returns
@@ -82,7 +82,7 @@ this method has no effect.
 
 ## Set.isEmpty
 
-`def (self)`
+`def (const self)`
 
 
 Returns `true` if the set is empty; otherwise returns `false` .
@@ -90,7 +90,7 @@ Returns `true` if the set is empty; otherwise returns `false` .
 
 ## Set.new
 
-`def (self, values = (), comparator = hash_key_compare_operator)`
+`def (self, values = (), comparator = hashKeyCompareOperator)`
 
 
 Creates a new instance of [[Set|container.set#Set]]. If `values` is given, the set will be
@@ -114,11 +114,11 @@ If `value` is not contained in the set, `false` is returned; otherwise
 
 `null`
 
-
+Root element node.
 
 ## Set.size
 
-`def (self)`
+`def (const self)`
 
 
 Returns the number of elements in the set.
@@ -126,7 +126,7 @@ Returns the number of elements in the set.
 
 ## Set.toArray
 
-`def (self)`
+`def (const self)`
 
 
 Converts the set to an `array` .
@@ -134,7 +134,7 @@ Converts the set to an `array` .
 
 ## Set.values
 
-`def (self)`
+`def (const self)`
 
 
 Returns an `array` containing each elements of the set.

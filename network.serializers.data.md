@@ -39,7 +39,7 @@
 
 ## Network.DataSerializer.containsMessage
 
-`def (self)`
+`def (const self)`
 
 
 

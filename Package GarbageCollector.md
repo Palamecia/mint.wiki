@@ -2,7 +2,7 @@
 
 
 
-This package provides functions to manage the garbage collector.
+The `GarbageCollector` package provides functions to manage the garbage collector.
 
 
 # Functions

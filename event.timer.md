@@ -21,7 +21,7 @@ This enum describe the clock precision.
 
 | Constant | Value | Description |
 |----------|-------|-------------|
-| [monotonic](#EventTimerClockTypemonotonic) | `0` |  |
+| [Monotonic](#EventTimerClockTypeMonotonic) | `0` |  |
 
 
 # Classes
@@ -43,24 +43,24 @@ The timer's clock can be adjusted by using a value of the
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
 | `+` `enum` | [ClockType](#EventTimerClockType) | This enum describe the clock precision.  |
-| `+`  | [clear](#EventTimerclear) | Resets the timout event.  |
-| `+`  | [delete](#EventTimerdelete) | Cleans up the timer instance.  |
-| `-`  | [duration](#EventTimerduration) |  |
-| `-`  | [event_handle](#EventTimerevent_handle) |  |
-| `-` `@`  | [g_lib](#EventTimerg_lib) |  |
-| `+`  | [getHandle](#EventTimergetHandle) | Returns the handle used by Event.Watcher.  |
-| `+`  | [isRunning](#EventTimerisRunning) | Returns `true` if the timer is running; otherwise returns `false` .  |
-| `+`  | [new](#EventTimernew) | Creates a new timer. The created timer is not started. The `clock_type` can b... |
-| `+`  | [reset](#EventTimerreset) | Reset the internal event state  |
-| `+`  | [restart](#EventTimerrestart) | Restarts the timer with the same timeout duration than the previous call to s... |
-| `+`  | [start](#EventTimerstart) | Starts or restarts the timer with a timeout of duration `duration` millisecon... |
-| `+`  | [stop](#EventTimerstop) | Stops the timer.  |
-| `+`  | [wait](#EventTimerwait) | Waits until the timer timeout. If `timeout` is given, the wait stop after `t`... |
+| `+` `const`  | [clear](#EventTimerclear) | Resets the timout event.  |
+| `+` `const`  | [delete](#EventTimerdelete) | Cleans up the timer instance.  |
+| `-`  | [duration](#EventTimerduration) | Internal timer duration. |
+| `-`  | [event_handle](#EventTimerevent_handle) | Internal handle. |
+| `-` `@`  | [g_lib](#EventTimerg_lib) | Global library handle. |
+| `+` `const`  | [getHandle](#EventTimergetHandle) | Returns the handle used by Event.Watcher.  |
+| `+` `const`  | [isRunning](#EventTimerisRunning) | Returns `true` if the timer is running; otherwise returns `false` .  |
+| `+` `const`  | [new](#EventTimernew) | Creates a new timer. The created timer is not started. The `clock_type` can b... |
+| `+` `const`  | [reset](#EventTimerreset) | Reset the internal event state  |
+| `+` `const`  | [restart](#EventTimerrestart) | Restarts the timer with the same timeout duration than the previous call to s... |
+| `+` `const`  | [start](#EventTimerstart) | Starts or restarts the timer with a timeout of duration `duration` millisecon... |
+| `+` `const`  | [stop](#EventTimerstop) | Stops the timer.  |
+| `+` `const`  | [wait](#EventTimerwait) | Waits until the timer timeout. If `timeout` is given, the wait stop after `t`... |
 
 
 # Descriptions
 
-## Event.Timer.ClockType.monotonic
+## Event.Timer.ClockType.Monotonic
 
 `0`
 
@@ -86,23 +86,23 @@ Cleans up the timer instance.
 
 `none`
 
-
+Internal timer duration.
 
 ## Event.Timer.event_handle
 
 `none`
 
-
+Internal handle.
 
 ## Event.Timer.g_lib
 
 `lib ('libmint-event')`
 
-
+Global library handle.
 
 ## Event.Timer.getHandle
 
-`def (self)`
+`def (const self)`
 
 
 Returns the handle used by [[Event.Watcher|event.watcher#EventWatcher]].
@@ -110,7 +110,7 @@ Returns the handle used by [[Event.Watcher|event.watcher#EventWatcher]].
 
 ## Event.Timer.isRunning
 
-`def (self)`
+`def (const self)`
 
 
 Returns `true` if the timer is running; otherwise returns `false` .
@@ -118,7 +118,7 @@ Returns `true` if the timer is running; otherwise returns `false` .
 
 ## Event.Timer.new
 
-`def (self, clock_type = Timer.ClockType.monotonic)`
+`def (self, clock_type = Timer.ClockType.Monotonic)`
 
 
 Creates a new timer. The created timer is not started.

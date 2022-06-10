@@ -26,26 +26,26 @@ if match = RegexMatch(re.match(str)) {
 
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
-| `-` `class` | [Item](#RegexMatchItem) |  |
-| `+`  | [capturedText](#RegexMatchcapturedText) | Returns the captured text at position `index` . The text returned for positio... |
-| `+`  | [count](#RegexMatchcount) | Returns the number of captured texts including the whole match. Example : ``... |
-| `+`  | [length](#RegexMatchlength) | Returns the length of the captured text at position `index` in the original s... |
-| `-`  | [matches](#RegexMatchmatches) |  |
-| `+`  | [new](#RegexMatchnew) | Creates a new context for `match` . If `match` is an empty match, `none` is r... |
-| `+`  | [position](#RegexMatchposition) | Returns the position of the captured text at position `index` in the original... |
+| `-` `class` | [Item](#RegexMatchItem) | Internal match item structure. |
+| `+` `const`  | [capturedText](#RegexMatchcapturedText) | Returns the captured text at position `index` . The text returned for positio... |
+| `+` `const`  | [count](#RegexMatchcount) | Returns the number of captured texts including the whole match. Example : ``... |
+| `+` `const`  | [length](#RegexMatchlength) | Returns the length of the captured text at position `index` in the original s... |
+| `-`  | [matches](#RegexMatchmatches) | Internal match items. |
+| `+` `const`  | [new](#RegexMatchnew) | Creates a new context for `match` . If `match` is an empty match, `none` is r... |
+| `+` `const`  | [position](#RegexMatchposition) | Returns the position of the captured text at position `index` in the original... |
 
 ## RegexMatch.Item
 
-
+Internal match item structure.
 
 ### Members
 
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
-| `+`  | [length](#RegexMatchItemlength) |  |
-| `+`  | [matchString](#RegexMatchItemmatchString) |  |
-| `+`  | [new](#RegexMatchItemnew) |  |
-| `+`  | [position](#RegexMatchItemposition) |  |
+| `+`  | [length](#RegexMatchItemlength) | Match item's length. |
+| `+`  | [matchString](#RegexMatchItemmatchString) | Match item's sub-string. |
+| `+` `const`  | [new](#RegexMatchItemnew) | Creates a new match item with the givens `str` sub-string, `pos` position in ... |
+| `+`  | [position](#RegexMatchItemposition) | Match item's position. |
 
 
 # Descriptions
@@ -54,25 +54,28 @@ if match = RegexMatch(re.match(str)) {
 
 `0`
 
-
+Match item's length.
 
 ## RegexMatch.Item.matchString
 
 `''`
 
-
+Match item's sub-string.
 
 ## RegexMatch.Item.new
 
 `def (self, str, pos, len)`
 
 
+Creates a new match item with the givens `str` sub-string, `pos`
+position in text and `len` length.
+/
 
 ## RegexMatch.Item.position
 
 `0`
 
-
+Match item's position.
 
 ## RegexMatch.capturedText
 
@@ -147,7 +150,7 @@ if match = RegexMatch(re.match(str)) {
 
 `[]`
 
-
+Internal match items.
 
 ## RegexMatch.new
 

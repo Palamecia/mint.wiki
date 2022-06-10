@@ -44,7 +44,7 @@
 
 ## Network.ServerSerializer.containsMessage
 
-`def (self)`
+`def (const self)`
 
 
 

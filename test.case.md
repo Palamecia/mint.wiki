@@ -35,28 +35,29 @@ class MyTestCase : Test.Case {
 
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
-| `~`  | [discover](#TestCasediscover) | Initialize the set of test members to call and return the amount of tests fou... |
-| `+`  | [expectDefined](#TestCaseexpectDefined) | Test for defined `value` . If given value is not defined, the test fail. If ... |
-| `+`  | [expectEqual](#TestCaseexpectEqual) | Test for equality between `expected` and `result` . If given values are not e... |
-| `+`  | [expectIsNotSame](#TestCaseexpectIsNotSame) | Test for address inequality between `expected` and `result` . If given addres... |
-| `+`  | [expectIsSame](#TestCaseexpectIsSame) | Test for address equality between `expected` and `result` . If given address ... |
-| `+`  | [expectNotDefined](#TestCaseexpectNotDefined) | Test for undefined `value` . If given value is defined, the test fail. If `m`... |
-| `+`  | [expectNotEqual](#TestCaseexpectNotEqual) | Test for inequality between `expected` and `result` . If given values are equ... |
-| `-`  | [failed](#TestCasefailed) |  |
-| `-`  | [failuresCount](#TestCasefailuresCount) |  |
-| `-`  | [found](#TestCasefound) |  |
-| `-` `@`  | [g_lib](#TestCaseg_lib) |  |
-| `-`  | [getTestName](#TestCasegetTestName) |  |
-| `-`  | [printValue](#TestCaseprintValue) |  |
-| `~`  | [run](#TestCaserun) | Run test members. To initialize the set of test members to run, discover must... |
-| `~`  | [showSummary](#TestCaseshowSummary) | Print the summary of failed tests on standard output.  |
+| `~` `const`  | [discover](#TestCasediscover) | Initialize the set of test members to call and return the amount of tests fou... |
+| `+` `const`  | [expectDefined](#TestCaseexpectDefined) | Test for defined `value` . If given value is not defined, the test fail. If ... |
+| `+` `const`  | [expectEqual](#TestCaseexpectEqual) | Test for equality between `expected` and `result` . If given values are not e... |
+| `+` `const`  | [expectIsNotSame](#TestCaseexpectIsNotSame) | Test for address inequality between `expected` and `result` . If given addres... |
+| `+` `const`  | [expectIsSame](#TestCaseexpectIsSame) | Test for address equality between `expected` and `result` . If given address ... |
+| `+` `const`  | [expectNotDefined](#TestCaseexpectNotDefined) | Test for undefined `value` . If given value is defined, the test fail. If `m`... |
+| `+` `const`  | [expectNotEqual](#TestCaseexpectNotEqual) | Test for inequality between `expected` and `result` . If given values are equ... |
+| `-`  | [failed](#TestCasefailed) | Internal list of failed test methods. |
+| `-`  | [failuresCount](#TestCasefailuresCount) | Internal counter of test failures. |
+| `-`  | [found](#TestCasefound) | Internal list of found test methods. |
+| `-` `@`  | [g_lib](#TestCaseg_lib) | Global library handle. |
+| `-` `const`  | [getTestName](#TestCasegetTestName) | Extracts the name of the given `test` method.  |
+| `~` `const`  | [list](#TestCaselist) | Returns the list of test names found in this test case.  |
+| `-` `const`  | [printValue](#TestCaseprintValue) | Returns a printable string representation of `value` based on its type.  |
+| `~` `const`  | [run](#TestCaserun) | Run test members. To initialize the set of test members to run, discover must... |
+| `~` `const`  | [showSummary](#TestCaseshowSummary) | Print the summary of failed tests on standard output.  |
 
 
 # Descriptions
 
 ## Test.Case.discover
 
-`def (self)`
+`def (self, filter = /.*/)`
 
 
 Initialize the set of test members to call and return the amount of tests found.
@@ -64,7 +65,7 @@ Initialize the set of test members to call and return the amount of tests found.
 
 ## Test.Case.expectDefined
 
-`def (self, value, message = none)`
+`def (self, % value, message = none)`
 
 
 Test for defined `value` . If given value is not defined, the test fail.
@@ -73,7 +74,7 @@ If `message` is given, the message is printed on the standard output.
 
 ## Test.Case.expectEqual
 
-`def (self, expected, result, message = none)`
+`def (self, % expected, % result, message = none)`
 
 
 Test for equality between `expected` and `result` . If given values are not equal,
@@ -82,7 +83,7 @@ the test fail. If `message` is given, the message is printed on the standard out
 
 ## Test.Case.expectIsNotSame
 
-`def (self, expected, result, message = none)`
+`def (self, % expected, % result, message = none)`
 
 
 Test for address inequality between `expected` and `result` . If given address are
@@ -92,7 +93,7 @@ output.
 
 ## Test.Case.expectIsSame
 
-`def (self, expected, result, message = none)`
+`def (self, % expected, % result, message = none)`
 
 
 Test for address equality between `expected` and `result` . If given address are not
@@ -102,7 +103,7 @@ output.
 
 ## Test.Case.expectNotDefined
 
-`def (self, value, message = none)`
+`def (self, % value, message = none)`
 
 
 Test for undefined `value` . If given value is defined, the test fail.
@@ -111,7 +112,7 @@ If `message` is given, the message is printed on the standard output.
 
 ## Test.Case.expectNotEqual
 
-`def (self, expected, result, message = none)`
+`def (self, % expected, % result, message = none)`
 
 
 Test for inequality between `expected` and `result` . If given values are equal,
@@ -122,36 +123,48 @@ the test fail. If `message` is given, the message is printed on the standard out
 
 `[]`
 
-
+Internal list of failed test methods.
 
 ## Test.Case.failuresCount
 
 `0`
 
-
+Internal counter of test failures.
 
 ## Test.Case.found
 
 `[]`
 
-
+Internal list of found test methods.
 
 ## Test.Case.g_lib
 
 `lib ('libmint-test')`
 
-
+Global library handle.
 
 ## Test.Case.getTestName
 
-`def (self, test)`
+`def (const self, test)`
 
+
+Extracts the name of the given `test` method.
+
+
+## Test.Case.list
+
+`def (self, filter = /.*/)`
+
+
+Returns the list of test names found in this test case.
 
 
 ## Test.Case.printValue
 
 `def (self, value)`
 
+
+Returns a printable string representation of `value` based on its type.
 
 
 ## Test.Case.run

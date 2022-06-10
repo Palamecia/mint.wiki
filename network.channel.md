@@ -22,10 +22,9 @@
 | `+`  | [close](#NetworkChannelclose) |  |
 | `+`  | [connect](#NetworkChannelconnect) |  |
 | `-`  | [endpoint](#NetworkChannelendpoint) |  |
-| `+`  | [getDescriptor](#NetworkChannelgetDescriptor) |  |
 | `+`  | [getEndpoint](#NetworkChannelgetEndpoint) |  |
 | `+`  | [getEvents](#NetworkChannelgetEvents) |  |
-| `+`  | [getHandle](#NetworkChannelgetHandle) |  |
+| `+`  | [getSocket](#NetworkChannelgetSocket) |  |
 | `+`  | [getStatus](#NetworkChannelgetStatus) |  |
 | `+`  | [isNonBlocking](#NetworkChannelisNonBlocking) |  |
 | `+`  | [listen](#NetworkChannellisten) |  |
@@ -34,10 +33,12 @@
 | `+`  | [notifyConnexion](#NetworkChannelnotifyConnexion) |  |
 | `+`  | [notifyError](#NetworkChannelnotifyError) |  |
 | `+`  | [notifyReadable](#NetworkChannelnotifyReadable) |  |
+| `+`  | [notifyStatusChanged](#NetworkChannelnotifyStatusChanged) |  |
 | `+`  | [notifyWritable](#NetworkChannelnotifyWritable) |  |
 | `+`  | [onClose](#NetworkChannelonClose) |  |
 | `+`  | [onDataReceived](#NetworkChannelonDataReceived) |  |
 | `+`  | [onError](#NetworkChannelonError) |  |
+| `+`  | [onStatusChanged](#NetworkChannelonStatusChanged) |  |
 | `+`  | [read](#NetworkChannelread) |  |
 | `-`  | [reply](#NetworkChannelreply) |  |
 | `-`  | [request](#NetworkChannelrequest) |  |
@@ -69,7 +70,7 @@
 
 ## Network.Channel.DataQueue.isEmpty
 
-`def (self)`
+`def (const self)`
 
 
 
@@ -139,39 +140,33 @@
 
 
 
-## Network.Channel.getDescriptor
-
-`def (self)`
-
-
-
 ## Network.Channel.getEndpoint
 
-`def (self)`
+`def (const self)`
 
 
 
 ## Network.Channel.getEvents
 
-`def (self)`
+`def (const self)`
 
 
 
-## Network.Channel.getHandle
+## Network.Channel.getSocket
 
-`def (self)`
+`def (const self)`
 
 
 
 ## Network.Channel.getStatus
 
-`def (self)`
+`def (const self)`
 
 
 
 ## Network.Channel.isNonBlocking
 
-`def (self)`
+`def (const self)`
 
 
 
@@ -211,6 +206,12 @@
 
 
 
+## Network.Channel.notifyStatusChanged
+
+`def (self, % status)`
+
+
+
 ## Network.Channel.notifyWritable
 
 `def (self)`
@@ -230,6 +231,12 @@
 
 
 ## Network.Channel.onError
+
+`none`
+
+
+
+## Network.Channel.onStatusChanged
 
 `none`
 

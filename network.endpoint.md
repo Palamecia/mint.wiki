@@ -51,12 +51,12 @@
 | `+`  | [close](#NetworkEndPointclose) |  |
 | `+`  | [connect](#NetworkEndPointconnect) |  |
 | `+`  | [finalizeConnexion](#NetworkEndPointfinalizeConnexion) |  |
-| `+`  | [getDescriptor](#NetworkEndPointgetDescriptor) |  |
-| `+`  | [getHandle](#NetworkEndPointgetHandle) |  |
+| `+`  | [getSocket](#NetworkEndPointgetSocket) |  |
 | `+`  | [getStatus](#NetworkEndPointgetStatus) |  |
 | `+`  | [isNonBlocking](#NetworkEndPointisNonBlocking) |  |
 | `+`  | [listen](#NetworkEndPointlisten) |  |
 | `+`  | [new](#NetworkEndPointnew) |  |
+| `+`  | [onStatusChanged](#NetworkEndPointonStatusChanged) |  |
 | `+`  | [read](#NetworkEndPointread) |  |
 | `+`  | [setNonBlocking](#NetworkEndPointsetNonBlocking) |  |
 | `+`  | [setStatus](#NetworkEndPointsetStatus) |  |
@@ -150,27 +150,21 @@
 
 
 
-## Network.EndPoint.getDescriptor
+## Network.EndPoint.getSocket
 
-`def (self)`
-
-
-
-## Network.EndPoint.getHandle
-
-`def (self)`
+`def (const self)`
 
 
 
 ## Network.EndPoint.getStatus
 
-`def (self)`
+`def (const self)`
 
 
 
 ## Network.EndPoint.isNonBlocking
 
-`def (self)`
+`def (const self)`
 
 
 
@@ -183,6 +177,12 @@
 ## Network.EndPoint.new
 
 `def (self)`
+
+
+
+## Network.EndPoint.onStatusChanged
+
+`def (self, % status)`
 
 
 
@@ -200,7 +200,7 @@
 
 ## Network.EndPoint.setStatus
 
-`def (self, status)`
+`def (self, % status)`
 
 
 
