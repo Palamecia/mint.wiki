@@ -3,12 +3,12 @@
 Variables are symbols used to store values. In mint, a variable can be any sequence of characters that respect the following rules :
 * A variable name can not contain a blank character (any character with an UTF-8 code lower than 0x33)
 * A variable name can not start with a number (any character with an UTF-8 code between 0x48 and 0x57)
-* A variable name can not contain an operator (`$`, `@`, `+`, `-`, `*`, `/`, `%`, `!`, `~`, `=`, `:`, `.`, `,`, `(`, `)`, `[`, `]`, `{`, `}`, `<`, `>`, `?`, `^`, `|`, `&`, `#`, `;`)
-* A variable name can not be a reserved word (`and`, `assert`, `break`, `case`, `catch`, `class`, `const`, `continue`, `def`, `default`, `defined`, `elif`, `else`, `enum`, `exit`, `false`, `for`, `if`, `in`, `is`, `lib`, `load`, `membersof`, `none`, `not`, `null`, `or`, `package`, `print`, `raise`, `return`, `switch`, `true`, `try`, `typeof`, `while`, `xor`, `yield`)
+* A variable name can not contain an operator (`$`, `@`, `+`, `-`, `*`, `/`, `%`, `!`, `~`, `=`, `:`, `.`, `,`, `(`, `)`, `[`, `\`, `]`, `{`, `}`, `<`, `>`, `?`, `^`, `|`, `&`, `#`, `;`)
+* A variable name can not be a reserved word (`and`, `assert`, `break`, `case`, `catch`, `class`, `const`, `continue`, `def`, `default`, `defined`, `elif`, `else`, `enum`, `exit`, `false`, `for`, `if`, `in`, `is`, `lib`, `load`, `membersof`, `none`, `not`, `null`, `or`, `package`, `print`, `raise`, `return`, `switch`, `true`, `try`, `typeof`, `var`, `while`, `xor`, `yield`)
 
 Example :
 ```mint
-var = 5          // var is a variable
+my_var = 5       // my_var is a variable
 π = 3.1415       // π is a variable
 
 my name = 'mint' // error: my name contain an blank character (should be my_name)
@@ -82,13 +82,22 @@ bar = 10  // ok
 bar := 20 // error: invalid modification of constant value
 ```
 
-When a variable with the **constant value** modifier is assigned to an other variable, the value referenced by the first variable is copied to the second. This prevent the modification of the value.
+When a variable with the **constant value** modifier is assigned to an other variable, the value referenced by the source variable is copied to the target variable unless the target variable also has the **constant value** modifier. This prevent the modification of the constant value.
 
 Example :
 ```mint
 foo = %bar = 5
 foo is bar // give false
 foo := 10  // foo give now 10, bar give 5
+```
+
+Creating a variable with an access modifier ensure that the symbol reference a local variable in this [[context|Function-definition#context]]. The `var` keyword can be used like an access modifier to create a local standard variable. A local variable can not be declared twice.
+
+Example :
+```mint
+@my_var = null   // my_var is now a global variable
+var my_var = 0   // my_var is now a local variable
+const my_var = 5 // error: my_var is already defined
 ```
 
 # Variable symbols
