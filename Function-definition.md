@@ -71,6 +71,13 @@ def (a, b) {} + def (a, b, c) {}  // create a function with two associated block
 def (a) {} + def (a, ...) {}      // create a function with two associated blocks
 ```
 
+A [[symbol names|Variables]] can use an [[access modifier|Variables#access-modifiers]] to change the attributes of the parameter variable (except for the global reference modifier). This allow to prevent the copie of a constant value when passed to a constant parameter.
+
+Example :
+```mint
+def (a, %b) {} // the b parameter can take a constant value without copy
+```
+
 A [[symbol names|Variables]] can be followed by the `=` operator to add a default value to the parameter. This allow to call the function without initializing this parameter. For function call, this is like creating a new block of script where the variable is initialized inside the block.
 
 Example :
