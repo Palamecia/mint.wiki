@@ -21,7 +21,7 @@ $ mint --exec "print { 'Hello world !\n' }"
 
 # Syntax
 
-A mint script is a sequence of instructions separated with the line feed character. A mint script can also contains blocks delimited by braces (started with `{` and finished with `}`).
+A mint script is a sequence of instructions separated with the line feed character. A `\` character can be added before a line feed character to continue the sequence of instructions to the next line. A mint script can also contains blocks delimited by braces (started with `{` and finished with `}`).
 
 Mint use UTF-8 as character encoding, therefore a mint script can only contain ASCII or UTF-8 characters.
 
