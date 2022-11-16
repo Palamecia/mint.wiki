@@ -3,7 +3,7 @@
 `load test.suite`
 
 
-This module provides the [[Test.Suite|test.suite#TestSuite]] class which schedule tests.
+This module provides the [Test.Suite](test.suite#TestSuite) class which schedule tests.
 
 
 # Packages
@@ -15,7 +15,7 @@ This module provides the [[Test.Suite|test.suite#TestSuite]] class which schedul
 ## Test.Suite
 
 
-This singleton schedule tests implemented in classes derived from [[Test.Case|test.case#TestCase]].
+This singleton schedule tests implemented in classes derived from [Test.Case](test.case#TestCase).
 
 
 ### Members
@@ -49,7 +49,7 @@ Global instance.
 `def ()`
 
 
-Return the global [[Test.Suite|test.suite#TestSuite]] instance.
+Return the global [Test.Suite](test.suite#TestSuite) instance.
 
 
 ## Test.Suite.list
@@ -71,14 +71,14 @@ Internal constructor.
 `def (self)`
 
 
-Run attached [[Test.Case|test.case#TestCase]]s.
+Run attached [Test.Case](test.case#TestCase)s.
 
 
 `def (self, args)`
 
 
 Loads each modules with a name that match `/test-.*\.mn/` in the
-module's directory and run attached [[Test.Case|test.case#TestCase]]s.
+module's directory and run attached [Test.Case](test.case#TestCase)s.
 
 The `args` must be an iterator with the same format than the `va_args`
 variable from the main module. Extra options can be passed through

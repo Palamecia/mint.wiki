@@ -7,5 +7,5 @@ The `GarbageCollector` package provides functions to manage the garbage collecto
 
 # Functions
 
-* [[GarbageCollector.collect|mint.garbagecollector#GarbageCollectorcollect]]
+* [GarbageCollector.collect](mint.garbagecollector#GarbageCollectorcollect)
 

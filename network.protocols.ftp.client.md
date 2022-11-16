@@ -17,7 +17,7 @@
 
 ### Inherits
 
-* [[Protocol]]
+* [Protocol](Protocol)
 
 ### Members
 

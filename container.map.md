@@ -3,7 +3,7 @@
 `load container.map`
 
 
-This module provides the [[Map|container.map#Map]] class which store objects and provides fast
+This module provides the [Map](container.map#Map) class which store objects and provides fast
 lookup of the value associated with a key.
 
 
@@ -12,10 +12,10 @@ lookup of the value associated with a key.
 ## Map
 
 
-This class create a dictionary based on [[RedBlackTree|container.redblacktree#RedBlackTree]] which stores a liste
+This class create a dictionary based on [RedBlackTree](container.redblacktree#RedBlackTree) which stores a liste
 of values mapped to a key value.
 
-When iterating over a [[Map|container.map#Map]], the elements are always sorted by key. A
+When iterating over a [Map](container.map#Map), the elements are always sorted by key. A
 `comparator` function must be provided to the class instances to be used to
 sort keys. The values used as key in the instances must provide the operator
 used by the function.
@@ -170,7 +170,7 @@ Node mapped value.
 
 Returns the value associated to the specified `key` in the dictionary.
 
-If `key` is not contained in the dictionary, an instance of [[InvalidKey|exception.container#InvalidKey]]
+If `key` is not contained in the dictionary, an instance of [InvalidKey](exception.container#InvalidKey)
 is raised.
 
 
@@ -299,7 +299,7 @@ Returns an `array` containing each keys of the dictionary.
 `def (self, values = {}, comparator = hashKeyCompareOperator)`
 
 
-Creates a new instance of [[Map|container.map#Map]]. If `values` is given, the dictionary
+Creates a new instance of [Map](container.map#Map). If `values` is given, the dictionary
 will be initialized with the given values. The `comparator` function can
 be overloaded to change the key sorting behaviour of the dictionary. By
 default, the same behaviour than the `hash` is used.

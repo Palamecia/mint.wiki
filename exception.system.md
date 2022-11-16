@@ -4,7 +4,7 @@
 
 
 This module provides classes to store exception contexts raised by the
-[[system]] module.
+[system](system) module.
 
 
 # Enums
@@ -151,7 +151,7 @@ This class provides the context of an exception raised by the system.
 
 ### Inherits
 
-* [[Exception|exception.exception#Exception]]
+* [Exception](exception.exception#Exception)
 
 ### Members
 
@@ -951,14 +951,14 @@ Creates a new context initialized to the last encountred error.
 
 
 Creates a new context. The `errno` parameter must be an instance of
-[[SystemError.Errno|exception.system#SystemErrorErrno]] describing the error.
+[SystemError.Errno](exception.system#SystemErrorErrno) describing the error.
 
 
 `def (self, errno, object)`
 
 
 Creates a new context. The `errno` parameter must be an instance of
-[[SystemError.Errno|exception.system#SystemErrorErrno]] describing the error. The `object` parameter is the
+[SystemError.Errno](exception.system#SystemErrorErrno) describing the error. The `object` parameter is the
 object that raised the error.
 
 

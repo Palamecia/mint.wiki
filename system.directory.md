@@ -3,7 +3,7 @@
 `load system.directory`
 
 
-This module provides the [[System.Directory|system.directory#SystemDirectory]] class which allow interactions
+This module provides the [System.Directory](system.directory#SystemDirectory) class which allow interactions
 with the filesystem for one specific directory or for navigation over the
 filesystem.
 
@@ -75,14 +75,14 @@ to the underling operating system.
 
 `Directory`
 
-Shortcut alias for [[System.Directory|system.directory#SystemDirectory]].
+Shortcut alias for [System.Directory](system.directory#SystemDirectory).
 
 ## System.Directory./
 
 `def (self, path)`
 
 
-Returns an instance of [[System.Directory|system.directory#SystemDirectory]] that point to the
+Returns an instance of [System.Directory](system.directory#SystemDirectory) that point to the
 sub-directory identified by `path` .
 
 
@@ -110,7 +110,7 @@ Returns the directory path as an absolute path.
 
 Changes directory to `dir_name` .
 
-An instance of [[SystemError|exception.system#SystemError]] is raised on error.
+An instance of [SystemError](exception.system#SystemError) is raised on error.
 
 
 ## System.Directory.cdUp
@@ -121,7 +121,7 @@ An instance of [[SystemError|exception.system#SystemError]] is raised on error.
 Changes directory by moving one directory up from the current
 directory.
 
-An instance of [[SystemError|exception.system#SystemError]] is raised on error.
+An instance of [SystemError](exception.system#SystemError) is raised on error.
 
 
 ## System.Directory.contains
@@ -170,7 +170,7 @@ Global library handle.
 
 
 Returns the file identified by `file_name` under the directory as an
-instance of [[System.File|system.file#SystemFile]].
+instance of [System.File](system.file#SystemFile).
 
 
 ## System.Directory.getName
@@ -243,7 +243,7 @@ Returns an iterator on each file and directory name contained in this
 directory. If `filter` is given and is a valid regex, the returned
 iterator is pre-filtered to provide only name that match the pattern.
 
-The results of this method can be used with the [[System.Directory.getFile|system.directory#SystemDirectorygetFile]]
+The results of this method can be used with the [System.Directory.getFile](system.directory#SystemDirectorygetFile)
 method to get extra informations.
 
 Example:
@@ -277,7 +277,7 @@ absolute nothing happens.
 
 Creates a sub-directory called `path` with default permissions.
 
-An instance of [[SystemError|exception.system#SystemError]] is raised on error.
+An instance of [SystemError](exception.system#SystemError) is raised on error.
 
 
 ## System.Directory.mkpath
@@ -288,7 +288,7 @@ An instance of [[SystemError|exception.system#SystemError]] is raised on error.
 Creates the directory path `path` under this directory. The function
 will create all parent directories necessary to create the directory.
 
-An instance of [[SystemError|exception.system#SystemError]] is raised on error.
+An instance of [SystemError](exception.system#SystemError) is raised on error.
 
 
 ## System.Directory.new
@@ -299,7 +299,7 @@ An instance of [[SystemError|exception.system#SystemError]] is raised on error.
 Creates a new instance pointing to the directory specified by the
 given `path` .
 
-If `path` is already an instance of [[System.Directory|system.directory#SystemDirectory]], this instance
+If `path` is already an instance of [System.Directory](system.directory#SystemDirectory), this instance
 is returned.
 
 If `path` provides a `toDirectory` method, this method is used to
@@ -330,7 +330,7 @@ relative to the directory.
 Removes the file or directory `file_name` . If `file_name` identify
 a directory, all its content is removbed recusively.
 
-An instance of [[SystemError|exception.system#SystemError]] is raised on error.
+An instance of [SystemError](exception.system#SystemError) is raised on error.
 
 
 ## System.Directory.rename
@@ -340,7 +340,7 @@ An instance of [[SystemError|exception.system#SystemError]] is raised on error.
 
 Renames a file or directory from `old_file_name` to `new_file_name` .
 
-An instance of [[SystemError|exception.system#SystemError]] is raised on error.
+An instance of [SystemError](exception.system#SystemError) is raised on error.
 
 
 ## System.Directory.rmdir
@@ -351,7 +351,7 @@ An instance of [[SystemError|exception.system#SystemError]] is raised on error.
 Removes the directory specified by `path` . The directory must be empty
 to succeed.
 
-An instance of [[SystemError|exception.system#SystemError]] is raised on error.
+An instance of [SystemError](exception.system#SystemError) is raised on error.
 
 
 ## System.Directory.rmpath
@@ -361,9 +361,9 @@ An instance of [[SystemError|exception.system#SystemError]] is raised on error.
 
 Removes the directory path `path` . The function will remove all parent
 directories in `path` , provided that they are empty. This is the opposite
-of [[System.Directory.mkpath|system.directory#SystemDirectorymkpath]].
+of [System.Directory.mkpath](system.directory#SystemDirectorymkpath).
 
-An instance of [[SystemError|exception.system#SystemError]] is raised on error.
+An instance of [SystemError](exception.system#SystemError) is raised on error.
 
 
 ## System.Directory.root
@@ -393,6 +393,6 @@ Pattern used to search for a separator in a path.
 
 Sets the application's current working directory to `path` .
 
-An instance of [[SystemError|exception.system#SystemError]] is raised on error.
+An instance of [SystemError](exception.system#SystemError) is raised on error.
 
 

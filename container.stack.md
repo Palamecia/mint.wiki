@@ -3,7 +3,7 @@
 `load container.stack`
 
 
-This module provides the [[Stack|container.stack#Stack]] class which store objects and retrives them
+This module provides the [Stack](container.stack#Stack) class which store objects and retrives them
 with the first in last out logic.
 
 
@@ -12,7 +12,7 @@ with the first in last out logic.
 ## Stack
 
 
-This class create a stack based on a [[LinkedList|container.linkedlist#LinkedList]] which stores a set of
+This class create a stack based on a [LinkedList](container.linkedlist#LinkedList) which stores a set of
 values.
 
 A stack is a last in, first out (LIFO) structure. Elements are added to the
@@ -48,7 +48,7 @@ Returns `true` if the stack is empty; otherwise returns `false` .
 `def (self)`
 
 
-Creates a new instance of [[Stack|container.stack#Stack]]. The created stack is empty.
+Creates a new instance of [Stack](container.stack#Stack). The created stack is empty.
 
 
 ## Stack.pop

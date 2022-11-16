@@ -3,8 +3,8 @@
 `load event.watcher`
 
 
-This module provides the [[Event.Watcher|event.watcher#EventWatcher]] class which is the main class of the
-[[Event|event#Event]] package.
+This module provides the [Event.Watcher](event.watcher#EventWatcher) class which is the main class of the
+[Event](event#Event) package.
 
 
 # Packages
@@ -16,10 +16,10 @@ This module provides the [[Event.Watcher|event.watcher#EventWatcher]] class whic
 ## Event.Watcher
 
 
-This class is the main class of the [[Event|event#Event]] package. It provides
+This class is the main class of the [Event](event#Event) package. It provides
 mechanismes to schedule multiple events.
 
-An instance of [[Event.Watcher|event.watcher#EventWatcher]] schedule a set of events. Severals
+An instance of [Event.Watcher](event.watcher#EventWatcher) schedule a set of events. Severals
 instances of the class can be created to manage distinct sets.
 
 The scheduled event objects must provide a `getHandle` method that return

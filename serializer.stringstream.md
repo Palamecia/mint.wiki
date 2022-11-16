@@ -3,7 +3,7 @@
 `load serializer.stringstream`
 
 
-This module provides the [[StringStream|serializer.stringstream#StringStream]] class which allow to use a string
+This module provides the [StringStream](serializer.stringstream#StringStream) class which allow to use a string
 object as a stream.
 
 
@@ -53,7 +53,7 @@ stream.
 
 Reads a word from the stream and stores it in `data` , then returns a
 reference to the stream. Words are separated by whitespace (i.e., all
-characters for which [[isSpace|mint.string#isSpace]] returns `true` ).
+characters for which [isSpace](mint.string#isSpace) returns `true` ).
 
 Leading whitespace are skipped.
 
@@ -136,7 +136,7 @@ identified by `delim` .
 
 Returns the next word of the string and move the read index to the
 next element. Words are separated by whitespace (i.e., all characters
-for which [[isSpace|mint.string#isSpace]] returns `true` ).
+for which [isSpace](mint.string#isSpace) returns `true` ).
 
 Leading whitespace are skipped.
 

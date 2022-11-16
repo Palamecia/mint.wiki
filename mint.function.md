@@ -18,13 +18,15 @@ This class provides a context to call a function or a method indirectly.
 
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
-| `+` `const`  | [()](#Callback-1) | Calls the callback with the given parameters and returns the callback's retur... |
+| `+` `const`  | [!=](#Callback-1) | Returns `true` if `other` is not equal to this callback; otherwise returns ``... |
+| `+` `const`  | [()](#Callback-2) | Calls the callback with the given parameters and returns the callback's retur... |
+| `+` `const`  | [==](#Callback-3) | Returns `true` if `other` is equal to this callback; otherwise returns `fals`... |
 | `-` `%`  | [func](#Callbackfunc) | Internal function. |
 | `-` `@`  | [g_lib](#Callbackg_lib) | Global library handle. |
 | `+` `const`  | [getFunction](#CallbackgetFunction) | Returns the callback's function or method.  |
 | `+` `const`  | [getObject](#CallbackgetObject) | Returns the callback's object or `none` if the callback is not a callback on ... |
 | `-`  | [memberInfos](#CallbackmemberInfos) | Internal member informations. |
-| `+` `const`  | [new](#Callbacknew) | Creates a new callback on the `func` function.  |
+| `+` `const`  | [new](#Callbacknew) | Creates a new callback on the `func` function. The `func` parameter can also ... |
 | `-`  | [object](#Callbackobject) | Internal object. |
 | `+` `const`  | [toString](#CallbacktoString) | Returns the callback's function or method name or a placeholder.  |
 
@@ -43,12 +45,24 @@ method. Each connected callback will then be called on a call to the
 |-----------|--------|-------------|
 | `+` `const`  | [()](#Signal-1) | Calls each callbacks connected to the signal. Parameters provided to this ope... |
 | `+` `const`  | [connect](#Signalconnect) | Connects the signal to the given `func` function. The `func` function can eit... |
-| `+` `const`  | [disconnect](#Signaldisconnect) | Disconnects the signal and the given `func` function. The function will no mo... |
+| `+` `const`  | [disconnect](#Signaldisconnect) | Disconnects the signal and the given `object` function or object. If `object`... |
 | `+` `const`  | [new](#Signalnew) | Creates a new signal.  |
 | `-`  | [slots](#Signalslots) | Internal connected slots list. |
 
 
 # Descriptions
+
+## Callback.!=
+
+`def (const self, const other)`
+
+
+Returns `true` if `other` is not equal to this callback; otherwise
+returns `false` .
+
+Two callbacks are considered equal if they calls the same function or
+the same method on the same object.
+
 
 ## Callback.()
 
@@ -57,6 +71,18 @@ method. Each connected callback will then be called on a call to the
 
 Calls the callback with the given parameters and returns the callback's
 return value.
+
+
+## Callback.==
+
+`def (const self, const other)`
+
+
+Returns `true` if `other` is equal to this callback; otherwise returns
+`false` .
+
+Two callbacks are considered equal if they calls the same function or
+the same method on the same object.
 
 
 ## Callback.func
@@ -101,6 +127,16 @@ Internal member informations.
 
 Creates a new callback on the `func` function.
 
+The `func` parameter can also be:
+* an instance of [Callback](mint.function#Callback), in this case the object is returned as the
+new instance.
+* an object providing a `toCallback` methode, in this case the result of
+this method call is used as the new instance.
+* an object providing a `toFunction` methode, in this case the result of
+this method call is used to retrieve the function.
+
+In other cases, `none` is returned.
+
 
 `def (self, object, % member)`
 
@@ -140,7 +176,7 @@ this operator are also provided to the callbacks.
 
 
 Connects the signal to the given `func` function. The `func` function can
-either be a `function` or an instane of [[Callback|mint.function#Callback]].
+either be a `function` or an instane of [Callback](mint.function#Callback).
 
 Returns `true` if the function was correctly connected to the signal;
 otherwise returs `false` .
@@ -149,7 +185,7 @@ otherwise returs `false` .
 `def (self, object, % member)`
 
 
-Connects the signal to an instance of [[Callback|mint.function#Callback]] using the `object`
+Connects the signal to an instance of [Callback](mint.function#Callback) using the `object`
 instance and the `member` method.
 
 Returns `true` if the callback was correctly connected to the signal;
@@ -158,13 +194,16 @@ otherwise returs `false` .
 
 ## Signal.disconnect
 
-`def (self, object)`
+`def (self, % object)`
 
 
-Disconnects the signal and the given `func` function. The function
-will no more be called by the signal.
+Disconnects the signal and the given `object` function or object. If
+`object` is not a function, each connected callback that call a method
+on this object is disconnected.
 
-Returns `true` if the function was correctly disconnected from the
+The functions will no more be called by the signal.
+
+Returns `true` if the functions were correctly disconnected from the
 signal; otherwise returs `false` .
 
 

@@ -52,7 +52,7 @@ started, the thread will continue until the end of the function.
 `def ()`
 
 
-Returns an instance of [[System.Thread|system.thread#SystemThread]] for the current thread.
+Returns an instance of [System.Thread](system.thread#SystemThread) for the current thread.
 
 
 ## System.Thread.delete

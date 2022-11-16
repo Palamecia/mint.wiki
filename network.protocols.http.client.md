@@ -28,7 +28,7 @@
 | `+`  | [getDefaultTarget](#NetworkHttpClientgetDefaultTarget) |  |
 | `+`  | [getEvents](#NetworkHttpClientgetEvents) |  |
 | `+`  | [getSocket](#NetworkHttpClientgetSocket) |  |
-| `+`  | [getStatus](#NetworkHttpClientgetStatus) |  |
+| `+`  | [getState](#NetworkHttpClientgetState) |  |
 | `+`  | [isNonBlocking](#NetworkHttpClientisNonBlocking) |  |
 | `-`  | [methode](#NetworkHttpClientmethode) |  |
 | `+`  | [new](#NetworkHttpClientnew) |  |
@@ -40,7 +40,8 @@
 | `+`  | [onClose](#NetworkHttpClientonClose) |  |
 | `+`  | [onError](#NetworkHttpClientonError) |  |
 | `+`  | [onMessage](#NetworkHttpClientonMessage) |  |
-| `+`  | [onStatusChange](#NetworkHttpClientonStatusChange) |  |
+| `+`  | [onOpen](#NetworkHttpClientonOpen) |  |
+| `+`  | [onState](#NetworkHttpClientonState) |  |
 | `+`  | [read](#NetworkHttpClientread) |  |
 | `+`  | [setDefaultAttribute](#NetworkHttpClientsetDefaultAttribute) |  |
 | `+`  | [setDefaultMethode](#NetworkHttpClientsetDefaultMethode) |  |
@@ -108,7 +109,7 @@
 
 
 
-## Network.Http.Client.getStatus
+## Network.Http.Client.getState
 
 `def (const self)`
 
@@ -180,9 +181,15 @@
 
 
 
-## Network.Http.Client.onStatusChange
+## Network.Http.Client.onOpen
 
-`def (self, channel, % status)`
+`def (self, channel)`
+
+
+
+## Network.Http.Client.onState
+
+`def (self, channel, % state)`
 
 
 

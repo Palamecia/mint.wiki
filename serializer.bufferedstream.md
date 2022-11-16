@@ -3,7 +3,7 @@
 `load serializer.bufferedstream`
 
 
-This module provides the [[BufferedStream|serializer.bufferedstream#BufferedStream]] class which add reading conveniant
+This module provides the [BufferedStream](serializer.bufferedstream#BufferedStream) class which add reading conveniant
 methods to an object which only provides `read` and `write` .
 
 
@@ -60,7 +60,7 @@ is UTF-8) before it is written to the stream.
 
 Reads a word from the stream and stores it in `data` , then returns a
 reference to the stream. Words are separated by whitespace (i.e., all
-characters for which [[isSpace|mint.string#isSpace]] returns `true` ).
+characters for which [isSpace](mint.string#isSpace) returns `true` ).
 
 Leading whitespace are skipped.
 
@@ -87,7 +87,7 @@ Reads more data from the underling object and add it to the buffer. Returns
 
 If the stream uses a codec initialiszed with [setCodec](#BufferedStreamsetCodec), the object
 must provide a `readDataStream` or `readUInt8` to read data unless it is
-already an instance of [[DataStream|serializer.datastream#DataStream]].
+already an instance of [DataStream](serializer.datastream#DataStream).
 
 If no codec is provided to the stream, the object must provide a `read`
 or `readString` method.
@@ -184,7 +184,7 @@ identified by `delim` .
 
 
 Reads a word from the stream, and returns it as a string. Words are
-separated by whitespace (i.e., all characters for which [[isSpace|mint.string#isSpace]]
+separated by whitespace (i.e., all characters for which [isSpace](mint.string#isSpace)
 returns `true` ).
 
 Leading whitespace are skipped.
@@ -209,7 +209,7 @@ to the pbject; otherwise the codec is managed by this class.
 
 
 Writes the content of `data` to the stream. The content of data is
-converted to string using the codec set by [[BufferedStream.setCodec|serializer.bufferedstream#BufferedStreamsetCodec]] or
+converted to string using the codec set by [BufferedStream.setCodec](serializer.bufferedstream#BufferedStreamsetCodec) or
 to an UTF-8 string by default.
 
 The `write` method of the underling object is used to write the data.

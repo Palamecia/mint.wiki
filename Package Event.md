@@ -3,7 +3,7 @@
 
 
 The `Event` package provides classes to send and schedule events. The core class
-of this package is [[Event.Watcher|event.watcher#EventWatcher]] which schedule events. Most of the classes
+of this package is [Event.Watcher](event.watcher#EventWatcher) which schedule events. Most of the classes
 of this package can be activated to trigger the watcher.
 
 Example :
@@ -32,9 +32,9 @@ performe inter-thread communication.
 
 # Classes
 
-* [[Event.Event|event.event#EventEvent]]
-* [[Event.File|event.file#EventFile]]
-* [[Event.Pipe|event.pipe#EventPipe]]
-* [[Event.Timer|event.timer#EventTimer]]
-* [[Event.Watcher|event.watcher#EventWatcher]]
+* [Event.Event](event.event#EventEvent)
+* [Event.File](event.file#EventFile)
+* [Event.Pipe](event.pipe#EventPipe)
+* [Event.Timer](event.timer#EventTimer)
+* [Event.Watcher](event.watcher#EventWatcher)
 

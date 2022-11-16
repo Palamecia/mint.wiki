@@ -3,7 +3,7 @@
 `load system.file`
 
 
-This module provides the [[System.File|system.file#SystemFile]] class which allow interactions with the
+This module provides the [System.File](system.file#SystemFile) class which allow interactions with the
 filesystem for one specific file.
 
 
@@ -16,7 +16,7 @@ filesystem for one specific file.
 ## System.File.Permission
 
 
-This enum is used by the [[System.File.permission|system.file#SystemFilepermission]] function to report the
+This enum is used by the [System.File.permission](system.file#SystemFilepermission) function to report the
 permissions and ownership of a file. The values may be OR-ed together to
 test multiple permissions and ownership values.
 
@@ -127,10 +127,10 @@ It also provides an interface to read or write data from/to the file.
 
 
 Writes the string `data` to the stream, and returns a reference to the
-[[System.File|system.file#SystemFile]]. The string is first encoded using the assigned codec
+[System.File](system.file#SystemFile). The string is first encoded using the assigned codec
 (the default is UTF-8) before it is written to the stream.
 
-An instance of [[SystemError|exception.system#SystemError]] is raised on error.
+An instance of [SystemError](exception.system#SystemError) is raised on error.
 
 
 ## System.File.>>
@@ -140,11 +140,11 @@ An instance of [[SystemError|exception.system#SystemError]] is raised on error.
 
 Reads a word from the stream and stores it in `data` , then returns a
 reference to the stream. Words are separated by whitespace (i.e., all
-characters for which [[isSpace|mint.string#isSpace]] returns `true` ).
+characters for which [isSpace](mint.string#isSpace) returns `true` ).
 
 Leading whitespace are skipped.
 
-An instance of [[SystemError|exception.system#SystemError]] is raised on error.
+An instance of [SystemError](exception.system#SystemError) is raised on error.
 
 
 ## System.File.Permission.ExecGroup
@@ -234,7 +234,7 @@ Returns an absolute path including the file name.
 
 Returns `true` if the end of the file has been reached; otherwise returns `false` .
 
-An instance of [[SystemError|exception.system#SystemError]] is raised on error.
+An instance of [SystemError](exception.system#SystemError) is raised on error.
 
 
 ## System.File.baseName
@@ -260,7 +260,7 @@ Returns the date when the file was created / born.
 
 Flushes buffered modifications and closes the file.
 
-An instance of [[SystemError|exception.system#SystemError]] is raised on error.
+An instance of [SystemError](exception.system#SystemError) is raised on error.
 
 
 ## System.File.codec
@@ -295,7 +295,7 @@ after a `.` (dot) character after the base name.
 Creates a copy named `target` of the the file currently specified by
 this object.
 
-An instance of [[SystemError|exception.system#SystemError]] is raised on error.
+An instance of [SystemError](exception.system#SystemError) is raised on error.
 
 
 ## System.File.d_ptr
@@ -327,7 +327,7 @@ Returns `true` if the file exists; otherwise returns `false` .
 
 Flushes any buffered data to the file.
 
-An instance of [[SystemError|exception.system#SystemError]] is raised on error.
+An instance of [SystemError](exception.system#SystemError) is raised on error.
 
 
 ## System.File.g_lib
@@ -359,7 +359,7 @@ file is not oppened.
 `def (const self)`
 
 
-Returns the path of the object's parent directory as a [[System.Directory|system.directory#SystemDirectory]]
+Returns the path of the object's parent directory as a [System.Directory](system.directory#SystemDirectory)
 object.
 
 
@@ -538,7 +538,7 @@ Returns the date when the file was last read (accessed).
 Creates a link named `target` that points to the file currently specified
 by this object.
 
-An instance of [[SystemError|exception.system#SystemError]] is raised on error.
+An instance of [SystemError](exception.system#SystemError) is raised on error.
 
 
 ## System.File.makeAbsolute
@@ -576,7 +576,7 @@ The `mode` parameter can be one of the following strings :
 
 The `'b'` character can be added at the second position of any string to open the file in binary mode.
 
-An instance of [[SystemError|exception.system#SystemError]] is raised on error.
+An instance of [SystemError](exception.system#SystemError) is raised on error.
 
 
 ## System.File.path
@@ -591,7 +591,7 @@ Internal file path.
 
 
 Tests for file permissions. The permissions argument can be several
-flags of type [[System.File.Permission|system.file#SystemFilePermission]] OR-ed together to check for
+flags of type [System.File.Permission](system.file#SystemFilePermission) OR-ed together to check for
 permission combinations.
 
 
@@ -602,7 +602,7 @@ permission combinations.
 
 Reads all remaining data from the file, and returns it as a string.
 
-An instance of [[SystemError|exception.system#SystemError]] is raised on error.
+An instance of [SystemError](exception.system#SystemError) is raised on error.
 
 
 ## System.File.readChar
@@ -614,7 +614,7 @@ Reads the next character from the file, and returns it as a string.
 Data is read until a valid character is read or if the end of file
 is detected.
 
-An instance of [[SystemError|exception.system#SystemError]] is raised on error.
+An instance of [SystemError](exception.system#SystemError) is raised on error.
 
 
 ## System.File.readDataStream
@@ -623,12 +623,12 @@ An instance of [[SystemError|exception.system#SystemError]] is raised on error.
 
 
 Reads all remaining data from the file, and returns it as a
-[[DataStream|serializer.datastream#DataStream]].
+[DataStream](serializer.datastream#DataStream).
 
 > Note: The purpose of this methode is to read raw data,
-to read text use [[System.File.read|system.file#SystemFileread]].
+to read text use [System.File.read](system.file#SystemFileread).
 
-An instance of [[SystemError|exception.system#SystemError]] is raised on error.
+An instance of [SystemError](exception.system#SystemError) is raised on error.
 
 
 ## System.File.readLine
@@ -640,7 +640,7 @@ Reads the next line from the file, and returns it as a string.
 Data is read until a `'\n'` character is read or if the end of
 file is detected.
 
-An instance of [[SystemError|exception.system#SystemError]] is raised on error.
+An instance of [SystemError](exception.system#SystemError) is raised on error.
 
 
 ## System.File.readLines
@@ -650,7 +650,7 @@ An instance of [[SystemError|exception.system#SystemError]] is raised on error.
 
 Returns an iterator on each remaining lines of the file.
 
-An instance of [[SystemError|exception.system#SystemError]] is raised on error.
+An instance of [SystemError](exception.system#SystemError) is raised on error.
 
 
 ## System.File.readUInt8
@@ -658,9 +658,9 @@ An instance of [[SystemError|exception.system#SystemError]] is raised on error.
 `def (self)`
 
 
-Reads the next byte from the file, and returns it as a [[uint8|mint.inttypes#uint8]].
+Reads the next byte from the file, and returns it as a [uint8](mint.inttypes#uint8).
 
-An instance of [[SystemError|exception.system#SystemError]] is raised on error.
+An instance of [SystemError](exception.system#SystemError) is raised on error.
 
 
 ## System.File.readWord
@@ -669,12 +669,12 @@ An instance of [[SystemError|exception.system#SystemError]] is raised on error.
 
 
 Reads a word from the file, and returns it as a string. Words are
-separated by whitespace (i.e., all characters for which [[isSpace|mint.string#isSpace]]
+separated by whitespace (i.e., all characters for which [isSpace](mint.string#isSpace)
 returns `true` ).
 
 Leading whitespace are skipped.
 
-An instance of [[SystemError|exception.system#SystemError]] is raised on error.
+An instance of [SystemError](exception.system#SystemError) is raised on error.
 
 
 ## System.File.remove
@@ -684,7 +684,7 @@ An instance of [[SystemError|exception.system#SystemError]] is raised on error.
 
 Removes the file currently specified by this object.
 
-An instance of [[SystemError|exception.system#SystemError]] is raised on error.
+An instance of [SystemError](exception.system#SystemError) is raised on error.
 
 
 ## System.File.rename
@@ -694,7 +694,7 @@ An instance of [[SystemError|exception.system#SystemError]] is raised on error.
 
 Renames the file currently specified by this object to `name` .
 
-An instance of [[SystemError|exception.system#SystemError]] is raised on error.
+An instance of [SystemError](exception.system#SystemError) is raised on error.
 
 
 ## System.File.seek
@@ -710,7 +710,7 @@ relatively from the begin of the file.
 If `pos` is in the range `-1..-self.size()` , the position is moved
 relatively from the end of the file.
 
-An instance of [[SystemError|exception.system#SystemError]] is raised on error.
+An instance of [SystemError](exception.system#SystemError) is raised on error.
 
 
 ## System.File.setCodec
@@ -757,7 +757,7 @@ points to, or the object's path if it is not a symbolic link.
 
 Returns the position that data is written to or read from.
 
-An instance of [[SystemError|exception.system#SystemError]] is raised on error.
+An instance of [SystemError](exception.system#SystemError) is raised on error.
 
 
 ## System.File.write
@@ -767,10 +767,10 @@ An instance of [[SystemError|exception.system#SystemError]] is raised on error.
 
 Writes the content of `data` to the file. Returns the number of bytes
 that were actually written. The content of data is converted to string
-using the codec set by [[System.File.setCodec|system.file#SystemFilesetCodec]] or to an UTF-8 string by
+using the codec set by [System.File.setCodec](system.file#SystemFilesetCodec) or to an UTF-8 string by
 default.
 
-An instance of [[SystemError|exception.system#SystemError]] is raised on error.
+An instance of [SystemError](exception.system#SystemError) is raised on error.
 
 
 ## System.open
@@ -778,7 +778,7 @@ An instance of [[SystemError|exception.system#SystemError]] is raised on error.
 `def (path, mode = 'r')`
 
 
-Creates a new [[System.File|system.file#SystemFile]] to represent the file with the specified `path` .
+Creates a new [System.File](system.file#SystemFile) to represent the file with the specified `path` .
 The file is then opened with the given `mode` . Returns the file on success;
 otherwise returns `null` .
 

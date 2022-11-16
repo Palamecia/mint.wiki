@@ -3,7 +3,7 @@
 `load system.timezone`
 
 
-This module provides the [[System.TimeZone|system.timezone#SystemTimeZone]] class which provides access to the
+This module provides the [System.TimeZone](system.timezone#SystemTimeZone) class which provides access to the
 time zones informations.
 
 
@@ -96,7 +96,7 @@ Returns the time zone ID for the time zone.
 Returns `true` if daylight-saving was in effect at the given date and
 time; otherwise returns `false` . The date and time given by `milliseconds`
 must be expressed in milliseconds elapsed since 1970-01-01T00:00:00.000Z
-or be an instance of [[System.Date|system.date#SystemDate]].
+or be an instance of [System.Date](system.date#SystemDate).
 
 
 ## System.TimeZone.isDaylightTimeFromSeconds
@@ -107,7 +107,7 @@ or be an instance of [[System.Date|system.date#SystemDate]].
 Returns `true` if daylight-saving was in effect at the given date and
 time; otherwise returns `false` . The date and time given by `seconds`
 must be expressed in seconds elapsed since 1970-01-01T00:00:00Z or be an
-instance of [[System.Date|system.date#SystemDate]].
+instance of [System.Date](system.date#SystemDate).
 
 
 ## System.TimeZone.list
@@ -149,7 +149,7 @@ Internal time zone name.
 Creates a new object for the time zone specified by `timezone` . The `timezone`
 value can be any time zone identifier supported by the system, a IANA time zone
 ID or an offset from UTC like "-05:30". The `timezone` value can also be an
-instance of [[System.TimeZone|system.timezone#SystemTimeZone]].
+instance of [System.TimeZone](system.timezone#SystemTimeZone).
 
 
 ## System.TimeZone.secondsSinceEpoch
@@ -175,7 +175,7 @@ date and time in this timezone.
 
 Sets the system's current time zone to `timezone` .
 
-An instance of [[SystemError|exception.system#SystemError]] is raised on error.
+An instance of [SystemError](exception.system#SystemError) is raised on error.
 
 
 ## System.TimeZone.timeFromMilliseconds
@@ -186,7 +186,7 @@ An instance of [[SystemError|exception.system#SystemError]] is raised on error.
 Returns an iterator containing the year, month, day, hours, minutes, seconds
 and milliseconds in this timezone for the given date and time. The date and
 time given by `milliseconds` must be expressed in milliseconds elapsed since
-1970-01-01T00:00:00.000Z or be an instance of [[System.Date|system.date#SystemDate]].
+1970-01-01T00:00:00.000Z or be an instance of [System.Date](system.date#SystemDate).
 
 
 ## System.TimeZone.timeFromSeconds
@@ -197,7 +197,7 @@ time given by `milliseconds` must be expressed in milliseconds elapsed since
 Returns an iterator containing the year, month, day, hours, minutes, seconds
 and milliseconds in this timezone for the given date and time. The date and
 time given by `seconds` must be expressed in seconds elapsed since
-1970-01-01T00:00:00Z or be an instance of [[System.Date|system.date#SystemDate]].
+1970-01-01T00:00:00Z or be an instance of [System.Date](system.date#SystemDate).
 
 
 ## System.TimeZone.weekDayFromMilliseconds
@@ -207,9 +207,9 @@ time given by `seconds` must be expressed in seconds elapsed since
 
 Returns the weekday in this timezone for the given date and time. The
 date and time given by `milliseconds` must be expressed in milliseconds
-elapsed since 1970-01-01T00:00:00.000Z or be an instance of [[System.Date|system.date#SystemDate]].
+elapsed since 1970-01-01T00:00:00.000Z or be an instance of [System.Date](system.date#SystemDate).
 
-The [[System.WeekDay|system.locale#SystemWeekDay]] enum can be used to check returned values.
+The [System.WeekDay](system.locale#SystemWeekDay) enum can be used to check returned values.
 
 
 ## System.TimeZone.weekDayFromSeconds
@@ -219,9 +219,9 @@ The [[System.WeekDay|system.locale#SystemWeekDay]] enum can be used to check ret
 
 Returns the weekday in this timezone for the given date and time. The
 date and time given by `seconds` must be expressed in seconds elapsed
-since 1970-01-01T00:00:00Z or be an instance of [[System.Date|system.date#SystemDate]].
+since 1970-01-01T00:00:00Z or be an instance of [System.Date](system.date#SystemDate).
 
-The [[System.WeekDay|system.locale#SystemWeekDay]] enum can be used to check returned values.
+The [System.WeekDay](system.locale#SystemWeekDay) enum can be used to check returned values.
 
 
 ## System.TimeZone.yearDayFromMilliseconds
@@ -231,7 +231,7 @@ The [[System.WeekDay|system.locale#SystemWeekDay]] enum can be used to check ret
 
 Returns the day in the year in this timezone for the given date and time.
 The date and time given by `milliseconds` must be expressed in milliseconds
-elapsed since 1970-01-01T00:00:00.000Z or be an instance of [[System.Date|system.date#SystemDate]].
+elapsed since 1970-01-01T00:00:00.000Z or be an instance of [System.Date](system.date#SystemDate).
 
 
 ## System.TimeZone.yearDayFromSeconds
@@ -241,7 +241,7 @@ elapsed since 1970-01-01T00:00:00.000Z or be an instance of [[System.Date|system
 
 Returns the day in the year in this timezone for the given date and time.
 The date and time given by `seconds` must be expressed in seconds elapsed
-since 1970-01-01T00:00:00Z or be an instance of [[System.Date|system.date#SystemDate]].
+since 1970-01-01T00:00:00Z or be an instance of [System.Date](system.date#SystemDate).
 
 
 ## System.TimeZone.zoneinfo

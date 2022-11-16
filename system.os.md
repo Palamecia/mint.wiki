@@ -105,7 +105,7 @@ Returns the operating system current name.
 `def (const self)`
 
 
-Returns the operating system type as a value of [[System.OSType|system.os#SystemOSType]].
+Returns the operating system type as a value of [System.OSType](system.os#SystemOSType).
 
 
 ## System.OperatingSystem.getVersion
@@ -129,7 +129,7 @@ Internal constructor.
 
 Sets the value of the environment variable `name` to `value` .
 
-An instance of [[SystemError|exception.system#SystemError]] is raised on error.
+An instance of [SystemError](exception.system#SystemError) is raised on error.
 
 
 ## System.OperatingSystem.unsetEnvironment
@@ -139,6 +139,6 @@ An instance of [[SystemError|exception.system#SystemError]] is raised on error.
 
 Removes the value of the environment variable `name` .
 
-An instance of [[SystemError|exception.system#SystemError]] is raised on error.
+An instance of [SystemError](exception.system#SystemError) is raised on error.
 
 

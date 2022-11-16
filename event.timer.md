@@ -3,7 +3,7 @@
 `load event.timer`
 
 
-This module provides the [[Event.Timer|event.timer#EventTimer]] class which provides a waitable timer
+This module provides the [Event.Timer](event.timer#EventTimer) class which provides a waitable timer
 implementation.
 
 
@@ -33,7 +33,7 @@ This class provides a waitable timer implementation that trigger an event
 when the timer timeout.
 
 The timer's clock can be adjusted by using a value of the
-[[Event.Timer.ClockType|event.timer#EventTimerClockType]] enum.
+[Event.Timer.ClockType](event.timer#EventTimerClockType) enum.
 
 > This type is not copyable
 
@@ -105,7 +105,7 @@ Global library handle.
 `def (const self)`
 
 
-Returns the handle used by [[Event.Watcher|event.watcher#EventWatcher]].
+Returns the handle used by [Event.Watcher](event.watcher#EventWatcher).
 
 
 ## Event.Timer.isRunning
@@ -123,7 +123,7 @@ Returns `true` if the timer is running; otherwise returns `false` .
 
 Creates a new timer. The created timer is not started.
 
-The `clock_type` can be a value of [[Event.Timer.ClockType|event.timer#EventTimerClockType]] that
+The `clock_type` can be a value of [Event.Timer.ClockType](event.timer#EventTimerClockType) that
 describe the timer's clock precision.
 
 If no timer can be created, `none` is returned.

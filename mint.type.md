@@ -198,7 +198,7 @@ Returns an array containing the base classes of `type` .
 `array`
 
 
-Fallback to [[array|mint.type#array]] function when calling `toArray` on an object without
+Fallback to [array](mint.type#array) function when calling `toArray` on an object without
 the method.
 
 
@@ -207,7 +207,7 @@ the method.
 `boolean`
 
 
-Fallback to [[boolean|mint.type#boolean]] function when calling `toBoolean` on an object without
+Fallback to [boolean](mint.type#boolean) function when calling `toBoolean` on an object without
 the method.
 
 
@@ -216,7 +216,7 @@ the method.
 `hash`
 
 
-Fallback to [[hash|mint.type#hash]] function when calling `toHash` on an object without
+Fallback to [hash](mint.type#hash) function when calling `toHash` on an object without
 the method.
 
 
@@ -225,7 +225,7 @@ the method.
 `number`
 
 
-Fallback to [[number|mint.type#number]] function when calling `toNumber` on an object without
+Fallback to [number](mint.type#number) function when calling `toNumber` on an object without
 the method.
 
 
@@ -234,7 +234,7 @@ the method.
 `regex`
 
 
-Fallback to [[regex|mint.type#regex]] function when calling `toRegex` on an object without
+Fallback to [regex](mint.type#regex) function when calling `toRegex` on an object without
 the method.
 
 
@@ -243,7 +243,7 @@ the method.
 `string`
 
 
-Fallback to [[string|mint.type#string]] function when calling `toString` on an object without
+Fallback to [string](mint.type#string) function when calling `toString` on an object without
 the method.
 
 

@@ -83,7 +83,7 @@ Internal commande.
 `def ()`
 
 
-Returns an instance of [[System.Process|system.process#SystemProcess]] managing the current process.
+Returns an instance of [System.Process](system.process#SystemProcess) managing the current process.
 
 
 ## System.Process.delete
@@ -114,7 +114,7 @@ can be configured using the [setEnvironment](#SystemProcesssetEnvironment) and
 [setWorkingDirectory](#SystemProcesssetWorkingDirectory) functions. The parameters passed to this
 method are used as command line arguments for the started process.
 
-An instance of [[SystemError|exception.system#SystemError]] is raised on error.
+An instance of [SystemError](exception.system#SystemError) is raised on error.
 
 
 ## System.Process.exitCode
@@ -202,7 +202,7 @@ no PID (i.e. is not running).
 
 
 Returns the working directory assigned to the managed process as an
-instance of [[System.Directory|system.directory#SystemDirectory]].
+instance of [System.Directory](system.directory#SystemDirectory).
 
 
 ## System.Process.handle
@@ -231,7 +231,7 @@ Kills the managed process, causing it to exit immediately. Returns
 `true` if the request was successfully sent to the process; otherwise
 returns `false` . The process must be running.
 
-An instance of [[SystemError|exception.system#SystemError]] is raised on error.
+An instance of [SystemError](exception.system#SystemError) is raised on error.
 
 
 ## System.Process.list
@@ -241,7 +241,7 @@ An instance of [[SystemError|exception.system#SystemError]] is raised on error.
 
 Returns an iterator on each running process PID as a number. The
 returned values can be used as the parameter to create an instance
-of [[System.Process|system.process#SystemProcess]] to manage the associated process.
+of [System.Process](system.process#SystemProcess) to manage the associated process.
 
 
 ## System.Process.new
@@ -251,7 +251,7 @@ of [[System.Process|system.process#SystemProcess]] to manage the associated proc
 
 Creates a new object managing the process identified by `ident` .
 
-If the `ident` parameter is an instance of [[System.Process|system.process#SystemProcess]], the given
+If the `ident` parameter is an instance of [System.Process](system.process#SystemProcess), the given
 value is returned by the function as the new instance.
 
 If the `ident` parameter is a number, this value is used as a process
@@ -322,7 +322,7 @@ has finished. The started process can be configured using the
 parameters passed to this method are used as command line arguments
 for the started process.
 
-An instance of [[SystemError|exception.system#SystemError]] is raised on error.
+An instance of [SystemError](exception.system#SystemError) is raised on error.
 
 
 ## System.Process.treminate
@@ -336,7 +336,7 @@ prompt the user for any unsaved files, etc). Returns `true` if the
 request was successfully sent to the process; otherwise returns
 `false` . The process must be running.
 
-An instance of [[SystemError|exception.system#SystemError]] is raised on error.
+An instance of [SystemError](exception.system#SystemError) is raised on error.
 
 
 ## System.Process.wait

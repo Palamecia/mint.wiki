@@ -3,7 +3,7 @@
 `load container.redblacktree`
 
 
-This module provides the [[RedBlackTree|container.redblacktree#RedBlackTree]] class which is a low level class to
+This module provides the [RedBlackTree](container.redblacktree#RedBlackTree) class which is a low level class to
 store and search ordered elements.
 
 
@@ -28,7 +28,7 @@ balanced during insertions and deletions.
 
 
 This class create a self-balancing binary search tree. Each node stores a
-[[RedBlackTree.Color|container.redblacktree#RedBlackTreeColor]], used to ensure that the tree remains approximately
+[RedBlackTree.Color](container.redblacktree#RedBlackTreeColor), used to ensure that the tree remains approximately
 balanced during insertions and deletions.
 
 Each node of the tree store a key value. A `comparator` function must be
@@ -474,7 +474,7 @@ Returns `true` if the tree is empty; otherwise returns `false` .
 `def (self, comparator = hashKeyCompareOperator)`
 
 
-Creates a new instance of [[RedBlackTree|container.redblacktree#RedBlackTree]]. The `comparator` function can
+Creates a new instance of [RedBlackTree](container.redblacktree#RedBlackTree). The `comparator` function can
 be overloaded to change the key sorting behaviour of the tree. By
 default, the same behaviour than the `hash` keys is used.
 

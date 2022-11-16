@@ -3,7 +3,7 @@
 `load serializer.yamlstream`
 
 
-This module provides the [[YamlStream|serializer.yamlstream#YamlStream]] class which allow to read and write YAML
+This module provides the [YamlStream](serializer.yamlstream#YamlStream) class which allow to read and write YAML
 documents.
 
 
@@ -175,7 +175,7 @@ This class class provides a way to read and write YAML documents.
 
 ### Inherits
 
-* [[DocumentStream|serializer.documentstream#DocumentStream]]
+* [DocumentStream](serializer.documentstream#DocumentStream)
 
 ### Members
 
@@ -256,7 +256,7 @@ This class provides the context of an invalid tag exception.
 
 ### Inherits
 
-* [[Exception|exception.exception#Exception]]
+* [Exception](exception.exception#Exception)
 
 ### Members
 
@@ -296,7 +296,7 @@ Internal document.
 
 
 Creates a new alias node. The `document` parameter must be the instance
-of [[YamlDocument|serializer.yamlstream#YamlDocument]] that contains the anchor. The `anchor` parameter must
+of [YamlDocument](serializer.yamlstream#YamlDocument) that contains the anchor. The `anchor` parameter must
 be the anchor used by the alias.
 
 
@@ -329,7 +329,7 @@ Internal content text.
 
 Creates a new comment for the content described by `content` .
 
-If the `content` parameter is an instance of [[YamlComment|serializer.yamlstream#YamlComment]], this instance
+If the `content` parameter is an instance of [YamlComment](serializer.yamlstream#YamlComment), this instance
 is returned; otherwise `content` is cast to string to get the text of the
 comment.
 
@@ -628,8 +628,8 @@ Returns `true` if `other` is the same node than `self` ; otherwise returns
 
 
 Returns the content of the scalar as an instance of string, number,
-boolean, [[System.Date|system.date#SystemDate]] or `null` corresponding to the YAML value. If an
-instance of [[YamlTag|serializer.yamlstream#YamlTag]] is associated to the node, this instance is used
+boolean, [System.Date](system.date#SystemDate) or `null` corresponding to the YAML value. If an
+instance of [YamlTag](serializer.yamlstream#YamlTag) is associated to the node, this instance is used
 to convert the value to the expected type.
 
 
@@ -638,7 +638,7 @@ to convert the value to the expected type.
 `def (const self)`
 
 
-Returns the [[YamlTag|serializer.yamlstream#YamlTag]] of the node.
+Returns the [YamlTag](serializer.yamlstream#YamlTag) of the node.
 
 
 ## YamlScalar.new
@@ -653,7 +653,7 @@ Creates a new empty scalar node.
 
 
 Creates a new scalar node for the value given by `value` . If `tag` is a
-valid [[YamlTag|serializer.yamlstream#YamlTag]] instance, this tag is used to convert the value to the
+valid [YamlTag](serializer.yamlstream#YamlTag) instance, this tag is used to convert the value to the
 expected type.
 
 
@@ -662,7 +662,7 @@ expected type.
 `def (const self, tag)`
 
 
-Sets the [[YamlTag|serializer.yamlstream#YamlTag]] of the node.
+Sets the [YamlTag](serializer.yamlstream#YamlTag) of the node.
 
 
 ## YamlScalar.tag
@@ -928,10 +928,10 @@ not match the `/\s/` regex.
 `def (self)`
 
 
-Returns an instance of [[YamlDocument|serializer.yamlstream#YamlDocument]] corresponding to the next YAML
+Returns an instance of [YamlDocument](serializer.yamlstream#YamlDocument) corresponding to the next YAML
 document in the stream or `none` if no more document is available.
 
-An instance of [[DocumentStream.InvalidDocument|serializer.documentstream#DocumentStreamInvalidDocument]] is raised on error.
+An instance of [DocumentStream.InvalidDocument](serializer.documentstream#DocumentStreamInvalidDocument) is raised on error.
 
 
 ## YamlStream.Parser.parseBlockString
@@ -941,7 +941,7 @@ An instance of [[DocumentStream.InvalidDocument|serializer.documentstream#Docume
 
 Reads the content of a YAML block string.
 
-An instance of [[DocumentStream.InvalidDocument|serializer.documentstream#DocumentStreamInvalidDocument]] is raised on error.
+An instance of [DocumentStream.InvalidDocument](serializer.documentstream#DocumentStreamInvalidDocument) is raised on error.
 
 
 ## YamlStream.Parser.parseDocument
@@ -949,11 +949,11 @@ An instance of [[DocumentStream.InvalidDocument|serializer.documentstream#Docume
 `def (self, token)`
 
 
-Reads the content of a document. Returns an instance of [[YamlDocument|serializer.yamlstream#YamlDocument]]
+Reads the content of a document. Returns an instance of [YamlDocument](serializer.yamlstream#YamlDocument)
 corresponding to the YAML document or `none` if no document is
 available.
 
-An instance of [[DocumentStream.InvalidDocument|serializer.documentstream#DocumentStreamInvalidDocument]] is raised on error.
+An instance of [DocumentStream.InvalidDocument](serializer.documentstream#DocumentStreamInvalidDocument) is raised on error.
 
 
 ## YamlStream.Parser.parseDoubleQuotedString
@@ -963,7 +963,7 @@ An instance of [[DocumentStream.InvalidDocument|serializer.documentstream#Docume
 
 Reads the content of a YAML double quoted string.
 
-An instance of [[DocumentStream.InvalidDocument|serializer.documentstream#DocumentStreamInvalidDocument]] is raised on error.
+An instance of [DocumentStream.InvalidDocument](serializer.documentstream#DocumentStreamInvalidDocument) is raised on error.
 
 
 ## YamlStream.Parser.parseInlineMapping
@@ -973,7 +973,7 @@ An instance of [[DocumentStream.InvalidDocument|serializer.documentstream#Docume
 
 Reads the content of a YAML inline mapping.
 
-An instance of [[DocumentStream.InvalidDocument|serializer.documentstream#DocumentStreamInvalidDocument]] is raised on error.
+An instance of [DocumentStream.InvalidDocument](serializer.documentstream#DocumentStreamInvalidDocument) is raised on error.
 
 
 ## YamlStream.Parser.parseInlineSequence
@@ -983,7 +983,7 @@ An instance of [[DocumentStream.InvalidDocument|serializer.documentstream#Docume
 
 Reads the content of a YAML inline sequence.
 
-An instance of [[DocumentStream.InvalidDocument|serializer.documentstream#DocumentStreamInvalidDocument]] is raised on error.
+An instance of [DocumentStream.InvalidDocument](serializer.documentstream#DocumentStreamInvalidDocument) is raised on error.
 
 
 ## YamlStream.Parser.parseMapping
@@ -993,7 +993,7 @@ An instance of [[DocumentStream.InvalidDocument|serializer.documentstream#Docume
 
 Reads the content of a YAML mapping.
 
-An instance of [[DocumentStream.InvalidDocument|serializer.documentstream#DocumentStreamInvalidDocument]] is raised on error.
+An instance of [DocumentStream.InvalidDocument](serializer.documentstream#DocumentStreamInvalidDocument) is raised on error.
 
 
 ## YamlStream.Parser.parseMergedMapping
@@ -1003,7 +1003,7 @@ An instance of [[DocumentStream.InvalidDocument|serializer.documentstream#Docume
 
 Reads the content of a YAML merged mapping.
 
-An instance of [[DocumentStream.InvalidDocument|serializer.documentstream#DocumentStreamInvalidDocument]] is raised on error.
+An instance of [DocumentStream.InvalidDocument](serializer.documentstream#DocumentStreamInvalidDocument) is raised on error.
 
 
 ## YamlStream.Parser.parseNewLine
@@ -1013,7 +1013,7 @@ An instance of [[DocumentStream.InvalidDocument|serializer.documentstream#Docume
 
 Reads the content of a new line.
 
-An instance of [[DocumentStream.InvalidDocument|serializer.documentstream#DocumentStreamInvalidDocument]] is raised on error.
+An instance of [DocumentStream.InvalidDocument](serializer.documentstream#DocumentStreamInvalidDocument) is raised on error.
 
 
 ## YamlStream.Parser.parseNode
@@ -1023,7 +1023,7 @@ An instance of [[DocumentStream.InvalidDocument|serializer.documentstream#Docume
 
 Reads the content of a YAML node.
 
-An instance of [[DocumentStream.InvalidDocument|serializer.documentstream#DocumentStreamInvalidDocument]] is raised on error.
+An instance of [DocumentStream.InvalidDocument](serializer.documentstream#DocumentStreamInvalidDocument) is raised on error.
 
 
 ## YamlStream.Parser.parseSequence
@@ -1033,7 +1033,7 @@ An instance of [[DocumentStream.InvalidDocument|serializer.documentstream#Docume
 
 Reads the content of a YAML sequence.
 
-An instance of [[DocumentStream.InvalidDocument|serializer.documentstream#DocumentStreamInvalidDocument]] is raised on error.
+An instance of [DocumentStream.InvalidDocument](serializer.documentstream#DocumentStreamInvalidDocument) is raised on error.
 
 
 ## YamlStream.Parser.parseSingleQuotedString
@@ -1043,7 +1043,7 @@ An instance of [[DocumentStream.InvalidDocument|serializer.documentstream#Docume
 
 Reads the content of a YAML single quoted string.
 
-An instance of [[DocumentStream.InvalidDocument|serializer.documentstream#DocumentStreamInvalidDocument]] is raised on error.
+An instance of [DocumentStream.InvalidDocument](serializer.documentstream#DocumentStreamInvalidDocument) is raised on error.
 
 
 ## YamlStream.Parser.parseStream
@@ -1051,12 +1051,12 @@ An instance of [[DocumentStream.InvalidDocument|serializer.documentstream#Docume
 `def (self)`
 
 
-Begins the parsin of the stream. Returns an instance of [[YamlDirective|serializer.yamlstream#YamlDirective]]
-corresponding to the next directive or an instance of [[YamlDocument|serializer.yamlstream#YamlDocument]]
+Begins the parsin of the stream. Returns an instance of [YamlDirective](serializer.yamlstream#YamlDirective)
+corresponding to the next directive or an instance of [YamlDocument](serializer.yamlstream#YamlDocument)
 corresponding to the next YAML document in the stream or `none` if no
 more document is available.
 
-An instance of [[DocumentStream.InvalidDocument|serializer.documentstream#DocumentStreamInvalidDocument]] is raised on error.
+An instance of [DocumentStream.InvalidDocument](serializer.documentstream#DocumentStreamInvalidDocument) is raised on error.
 
 
 ## YamlStream.Parser.parseUnquotedString
@@ -1066,7 +1066,7 @@ An instance of [[DocumentStream.InvalidDocument|serializer.documentstream#Docume
 
 Reads the content of a YAML unquoted string.
 
-An instance of [[DocumentStream.InvalidDocument|serializer.documentstream#DocumentStreamInvalidDocument]] is raised on error.
+An instance of [DocumentStream.InvalidDocument](serializer.documentstream#DocumentStreamInvalidDocument) is raised on error.
 
 
 ## YamlStream.Parser.readUntil
@@ -1090,7 +1090,7 @@ Internal stream object.
 `def (self, identifier, tag = none)`
 
 
-Converts an identifier to an instance of [[YamlScalar|serializer.yamlstream#YamlScalar]].
+Converts an identifier to an instance of [YamlScalar](serializer.yamlstream#YamlScalar).
 
 
 ## YamlStream.read
@@ -1099,8 +1099,8 @@ Converts an identifier to an instance of [[YamlScalar|serializer.yamlstream#Yaml
 
 
 Reads the content of the stream and return it as an instance of
-[[YamlDocument|serializer.yamlstream#YamlDocument]]. If the content of the stream is not a valid YAML, an
-instance of [[DocumentStream.InvalidDocument|serializer.documentstream#DocumentStreamInvalidDocument]] is raised.
+[YamlDocument](serializer.yamlstream#YamlDocument). If the content of the stream is not a valid YAML, an
+instance of [DocumentStream.InvalidDocument](serializer.documentstream#DocumentStreamInvalidDocument) is raised.
 
 
 ## YamlStream.write
@@ -1148,7 +1148,7 @@ Internal tag.
 
 Returns the data of the value identified `identifier` converted using
 the described type. If the described type is not a valid YAML type, an
-instance of [[YamlTag.InvalidTag|serializer.yamlstream#YamlTagInvalidTag]] is raised.
+instance of [YamlTag.InvalidTag](serializer.yamlstream#YamlTagInvalidTag) is raised.
 
 
 ## YamlTag.g_converters
@@ -1178,7 +1178,7 @@ Internal type name.
 
 Creates a new tag property for the type described by `type` .
 
-If the `type` parameter is an instance of [[YamlTag|serializer.yamlstream#YamlTag]], this instance is
+If the `type` parameter is an instance of [YamlTag](serializer.yamlstream#YamlTag), this instance is
 returned; otherwise `type` is cast to string to get the type name.
 
 

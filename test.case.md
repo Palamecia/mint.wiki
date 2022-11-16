@@ -3,7 +3,7 @@
 `load test.case`
 
 
-This module provides the [[Test.Case|test.case#TestCase]] class which is a base class to implement test cases.
+This module provides the [Test.Case](test.case#TestCase) class which is a base class to implement test cases.
 
 
 # Packages
@@ -15,8 +15,8 @@ This module provides the [[Test.Case|test.case#TestCase]] class which is a base 
 ## Test.Case
 
 
-[[Test.Case|test.case#TestCase]] provide a base class to implement test cases. Any member of a class
-derived from [[Test.Case|test.case#TestCase]] that starts with `'test'` is automatically added to the
+[Test.Case](test.case#TestCase) provide a base class to implement test cases. Any member of a class
+derived from [Test.Case](test.case#TestCase) that starts with `'test'` is automatically added to the
 test case. This class also provide methods to test values such as [expectEqual](#TestCaseexpectEqual).
 
 Example :
@@ -173,7 +173,7 @@ Returns a printable string representation of `value` based on its type.
 
 
 Run test members. To initialize the set of test members to run, [discover](#TestCasediscover) must be
-called first. This member should be called using [[Test.Suite.run|test.suite#TestSuiterun]].
+called first. This member should be called using [Test.Suite.run](test.suite#TestSuiterun).
 
 
 ## Test.Case.showSummary

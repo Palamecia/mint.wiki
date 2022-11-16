@@ -3,7 +3,7 @@
 `load serializer.jsonstream`
 
 
-This module provides the [[DataStream|serializer.datastream#DataStream]] class which allow to read and write JSON
+This module provides the [DataStream](serializer.datastream#DataStream) class which allow to read and write JSON
 documents.
 
 
@@ -17,7 +17,7 @@ This class class provides a way to read and write JSON documents.
 
 ### Inherits
 
-* [[DocumentStream|serializer.documentstream#DocumentStream]]
+* [DocumentStream](serializer.documentstream#DocumentStream)
 
 ### Members
 
@@ -143,7 +143,7 @@ not match the `/\s/` regex.
 Returns an instance of hash or array corresponding to the next JSON
 element in the stream.
 
-An instance of [[DocumentStream.InvalidDocument|serializer.documentstream#DocumentStreamInvalidDocument]] is raised on error.
+An instance of [DocumentStream.InvalidDocument](serializer.documentstream#DocumentStreamInvalidDocument) is raised on error.
 
 
 ## JsonStream.Parser.parseNextArray
@@ -153,7 +153,7 @@ An instance of [[DocumentStream.InvalidDocument|serializer.documentstream#Docume
 
 Returns the value converted from the next array of the stream.
 
-An instance of [[DocumentStream.InvalidDocument|serializer.documentstream#DocumentStreamInvalidDocument]] is raised on error.
+An instance of [DocumentStream.InvalidDocument](serializer.documentstream#DocumentStreamInvalidDocument) is raised on error.
 
 
 ## JsonStream.Parser.parseNextElement
@@ -163,7 +163,7 @@ An instance of [[DocumentStream.InvalidDocument|serializer.documentstream#Docume
 
 Returns the value converted from the next element of the stream.
 
-An instance of [[DocumentStream.InvalidDocument|serializer.documentstream#DocumentStreamInvalidDocument]] is raised on error.
+An instance of [DocumentStream.InvalidDocument](serializer.documentstream#DocumentStreamInvalidDocument) is raised on error.
 
 
 ## JsonStream.Parser.parseNextObject
@@ -173,7 +173,7 @@ An instance of [[DocumentStream.InvalidDocument|serializer.documentstream#Docume
 
 Returns the value converted from the next object of the stream.
 
-An instance of [[DocumentStream.InvalidDocument|serializer.documentstream#DocumentStreamInvalidDocument]] is raised on error.
+An instance of [DocumentStream.InvalidDocument](serializer.documentstream#DocumentStreamInvalidDocument) is raised on error.
 
 
 ## JsonStream.Parser.parseNextString
@@ -183,7 +183,7 @@ An instance of [[DocumentStream.InvalidDocument|serializer.documentstream#Docume
 
 Returns the value converted from the next string of the stream.
 
-An instance of [[DocumentStream.InvalidDocument|serializer.documentstream#DocumentStreamInvalidDocument]] is raised on error.
+An instance of [DocumentStream.InvalidDocument](serializer.documentstream#DocumentStreamInvalidDocument) is raised on error.
 
 
 ## JsonStream.Parser.parseNextValue
@@ -193,7 +193,7 @@ An instance of [[DocumentStream.InvalidDocument|serializer.documentstream#Docume
 
 Returns the value converted from the next value of the stream.
 
-An instance of [[DocumentStream.InvalidDocument|serializer.documentstream#DocumentStreamInvalidDocument]] is raised on error.
+An instance of [DocumentStream.InvalidDocument](serializer.documentstream#DocumentStreamInvalidDocument) is raised on error.
 
 
 ## JsonStream.Parser.stream
@@ -238,7 +238,7 @@ returns `false` .
 
 
 Reads the content of the stream and return it as an hash. If the content
-of the stream is not a valid JSON, an instance of [[DocumentStream.InvalidDocument|serializer.documentstream#DocumentStreamInvalidDocument]]
+of the stream is not a valid JSON, an instance of [DocumentStream.InvalidDocument](serializer.documentstream#DocumentStreamInvalidDocument)
 is raised.
 
 

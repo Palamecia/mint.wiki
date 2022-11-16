@@ -4,7 +4,7 @@
 
 
 This module provides tools to handle data mime type and encoding. It provides
-the [[Codec.MimeTypes|codec.mimetypes#CodecMimeTypes]] class which manage mime types.
+the [Codec.MimeTypes](codec.mimetypes#CodecMimeTypes) class which manage mime types.
 
 
 # Packages

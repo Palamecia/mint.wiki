@@ -3,7 +3,7 @@
 `load event.pipe`
 
 
-This module provides the [[Event.Pipe|event.pipe#EventPipe]] class which provides a one-way
+This module provides the [Event.Pipe](event.pipe#EventPipe) class which provides a one-way
 waitable communication mechanisme and can be used for inter-process
 communication.
 
@@ -76,7 +76,7 @@ Global library handle.
 `def (const self)`
 
 
-Returns the handle used by [[Event.Watcher|event.watcher#EventWatcher]].
+Returns the handle used by [Event.Watcher](event.watcher#EventWatcher).
 
 
 ## Event.Pipe.getReadHandle
@@ -84,7 +84,7 @@ Returns the handle used by [[Event.Watcher|event.watcher#EventWatcher]].
 `def (const self)`
 
 
-Returns a handle useable by [[Event.Watcher|event.watcher#EventWatcher]] to wait for data on the
+Returns a handle useable by [Event.Watcher](event.watcher#EventWatcher) to wait for data on the
 read end of the pipe.
 
 
@@ -93,7 +93,7 @@ read end of the pipe.
 `def (const self)`
 
 
-Returns a handle useable by [[Event.Watcher|event.watcher#EventWatcher]] to wait for data on the
+Returns a handle useable by [Event.Watcher](event.watcher#EventWatcher) to wait for data on the
 write end of the pipe.
 
 
@@ -114,7 +114,7 @@ If no pipe can be created, `none` is returned.
 
 Returns the data contained in the read end of the pipe.
 
-The pipe's data is contained in an instance of [[DataStream|serializer.datastream#DataStream]].
+The pipe's data is contained in an instance of [DataStream](serializer.datastream#DataStream).
 
 
 ## Event.Pipe.reset

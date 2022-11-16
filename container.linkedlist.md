@@ -3,7 +3,7 @@
 `load container.linkedlist`
 
 
-This module provides the [[LinkedList|container.linkedlist#LinkedList]] class which store objects with a
+This module provides the [LinkedList](container.linkedlist#LinkedList) class which store objects with a
 constant insertion or removal time.
 
 
@@ -15,9 +15,9 @@ constant insertion or removal time.
 This class creates a linked list which stores a liste of values and provides
 an iterator-based access as well as constant time insertions and removals.
 
-For most purposes, [[List|container.list#List]] is the is the right class to use. If you need a real
+For most purposes, [List](container.list#List) is the is the right class to use. If you need a real
 linked list, with guarantees of constant time insertions in the middle of the
-list and iterators to items rather than indexes, use [[LinkedList|container.linkedlist#LinkedList]].
+list and iterators to items rather than indexes, use [LinkedList](container.linkedlist#LinkedList).
 
 
 ### Members
@@ -70,8 +70,8 @@ Internal root element data structure.
 ## LinkedList.Node
 
 
-This class store the context of a node of a [[LinkedList|container.linkedlist#LinkedList]]. It can be
-retrieved with [[LinkedList.firstNode|container.linkedlist#LinkedListfirstNode]] or [[LinkedList.lastNode|container.linkedlist#LinkedListlastNode]].
+This class store the context of a node of a [LinkedList](container.linkedlist#LinkedList). It can be
+retrieved with [LinkedList.firstNode](container.linkedlist#LinkedListfirstNode) or [LinkedList.lastNode](container.linkedlist#LinkedListlastNode).
 
 
 ### Members
@@ -347,7 +347,7 @@ Moves the `from` node before the `to` node.
 `def (self, values = [])`
 
 
-Creates a new instance of [[LinkedList|container.linkedlist#LinkedList]]. If `values` is given, the list will
+Creates a new instance of [LinkedList](container.linkedlist#LinkedList). If `values` is given, the list will
 be initialized with the given values.
 
 

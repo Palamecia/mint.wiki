@@ -3,7 +3,7 @@
 `load container.set`
 
 
-This module provides the [[Set|container.set#Set]] class which store unique objects and provides
+This module provides the [Set](container.set#Set) class which store unique objects and provides
 fast lookup of a value.
 
 
@@ -12,10 +12,10 @@ fast lookup of a value.
 ## Set
 
 
-This class create a set based on [[RedBlackTree|container.redblacktree#RedBlackTree]] which stores a liste
+This class create a set based on [RedBlackTree](container.redblacktree#RedBlackTree) which stores a liste
 of unique values.
 
-When iterating over a [[Set|container.set#Set]], the elements are always sorted. A `comparator`
+When iterating over a [Set](container.set#Set), the elements are always sorted. A `comparator`
 function must be provided to the class instances to be used to sort values.
 The values inserted in the instances must provide the operator used by the
 function.
@@ -93,7 +93,7 @@ Returns `true` if the set is empty; otherwise returns `false` .
 `def (self, values = (), comparator = hashKeyCompareOperator)`
 
 
-Creates a new instance of [[Set|container.set#Set]]. If `values` is given, the set will be
+Creates a new instance of [Set](container.set#Set). If `values` is given, the set will be
 initialized with the given values. The `comparator` function can be
 overloaded to change the value sorting behaviour of the set. By default,
 the same behaviour than the `hash` keys is used.

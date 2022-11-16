@@ -3,7 +3,7 @@
 `load codec.iconv`
 
 
-This module provides the [[Codec.Iconv|codec.iconv#CodecIconv]] class which provide a codec to convert
+This module provides the [Codec.Iconv](codec.iconv#CodecIconv) class which provide a codec to convert
 text using the iconv backend.
 
 
@@ -17,8 +17,8 @@ text using the iconv backend.
 
 
 State of a byte conversion. This type is used by the
-[[Codec.Iconv.decodeChar|codec.iconv#CodecIconvdecodeChar]], [[Codec.Iconv.decode|codec.iconv#CodecIconvdecode]] and
-[[Codec.Iconv.encode|codec.iconv#CodecIconvencode]] methods to make the conversion.
+[Codec.Iconv.decodeChar](codec.iconv#CodecIconvdecodeChar), [Codec.Iconv.decode](codec.iconv#CodecIconvdecode) and
+[Codec.Iconv.encode](codec.iconv#CodecIconvencode) methods to make the conversion.
 
 
 | Constant | Value | Description |
@@ -73,7 +73,7 @@ This class provides the context of an invalid byte sequence exception.
 
 ### Inherits
 
-* [[Exception|exception.exception#Exception]]
+* [Exception](exception.exception#Exception)
 
 ### Members
 
@@ -139,7 +139,7 @@ Object data.
 
 
 Returns whole content decoded from the source encoding to UTF-8. The
-`stream` parameter must be an instance of [[DataStream|serializer.datastream#DataStream]] containing the
+`stream` parameter must be an instance of [DataStream](serializer.datastream#DataStream) containing the
 source. If the byte sequence can not be decoded with the source
 encoding, an instance of [InvalidByteSequence](#CodecIconvInvalidByteSequence) is raised.
 
@@ -193,7 +193,7 @@ encoding, an instance of [InvalidByteSequence](#CodecIconvInvalidByteSequence) i
 `def (self, buffer)`
 
 
-Returns an instance of [[DataStream|serializer.datastream#DataStream]] containing the `buffer` encoded to
+Returns an instance of [DataStream](serializer.datastream#DataStream) containing the `buffer` encoded to
 the source encoding. If the buffer can not be encoded to the target
 encoding, an instance of [InvalidByteSequence](#CodecIconvInvalidByteSequence) is raised.
 

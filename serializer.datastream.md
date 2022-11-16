@@ -3,7 +3,7 @@
 `load serializer.datastream`
 
 
-This module provides the [[DataStream|serializer.datastream#DataStream]] class which allow to manipulate raw
+This module provides the [DataStream](serializer.datastream#DataStream) class which allow to manipulate raw
 data.
 
 
@@ -74,8 +74,8 @@ to be used by any code that perform low level operations.
 
 
 Writes the content of `data` to the stream, then returns a reference to
-the stream. The data can be an instance of [[int8|mint.inttypes#int8]], [[int16|mint.inttypes#int16]], [[int32|mint.inttypes#int32]],
-[[int64|mint.inttypes#int64]], [[uint8|mint.inttypes#uint8]], [[uint16|mint.inttypes#uint16]], [[uint32|mint.inttypes#uint32]], [[uint64|mint.inttypes#uint64]], number, boolean, string
+the stream. The data can be an instance of [int8](mint.inttypes#int8), [int16](mint.inttypes#int16), [int32](mint.inttypes#int32),
+[int64](mint.inttypes#int64), [uint8](mint.inttypes#uint8), [uint16](mint.inttypes#uint16), [uint32](mint.inttypes#uint32), [uint64](mint.inttypes#uint64), number, boolean, string
 or `none` ; otherwise the data is cast to string to get inserted in the
 stream.
 
@@ -87,8 +87,8 @@ stream.
 
 Reads some data from the stream and stores it in `data` , then returns a
 reference to the stream. The amount of data that is read depend on the
-type of `data` . If the type is [[int8|mint.inttypes#int8]], [[int16|mint.inttypes#int16]], [[int32|mint.inttypes#int32]], [[int64|mint.inttypes#int64]],
-[[uint8|mint.inttypes#uint8]], [[uint16|mint.inttypes#uint16]], [[uint32|mint.inttypes#uint32]], [[uint64|mint.inttypes#uint64]], number, boolean or string, the
+type of `data` . If the type is [int8](mint.inttypes#int8), [int16](mint.inttypes#int16), [int32](mint.inttypes#int32), [int64](mint.inttypes#int64),
+[uint8](mint.inttypes#uint8), [uint16](mint.inttypes#uint16), [uint32](mint.inttypes#uint32), [uint64](mint.inttypes#uint64), number, boolean or string, the
 corresponding read function is used; otherwise the stream is passed to
 the constructor of the type to get the data to store in `data` .
 
@@ -107,7 +107,7 @@ returns `false` .
 `def (const self, count = 1)`
 
 
-Returns `true` if the stream contains at least `count` [[int16|mint.inttypes#int16]]; otherwise
+Returns `true` if the stream contains at least `count` [int16](mint.inttypes#int16); otherwise
 returns `false` .
 
 
@@ -116,7 +116,7 @@ returns `false` .
 `def (const self, count = 1)`
 
 
-Returns `true` if the stream contains at least `count` [[int32|mint.inttypes#int32]]; otherwise
+Returns `true` if the stream contains at least `count` [int32](mint.inttypes#int32); otherwise
 returns `false` .
 
 
@@ -125,7 +125,7 @@ returns `false` .
 `def (const self, count = 1)`
 
 
-Returns `true` if the stream contains at least `count` [[int64|mint.inttypes#int64]]; otherwise
+Returns `true` if the stream contains at least `count` [int64](mint.inttypes#int64); otherwise
 returns `false` .
 
 
@@ -134,7 +134,7 @@ returns `false` .
 `def (const self, count = 1)`
 
 
-Returns `true` if the stream contains at least `count` [[int8|mint.inttypes#int8]]; otherwise
+Returns `true` if the stream contains at least `count` [int8](mint.inttypes#int8); otherwise
 returns `false` .
 
 
@@ -162,7 +162,7 @@ the value `0` .
 `def (const self, count = 1)`
 
 
-Returns `true` if the stream contains at least `count` [[uint16|mint.inttypes#uint16]]; otherwise
+Returns `true` if the stream contains at least `count` [uint16](mint.inttypes#uint16); otherwise
 returns `false` .
 
 
@@ -171,7 +171,7 @@ returns `false` .
 `def (const self, count = 1)`
 
 
-Returns `true` if the stream contains at least `count` [[uint32|mint.inttypes#uint32]]; otherwise
+Returns `true` if the stream contains at least `count` [uint32](mint.inttypes#uint32); otherwise
 returns `false` .
 
 
@@ -180,7 +180,7 @@ returns `false` .
 `def (const self, count = 1)`
 
 
-Returns `true` if the stream contains at least `count` [[uint64|mint.inttypes#uint64]]; otherwise
+Returns `true` if the stream contains at least `count` [uint64](mint.inttypes#uint64); otherwise
 returns `false` .
 
 
@@ -189,7 +189,7 @@ returns `false` .
 `def (const self, count = 1)`
 
 
-Returns `true` if the stream contains at least `count` [[uint8|mint.inttypes#uint8]]; otherwise
+Returns `true` if the stream contains at least `count` [uint8](mint.inttypes#uint8); otherwise
 returns `false` .
 
 
@@ -228,7 +228,7 @@ modified.
 `def (const self)`
 
 
-Returns the next instance of [[int16|mint.inttypes#int16]] in the stream. If the stream does not
+Returns the next instance of [int16](mint.inttypes#int16) in the stream. If the stream does not
 contains enough data, `none` is returned instead. The read cursor is not
 modified.
 
@@ -236,7 +236,7 @@ modified.
 `def (const self, count)`
 
 
-Returns an array containing the next `count` instances of [[int16|mint.inttypes#int16]] in the
+Returns an array containing the next `count` instances of [int16](mint.inttypes#int16) in the
 stream. If the stream does not contains enough data, `none` is returned
 instead. The read cursor is not modified.
 
@@ -246,7 +246,7 @@ instead. The read cursor is not modified.
 `def (const self)`
 
 
-Returns the next instance of [[int32|mint.inttypes#int32]] in the stream. If the stream does not
+Returns the next instance of [int32](mint.inttypes#int32) in the stream. If the stream does not
 contains enough data, `none` is returned instead. The read cursor is not
 modified.
 
@@ -254,7 +254,7 @@ modified.
 `def (const self, count)`
 
 
-Returns an array containing the next `count` instances of [[int32|mint.inttypes#int32]] in the
+Returns an array containing the next `count` instances of [int32](mint.inttypes#int32) in the
 stream. If the stream does not contains enough data, `none` is returned
 instead. The read cursor is not modified.
 
@@ -264,7 +264,7 @@ instead. The read cursor is not modified.
 `def (const self)`
 
 
-Returns the next instance of [[int64|mint.inttypes#int64]] in the stream. If the stream does not
+Returns the next instance of [int64](mint.inttypes#int64) in the stream. If the stream does not
 contains enough data, `none` is returned instead. The read cursor is not
 modified.
 
@@ -272,7 +272,7 @@ modified.
 `def (const self, count)`
 
 
-Returns an array containing the next `count` instances of [[int64|mint.inttypes#int64]] in the
+Returns an array containing the next `count` instances of [int64](mint.inttypes#int64) in the
 stream. If the stream does not contains enough data, `none` is returned
 instead. The read cursor is not modified.
 
@@ -282,7 +282,7 @@ instead. The read cursor is not modified.
 `def (const self)`
 
 
-Returns the next instance of [[int8|mint.inttypes#int8]] in the stream. If the stream does not
+Returns the next instance of [int8](mint.inttypes#int8) in the stream. If the stream does not
 contains enough data, `none` is returned instead. The read cursor is not
 modified.
 
@@ -290,7 +290,7 @@ modified.
 `def (const self, count)`
 
 
-Returns an array containing the next `count` instances of [[int8|mint.inttypes#int8]] in the
+Returns an array containing the next `count` instances of [int8](mint.inttypes#int8) in the
 stream. If the stream does not contains enough data, `none` is returned
 instead. The read cursor is not modified.
 
@@ -330,7 +330,7 @@ more data is available. The read cursor is not modified.
 `def (const self)`
 
 
-Returns the next instance of [[uint16|mint.inttypes#uint16]] in the stream. If the stream does not
+Returns the next instance of [uint16](mint.inttypes#uint16) in the stream. If the stream does not
 contains enough data, `none` is returned instead. The read cursor is not
 modified.
 
@@ -338,7 +338,7 @@ modified.
 `def (const self, count)`
 
 
-Returns an array containing the next `count` instances of [[uint16|mint.inttypes#uint16]] in the
+Returns an array containing the next `count` instances of [uint16](mint.inttypes#uint16) in the
 stream. If the stream does not contains enough data, `none` is returned
 instead. The read cursor is not modified.
 
@@ -348,7 +348,7 @@ instead. The read cursor is not modified.
 `def (const self)`
 
 
-Returns the next instance of [[uint32|mint.inttypes#uint32]] in the stream. If the stream does not
+Returns the next instance of [uint32](mint.inttypes#uint32) in the stream. If the stream does not
 contains enough data, `none` is returned instead. The read cursor is not
 modified.
 
@@ -356,7 +356,7 @@ modified.
 `def (const self, count)`
 
 
-Returns an array containing the next `count` instances of [[uint32|mint.inttypes#uint32]] in the
+Returns an array containing the next `count` instances of [uint32](mint.inttypes#uint32) in the
 stream. If the stream does not contains enough data, `none` is returned
 instead. The read cursor is not modified.
 
@@ -366,7 +366,7 @@ instead. The read cursor is not modified.
 `def (const self)`
 
 
-Returns the next instance of [[uint64|mint.inttypes#uint64]] in the stream. If the stream does not
+Returns the next instance of [uint64](mint.inttypes#uint64) in the stream. If the stream does not
 contains enough data, `none` is returned instead. The read cursor is not
 modified.
 
@@ -374,7 +374,7 @@ modified.
 `def (const self, count)`
 
 
-Returns an array containing the next `count` instances of [[uint64|mint.inttypes#uint64]] in the
+Returns an array containing the next `count` instances of [uint64](mint.inttypes#uint64) in the
 stream. If the stream does not contains enough data, `none` is returned
 instead. The read cursor is not modified.
 
@@ -384,7 +384,7 @@ instead. The read cursor is not modified.
 `def (const self)`
 
 
-Returns the next instance of [[uint8|mint.inttypes#uint8]] in the stream. If the stream does not
+Returns the next instance of [uint8](mint.inttypes#uint8) in the stream. If the stream does not
 contains enough data, `none` is returned instead. The read cursor is not
 modified.
 
@@ -392,7 +392,7 @@ modified.
 `def (const self, count)`
 
 
-Returns an array containing the next `count` instances of [[uint8|mint.inttypes#uint8]] in the
+Returns an array containing the next `count` instances of [uint8](mint.inttypes#uint8) in the
 stream. If the stream does not contains enough data, `none` is returned
 instead. The read cursor is not modified.
 
@@ -419,7 +419,7 @@ Creates a new empty stream.
 
 Creates a new stream containing the data of `other` .
 
-If `other` is an instance of [[DataStream|serializer.datastream#DataStream]], this instance is returned.
+If `other` is an instance of [DataStream](serializer.datastream#DataStream), this instance is returned.
 
 If `other` provides a `toDataStream` method, this method is used to
 create the returned value; otherwise `other` is sent to the [write](#DataStreamwrite)
@@ -442,7 +442,7 @@ is not modified.
 `def (self)`
 
 
-Returns the next instance of [[int16|mint.inttypes#int16]] in the stream and move the read
+Returns the next instance of [int16](mint.inttypes#int16) in the stream and move the read
 cursor to the next byte right after the data. If the stream does not
 contains enough data, `none` is returned instead and the read cursor
 is not modified.
@@ -453,7 +453,7 @@ is not modified.
 `def (self)`
 
 
-Returns the next instance of [[int32|mint.inttypes#int32]] in the stream and move the read
+Returns the next instance of [int32](mint.inttypes#int32) in the stream and move the read
 cursor to the next byte right after the data. If the stream does not
 contains enough data, `none` is returned instead and the read cursor
 is not modified.
@@ -464,7 +464,7 @@ is not modified.
 `def (self)`
 
 
-Returns the next instance of [[int64|mint.inttypes#int64]] in the stream and move the read
+Returns the next instance of [int64](mint.inttypes#int64) in the stream and move the read
 cursor to the next byte right after the data. If the stream does not
 contains enough data, `none` is returned instead and the read cursor
 is not modified.
@@ -475,7 +475,7 @@ is not modified.
 `def (self)`
 
 
-Returns the next instance of [[int8|mint.inttypes#int8]] in the stream and move the read
+Returns the next instance of [int8](mint.inttypes#int8) in the stream and move the read
 cursor to the next byte right after the data. If the stream does not
 contains enough data, `none` is returned instead and the read cursor
 is not modified.
@@ -508,7 +508,7 @@ is not modified.
 `def (self)`
 
 
-Returns the next instance of [[uint16|mint.inttypes#uint16]] in the stream and move the read
+Returns the next instance of [uint16](mint.inttypes#uint16) in the stream and move the read
 cursor to the next byte right after the data. If the stream does not
 contains enough data, `none` is returned instead and the read cursor
 is not modified.
@@ -519,7 +519,7 @@ is not modified.
 `def (self)`
 
 
-Returns the next instance of [[uint32|mint.inttypes#uint32]] in the stream and move the read
+Returns the next instance of [uint32](mint.inttypes#uint32) in the stream and move the read
 cursor to the next byte right after the data. If the stream does not
 contains enough data, `none` is returned instead and the read cursor
 is not modified.
@@ -530,7 +530,7 @@ is not modified.
 `def (self)`
 
 
-Returns the next instance of [[uint64|mint.inttypes#uint64]] in the stream and move the read
+Returns the next instance of [uint64](mint.inttypes#uint64) in the stream and move the read
 cursor to the next byte right after the data. If the stream does not
 contains enough data, `none` is returned instead and the read cursor
 is not modified.
@@ -541,7 +541,7 @@ is not modified.
 `def (self)`
 
 
-Returns the next instance of [[uint8|mint.inttypes#uint8]] in the stream and move the read
+Returns the next instance of [uint8](mint.inttypes#uint8) in the stream and move the read
 cursor to the next byte right after the data. If the stream does not
 contains enough data, `none` is returned instead and the read cursor
 is not modified.
@@ -578,8 +578,8 @@ Returns the pointer to the internal `std::vector<uint8_t>` instance.
 
 
 Writes the content of `data` to the stream. The data can be an instance
-of [[int8|mint.inttypes#int8]], [[int16|mint.inttypes#int16]], [[int32|mint.inttypes#int32]], [[int64|mint.inttypes#int64]], [[uint8|mint.inttypes#uint8]], [[uint16|mint.inttypes#uint16]], [[uint32|mint.inttypes#uint32]],
-[[uint64|mint.inttypes#uint64]], number, boolean, string or `none` ; otherwise the data is cast
+of [int8](mint.inttypes#int8), [int16](mint.inttypes#int16), [int32](mint.inttypes#int32), [int64](mint.inttypes#int64), [uint8](mint.inttypes#uint8), [uint16](mint.inttypes#uint16), [uint32](mint.inttypes#uint32),
+[uint64](mint.inttypes#uint64), number, boolean, string or `none` ; otherwise the data is cast
 to string to get inserted in the stream.
 
 

@@ -207,7 +207,7 @@ help message for this argument.
 * **target** (default: `none` ) : Provides the target variable for this
 argument.
 * **action** (default: *depend on target type*) : Provides the
-[[CommandLineParser.Action|mint.commandlineparser#CommandLineParserAction]] to apply to the target variable for this
+[CommandLineParser.Action](mint.commandlineparser#CommandLineParserAction) to apply to the target variable for this
 argument.
 * **parameter** (default: `[]` ) : Provides the parameter list for this
 argument as an array of string.
@@ -231,7 +231,7 @@ help message for this argument.
 * **target** (default: `none` ) : Provides the target variable for this
 argument.
 * **action** (default: *depend on target type*) : Provides the
-[[CommandLineParser.Action|mint.commandlineparser#CommandLineParserAction]] to apply to the target variable for this
+[CommandLineParser.Action](mint.commandlineparser#CommandLineParserAction) to apply to the target variable for this
 argument.
 * **parameter** (default: `[]` ) : Provides the parameter list for this
 argument as an array of string.
@@ -253,7 +253,7 @@ help message for this argument.
 * **target** (default: `none` ) : Provides the target variable for this
 argument.
 * **action** (default: *depend on target type*) : Provides the
-[[CommandLineParser.Action|mint.commandlineparser#CommandLineParserAction]] to apply to the target variable for this
+[CommandLineParser.Action](mint.commandlineparser#CommandLineParserAction) to apply to the target variable for this
 argument.
 
 
@@ -274,7 +274,7 @@ Internal description value.
 `def (const self)`
 
 
-Returns the current script's path as an instance of [[System.File|system.file#SystemFile]]. This
+Returns the current script's path as an instance of [System.File](system.file#SystemFile). This
 method must be called after [parse](#CommandLineParserparse) in order to be initialized.
 
 
@@ -298,7 +298,7 @@ Creates a new parser.
 
 
 Prints the `error_message` on the error output and exit the program with
-error code [[ExitStatus.Failure|mint.lang#ExitStatusFailure]].
+error code [ExitStatus.Failure](mint.lang#ExitStatusFailure).
 
 
 ## CommandLineParser.options

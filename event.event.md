@@ -3,7 +3,7 @@
 `load event.event`
 
 
-This module provides the [[Event.Event|event.event#EventEvent]] class which provides a basic event
+This module provides the [Event.Event](event.event#EventEvent) class which provides a basic event
 implementation.
 
 
@@ -73,7 +73,7 @@ Global library handle.
 `def (const self)`
 
 
-Returns the handle used by [[Event.Watcher|event.watcher#EventWatcher]].
+Returns the handle used by [Event.Watcher](event.watcher#EventWatcher).
 
 
 ## Event.Event.isSet

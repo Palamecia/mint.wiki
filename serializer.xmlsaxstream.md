@@ -3,7 +3,7 @@
 `load serializer.xmlsaxstream`
 
 
-This module provides the [[XmlSaxStream|serializer.xmlsaxstream#XmlSaxStream]] class which allow to read and write XML
+This module provides the [XmlSaxStream](serializer.xmlsaxstream#XmlSaxStream) class which allow to read and write XML
 documents with a SAX algorithm.
 
 
@@ -42,7 +42,7 @@ this enum will be used to check how to handle the next character.
 ## XmlSaxHandle
 
 
-This class provides an interface to handle [[XmlSaxStream|serializer.xmlsaxstream#XmlSaxStream]] events.
+This class provides an interface to handle [XmlSaxStream](serializer.xmlsaxstream#XmlSaxStream) events.
 
 
 ### Members
@@ -68,7 +68,7 @@ algorithm.
 
 ### Inherits
 
-* [[DocumentStream|serializer.documentstream#DocumentStream]]
+* [DocumentStream](serializer.documentstream#DocumentStream)
 
 ### Members
 
@@ -94,7 +94,7 @@ algorithm.
 
 
 This class provides a parser to convert an XML stream to events sent to
-an instance of [[XmlSaxHandle|serializer.xmlsaxstream#XmlSaxHandle]].
+an instance of [XmlSaxHandle](serializer.xmlsaxstream#XmlSaxHandle).
 
 
 ### Members
@@ -119,7 +119,7 @@ stream.
 
 ### Inherits
 
-* [[XmlSaxHandle|serializer.xmlsaxstream#XmlSaxHandle]]
+* [XmlSaxHandle](serializer.xmlsaxstream#XmlSaxHandle)
 
 ### Members
 
@@ -399,7 +399,7 @@ Internal handle object.
 
 Creates a new parser on the stream given by `stream` . The object
 given by `handle` is used to send the generated event. It must be an
-object using the [[XmlSaxHandle|serializer.xmlsaxstream#XmlSaxHandle]] type or a derived type.
+object using the [XmlSaxHandle](serializer.xmlsaxstream#XmlSaxHandle) type or a derived type.
 
 
 ## XmlSaxStream.Parser.parse
@@ -411,7 +411,7 @@ Reads the XML document and parses it. Returns `true` if the parsing
 is completed successfully; otherwise returns `false` , indicating that
 an event has not been correctly handled by the handler.
 
-An instance of [[DocumentStream.InvalidDocument|serializer.documentstream#DocumentStreamInvalidDocument]] is raised on error.
+An instance of [DocumentStream.InvalidDocument](serializer.documentstream#DocumentStreamInvalidDocument) is raised on error.
 
 
 ## XmlSaxStream.Parser.parseAttrValue
@@ -421,7 +421,7 @@ An instance of [[DocumentStream.InvalidDocument|serializer.documentstream#Docume
 
 Returns the content of the next attribute value of the stream.
 
-An instance of [[DocumentStream.InvalidDocument|serializer.documentstream#DocumentStreamInvalidDocument]] is raised on error.
+An instance of [DocumentStream.InvalidDocument](serializer.documentstream#DocumentStreamInvalidDocument) is raised on error.
 
 
 ## XmlSaxStream.Parser.parseEscapeSequence
@@ -432,7 +432,7 @@ An instance of [[DocumentStream.InvalidDocument|serializer.documentstream#Docume
 Returns the value corresponding to the next escape sequence of the
 stream.
 
-An instance of [[DocumentStream.InvalidDocument|serializer.documentstream#DocumentStreamInvalidDocument]] is raised on error.
+An instance of [DocumentStream.InvalidDocument](serializer.documentstream#DocumentStreamInvalidDocument) is raised on error.
 
 
 ## XmlSaxStream.Parser.stream
@@ -635,7 +635,7 @@ Creates a new stream for reading and writing data using `stream` .
 Reads the content of the stream. Returns `true` if all encountred events
 have been correctly handled by the handler; otherwise returns `false` .
 If the content of the stream is not a valid XML, an instance of
-[[DocumentStream.InvalidDocument|serializer.documentstream#DocumentStreamInvalidDocument]] is raised.
+[DocumentStream.InvalidDocument](serializer.documentstream#DocumentStreamInvalidDocument) is raised.
 
 
 ## XmlSaxStream.setAutoClosing
@@ -706,7 +706,7 @@ Writes the XML described by `data` to the stream. The XML will be adapted
 to match the configuration sets by [setIndented](#XmlSaxStreamsetIndented) and
 [setAutoClosing](#XmlSaxStreamsetAutoClosing). Returns `true` if all the data have been correctly
 writed; otherwise returns `false` . If the content of the `data` is not a
-valid XML, an instance of [[DocumentStream.InvalidDocument|serializer.documentstream#DocumentStreamInvalidDocument]] is raised.
+valid XML, an instance of [DocumentStream.InvalidDocument](serializer.documentstream#DocumentStreamInvalidDocument) is raised.
 
 
 ## XmlSaxStream.writer

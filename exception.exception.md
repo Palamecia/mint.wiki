@@ -3,7 +3,7 @@
 `load exception.exception`
 
 
-This module provides the [[Exception|exception.exception#Exception]] class which is a base class to create
+This module provides the [Exception](exception.exception#Exception) class which is a base class to create
 exception contexts.
 
 
@@ -13,7 +13,7 @@ exception contexts.
 
 
 This class provides a base to create exception contexts. It provides an
-helper method [[Exception.printError|exception.exception#ExceptionprintError]] wich print a formated error message
+helper method [Exception.printError](exception.exception#ExceptionprintError) wich print a formated error message
 on the error output.
 
 

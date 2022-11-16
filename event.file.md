@@ -3,7 +3,7 @@
 `load event.file`
 
 
-This module provides the [[Event.File|event.file#EventFile]] class which provides a waitable file
+This module provides the [Event.File](event.file#EventFile) class which provides a waitable file
 implementation.
 
 
@@ -36,7 +36,7 @@ This class provides a waitable file implementation that trigger an event
 when the file is modified.
 
 This class only provides basic file mecanisme as write and read raw data.
-To perform extanded operations on files, use [[System.File|system.file#SystemFile]].
+To perform extanded operations on files, use [System.File](system.file#SystemFile).
 
 > This type is not copyable
 
@@ -109,7 +109,7 @@ Global library handle.
 `def (const self)`
 
 
-Returns the handle used by [[Event.Watcher|event.watcher#EventWatcher]].
+Returns the handle used by [Event.Watcher](event.watcher#EventWatcher).
 
 
 ## Event.File.new
@@ -133,7 +133,7 @@ characters are supported :
 | `+` | If the file is readable, write operations are also available. If the file is writable, read operations are also available. |
 
 The `flags` parameter must be a combination of values from the
-[[Event.File.Change|event.file#EventFileChange]] enum and describes the watched events types.
+[Event.File.Change](event.file#EventFileChange) enum and describes the watched events types.
 
 If no file can be openned at the given `path` with the given `mode` ,
 `none` is returned.
@@ -148,7 +148,7 @@ Returns the data contained in the file from the current position to
 the end of the file. This method moves the current position to the
 end of the file.
 
-The file's data is contained in an instance of [[DataStream|serializer.datastream#DataStream]].
+The file's data is contained in an instance of [DataStream](serializer.datastream#DataStream).
 
 
 ## Event.File.reset

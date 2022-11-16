@@ -26,7 +26,7 @@
 | `+`  | [getHandle](#NetworkHttpServergetHandle) |  |
 | `+`  | [getRootDirectory](#NetworkHttpServergetRootDirectory) |  |
 | `+`  | [getSocket](#NetworkHttpServergetSocket) |  |
-| `+`  | [getStatus](#NetworkHttpServergetStatus) |  |
+| `+`  | [getState](#NetworkHttpServergetState) |  |
 | `+`  | [isNonBlocking](#NetworkHttpServerisNonBlocking) |  |
 | `+`  | [listen](#NetworkHttpServerlisten) |  |
 | `+`  | [new](#NetworkHttpServernew) |  |
@@ -103,7 +103,7 @@
 
 
 
-## Network.Http.Server.getStatus
+## Network.Http.Server.getState
 
 `def (const self)`
 

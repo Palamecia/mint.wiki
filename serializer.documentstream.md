@@ -3,7 +3,7 @@
 `load serializer.documentstream`
 
 
-This module provides the [[DocumentStream|serializer.documentstream#DocumentStream]] class which add location informations
+This module provides the [DocumentStream](serializer.documentstream#DocumentStream) class which add location informations
 to read data from a text document.
 
 
@@ -48,7 +48,7 @@ This class provides the context of an invalid content exception.
 
 ### Inherits
 
-* [[Exception|exception.exception#Exception]]
+* [Exception](exception.exception#Exception)
 
 ### Members
 
@@ -85,7 +85,7 @@ is UTF-8) before it is written to the stream.
 
 Reads a word from the stream and stores it in `data` , then returns a
 reference to the stream. Words are separated by whitespace (i.e., all
-characters for which [[isSpace|mint.string#isSpace]] returns `true` ).
+characters for which [isSpace](mint.string#isSpace) returns `true` ).
 
 Leading whitespace are skipped.
 
@@ -259,7 +259,7 @@ Returns an iterator on each remaining lines of the stream.
 
 
 Reads a word from the stream, and returns it as a string. Words are
-separated by whitespace (i.e., all characters for which [[isSpace|mint.string#isSpace]]
+separated by whitespace (i.e., all characters for which [isSpace](mint.string#isSpace)
 returns `true` ).
 
 Leading whitespace are skipped.

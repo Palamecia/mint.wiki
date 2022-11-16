@@ -81,7 +81,7 @@ Global file system instance
 
 Returns the most significant existing `path` under a root that matches
 the givent `type` . The `type` parameter must be a value from
-[[System.StandardPath|system.filesystem#SystemStandardPath]].
+[System.StandardPath](system.filesystem#SystemStandardPath).
 
 
 ## System.FileSystem.findStandardPaths
@@ -91,7 +91,7 @@ the givent `type` . The `type` parameter must be a value from
 
 Returns an array of each existing `path` under a root that matches the
 givent `type` . The `type` parameter must be a value from
-[[System.StandardPath|system.filesystem#SystemStandardPath]].
+[System.StandardPath](system.filesystem#SystemStandardPath).
 
 
 ## System.FileSystem.g_lib
@@ -106,14 +106,14 @@ Global library handle.
 
 
 Returns the most significant path that matches the givent `type` . The
-`type` parameter must be a value from [[System.StandardPath|system.filesystem#SystemStandardPath]].
+`type` parameter must be a value from [System.StandardPath](system.filesystem#SystemStandardPath).
 
 
 `def (const self, % type, path)`
 
 
 Returns the most significant `path` with a root that matches the givent
-`type` . The `type` parameter must be a value from [[System.StandardPath|system.filesystem#SystemStandardPath]].
+`type` . The `type` parameter must be a value from [System.StandardPath](system.filesystem#SystemStandardPath).
 
 
 ## System.FileSystem.getStandardPaths
@@ -122,7 +122,7 @@ Returns the most significant `path` with a root that matches the givent
 
 
 Returns an array of each path that matches the givent `type` . The `type`
-parameter must be a value from [[System.StandardPath|system.filesystem#SystemStandardPath]].
+parameter must be a value from [System.StandardPath](system.filesystem#SystemStandardPath).
 
 
 ## System.FileSystem.new

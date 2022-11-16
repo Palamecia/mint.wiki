@@ -3,7 +3,7 @@
 `load system.mutex`
 
 
-This module provides the [[System.Mutex|system.mutex#SystemMutex]] class which provides access
+This module provides the [System.Mutex](system.mutex#SystemMutex) class which provides access
 serialization between threads.
 
 
@@ -32,10 +32,10 @@ This enum describe the behavior of the mutex.
 
 This class protect an object, data structure or section of code so that
 only one thread can access it at a time. The purpose of this class is to
-be used with instances of [[System.Thread|system.thread#SystemThread]] to synchronize two or more
+be used with instances of [System.Thread](system.thread#SystemThread) to synchronize two or more
 threads.
 
-The [[LockGuard|mint.lockguard#LockGuard]] class can be used to ensure that the mutex is correctly
+The [LockGuard](mint.lockguard#LockGuard) class can be used to ensure that the mutex is correctly
 locked and unlocked by a section of code.
 
 
@@ -114,7 +114,7 @@ multiple calls will cause a dead-lock.
 
 
 Creates a new mutex. The `type` parameter describe the behavior of
-the mutex an must be an instance of [[System.Mutex.Type|system.mutex#SystemMutexType]].
+the mutex an must be an instance of [System.Mutex.Type](system.mutex#SystemMutexType).
 
 
 ## System.Mutex.tryLock

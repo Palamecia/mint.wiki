@@ -3,7 +3,7 @@
 `load container.list`
 
 
-This module provides the [[List|container.list#List]] class which store objects sequentially in
+This module provides the [List](container.list#List) class which store objects sequentially in
 memory.
 
 
@@ -206,7 +206,7 @@ Apply the `func` function to each elements of the list.
 
 
 Returns the first element of the list. If the list is empty, an instance
-of [[NoItem|exception.container#NoItem]] is raised.
+of [NoItem](exception.container#NoItem) is raised.
 
 
 ## List.in
@@ -241,7 +241,7 @@ matched.
 Inserts `value` in the list at the specified `index` . If `index` is
 negative, the position is relative to the end of the list. If `index` is
 not a valid index of the list (ie. `index` is not contained in the range
-0...[size](#Listsize)), an instance of [[OutOfRange|exception.container#OutOfRange]] is raised.
+0...[size](#Listsize)), an instance of [OutOfRange](exception.container#OutOfRange) is raised.
 
 
 ## List.isEmpty
@@ -258,7 +258,7 @@ Returns `true` if the list is empty; otherwise returns `false` .
 
 
 Returns the last element of the list. If the list is empty, an instance
-of [[NoItem|exception.container#NoItem]] is raised.
+of [NoItem](exception.container#NoItem) is raised.
 
 
 ## List.lastIndexOf
@@ -284,7 +284,7 @@ Moves the element at index position `from` to index position `to` .
 `def (self, values = [])`
 
 
-Creates a new instance of [[List|container.list#List]]. If `values` is given, the list will be
+Creates a new instance of [List](container.list#List). If `values` is given, the list will be
 initialized with the given values.
 
 
@@ -329,7 +329,7 @@ Replace the elements at the specified `index` in the list with the
 elements of `value` . If `index` is negative, the position is relative
 to the end of the list. If `index` is not a valid index of the list (ie.
 `index` is not contained in the range 0...[size](#Listsize)), an instance of
-[[OutOfRange|exception.container#OutOfRange]] is raised.
+[OutOfRange](exception.container#OutOfRange) is raised.
 
 
 ## List.size

@@ -4,7 +4,7 @@
 
 
 This module provides classes to store exception contexts raised by the
-[[container]] module.
+[container](container) module.
 
 
 # Classes
@@ -18,7 +18,7 @@ an invalid key. It provides the container and the key used.
 
 ### Inherits
 
-* [[Exception|exception.exception#Exception]]
+* [Exception](exception.exception#Exception)
 
 ### Members
 
@@ -40,7 +40,7 @@ existing element. It provides the container used and the action performed.
 
 ### Inherits
 
-* [[Exception|exception.exception#Exception]]
+* [Exception](exception.exception#Exception)
 
 ### Members
 
@@ -61,7 +61,7 @@ of range. It provides the container and the index used.
 
 ### Inherits
 
-* [[Exception|exception.exception#Exception]]
+* [Exception](exception.exception#Exception)
 
 ### Members
 

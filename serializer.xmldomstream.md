@@ -3,7 +3,7 @@
 `load serializer.xmldomstream`
 
 
-This module provides the [[XmlDomStream|serializer.xmldomstream#XmlDomStream]] class which allow to read and write XML
+This module provides the [XmlDomStream](serializer.xmldomstream#XmlDomStream) class which allow to read and write XML
 documents with a DOM algorithm.
 
 
@@ -171,7 +171,7 @@ algorithm.
 
 ### Inherits
 
-* [[XmlSaxStream|serializer.xmlsaxstream#XmlSaxStream]]
+* [XmlSaxStream](serializer.xmlsaxstream#XmlSaxStream)
 
 ### Members
 
@@ -188,7 +188,7 @@ algorithm.
 ## XmlDomStream.Context
 
 
-This class provides the parsing context of a [[XmlDomStream|serializer.xmldomstream#XmlDomStream]].
+This class provides the parsing context of a [XmlDomStream](serializer.xmldomstream#XmlDomStream).
 
 
 ### Members
@@ -206,12 +206,12 @@ This class provides the parsing context of a [[XmlDomStream|serializer.xmldomstr
 
 
 This class provides a reader to convert events to XML node objects into a
-[[XmlDomStream.Context|serializer.xmldomstream#XmlDomStreamContext]].
+[XmlDomStream.Context](serializer.xmldomstream#XmlDomStreamContext).
 
 
 ### Inherits
 
-* [[XmlSaxHandle|serializer.xmlsaxstream#XmlSaxHandle]]
+* [XmlSaxHandle](serializer.xmlsaxstream#XmlSaxHandle)
 
 ### Members
 
@@ -389,7 +389,7 @@ Resets the document.
 `def (const self)`
 
 
-Returns an iterator on each top level [[XmlDomDtd|serializer.xmldomstream#XmlDomDtd]] of the document.
+Returns an iterator on each top level [XmlDomDtd](serializer.xmldomstream#XmlDomDtd) of the document.
 
 
 ## XmlDomDocument.elements
@@ -397,7 +397,7 @@ Returns an iterator on each top level [[XmlDomDtd|serializer.xmldomstream#XmlDom
 `def (const self)`
 
 
-Returns an iterator on each top level [[XmlDomElement|serializer.xmldomstream#XmlDomElement]] of the document.
+Returns an iterator on each top level [XmlDomElement](serializer.xmldomstream#XmlDomElement) of the document.
 
 
 ## XmlDomDocument.findChildrenElements
@@ -405,7 +405,7 @@ Returns an iterator on each top level [[XmlDomElement|serializer.xmldomstream#Xm
 `def (const self, name)`
 
 
-Returns an iterator on each top level child [[XmlDomElement|serializer.xmldomstream#XmlDomElement]] with a name
+Returns an iterator on each top level child [XmlDomElement](serializer.xmldomstream#XmlDomElement) with a name
 that match `name` .
 
 
@@ -414,7 +414,7 @@ that match `name` .
 `def (const self, name)`
 
 
-Returns the first child [[XmlDomElement|serializer.xmldomstream#XmlDomElement]] with a name that match `name` or
+Returns the first child [XmlDomElement](serializer.xmldomstream#XmlDomElement) with a name that match `name` or
 `none` if no top level node match.
 
 
@@ -488,7 +488,7 @@ otherwise returns `none` . Searching backward from index position `from` .
 `def (const self)`
 
 
-Returns an iterator on each top level [[XmlDomProcessingInstruction|serializer.xmldomstream#XmlDomProcessingInstruction]] of the
+Returns an iterator on each top level [XmlDomProcessingInstruction](serializer.xmldomstream#XmlDomProcessingInstruction) of the
 document.
 
 
@@ -623,7 +623,7 @@ Resets the element attributes.
 `def (const self, name)`
 
 
-Returns an iterator on each direct child [[XmlDomElement|serializer.xmldomstream#XmlDomElement]] with a name that
+Returns an iterator on each direct child [XmlDomElement](serializer.xmldomstream#XmlDomElement) with a name that
 match `name` .
 
 
@@ -632,7 +632,7 @@ match `name` .
 `def (const self, name)`
 
 
-Returns the first child [[XmlDomElement|serializer.xmldomstream#XmlDomElement]] with a name that match `name` or
+Returns the first child [XmlDomElement](serializer.xmldomstream#XmlDomElement) with a name that match `name` or
 `none` if no direct child node match.
 
 
@@ -987,7 +987,7 @@ Creates a new writer on the context given by `context` .
 `def (self, content)`
 
 
-Creates a new [[XmlDomCData|serializer.xmldomstream#XmlDomCData]] node into the context. Returns `true`
+Creates a new [XmlDomCData](serializer.xmldomstream#XmlDomCData) node into the context. Returns `true`
 if the node was correctly inserted into the context to continue input
 stream parsing; otherwise returns `false` .
 
@@ -997,7 +997,7 @@ stream parsing; otherwise returns `false` .
 `def (self, content)`
 
 
-Creates a new [[XmlDomText|serializer.xmldomstream#XmlDomText]] node into the context. Returns `true` if
+Creates a new [XmlDomText](serializer.xmldomstream#XmlDomText) node into the context. Returns `true` if
 the node was correctly inserted into the context to continue input
 stream parsing; otherwise returns `false` .
 
@@ -1007,7 +1007,7 @@ stream parsing; otherwise returns `false` .
 `def (self, content)`
 
 
-Creates a new [[XmlDomComment|serializer.xmldomstream#XmlDomComment]] node into the context. Returns `true`
+Creates a new [XmlDomComment](serializer.xmldomstream#XmlDomComment) node into the context. Returns `true`
 if the node was correctly inserted into the context to continue input
 stream parsing; otherwise returns `false` .
 
@@ -1017,7 +1017,7 @@ stream parsing; otherwise returns `false` .
 `def (self, content)`
 
 
-Creates a new [[XmlDomDtd|serializer.xmldomstream#XmlDomDtd]] node into the context. Returns `true` if
+Creates a new [XmlDomDtd](serializer.xmldomstream#XmlDomDtd) node into the context. Returns `true` if
 the node was correctly inserted into the context to continue input
 stream parsing; otherwise returns `false` .
 
@@ -1027,7 +1027,7 @@ stream parsing; otherwise returns `false` .
 `def (self)`
 
 
-Finalize the [[XmlDomDocument|serializer.xmldomstream#XmlDomDocument]] node of the context. Returns `true`
+Finalize the [XmlDomDocument](serializer.xmldomstream#XmlDomDocument) node of the context. Returns `true`
 if all the elements were correctly closed to continue input stream
 parsing; otherwise returns `false` .
 
@@ -1037,7 +1037,7 @@ parsing; otherwise returns `false` .
 `def (self, name)`
 
 
-Finalize the last pushed [[XmlDomElement|serializer.xmldomstream#XmlDomElement]] of the context. Returns
+Finalize the last pushed [XmlDomElement](serializer.xmldomstream#XmlDomElement) of the context. Returns
 `true` if the closed element match the last pushed element to
 continue input stream parsing; otherwise returns `false` .
 
@@ -1047,7 +1047,7 @@ continue input stream parsing; otherwise returns `false` .
 `def (self, name, attributes)`
 
 
-Creates a new [[XmlDomProcessingInstruction|serializer.xmldomstream#XmlDomProcessingInstruction]] node into the context.
+Creates a new [XmlDomProcessingInstruction](serializer.xmldomstream#XmlDomProcessingInstruction) node into the context.
 Returns `true` if the node was correctly inserted into the context
 to continue input stream parsing; otherwise returns `false` .
 
@@ -1057,7 +1057,7 @@ to continue input stream parsing; otherwise returns `false` .
 `def (self)`
 
 
-Creates a new [[XmlDomDocument|serializer.xmldomstream#XmlDomDocument]] node into the context. Returns `true`
+Creates a new [XmlDomDocument](serializer.xmldomstream#XmlDomDocument) node into the context. Returns `true`
 to continue input stream parsing.
 
 
@@ -1066,7 +1066,7 @@ to continue input stream parsing.
 `def (self, name, attributes)`
 
 
-Creates a new [[XmlDomElement|serializer.xmldomstream#XmlDomElement]] node and push it in the context.
+Creates a new [XmlDomElement](serializer.xmldomstream#XmlDomElement) node and push it in the context.
 Returns `true` to continue input stream parsing.
 
 
@@ -1098,8 +1098,8 @@ Creates a new stream for reading and writing data using `stream` .
 
 
 Reads the content of the stream and return it as an instance of
-[[XmlDomDocument|serializer.xmldomstream#XmlDomDocument]]. If the content of the stream is not a valid XML, an
-instance of [[DocumentStream.InvalidDocument|serializer.documentstream#DocumentStreamInvalidDocument]] is raised.
+[XmlDomDocument](serializer.xmldomstream#XmlDomDocument). If the content of the stream is not a valid XML, an
+instance of [DocumentStream.InvalidDocument](serializer.documentstream#DocumentStreamInvalidDocument) is raised.
 
 
 ## XmlDomStream.setHandle

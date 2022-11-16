@@ -3,7 +3,7 @@
 `load serializer.textstream`
 
 
-This module provides the [[TextStream|serializer.textstream#TextStream]] class which implement a stream
+This module provides the [TextStream](serializer.textstream#TextStream) class which implement a stream
 interface for reading and writing text on any kind of object.
 
 
@@ -55,7 +55,7 @@ is UTF-8) before it is written to the stream.
 
 Reads a word from the stream and stores it in `data` , then returns a
 reference to the stream. Words are separated by whitespace (i.e., all
-characters for which [[isSpace|mint.string#isSpace]] returns `true` ).
+characters for which [isSpace](mint.string#isSpace) returns `true` ).
 
 Leading whitespace are skipped.
 
@@ -100,12 +100,12 @@ If the object provides all the methods of a stream object (`readChar` ,
 are directly used by the class.
 
 If the object provides at least `read` and `write` methods, the object
-is used through an instance of [[BufferedStream|serializer.bufferedstream#BufferedStream]]. The `read` method can
+is used through an instance of [BufferedStream](serializer.bufferedstream#BufferedStream). The `read` method can
 also be replaced by a `readString` and a `readDataStream` or `readUInt8`
 method.
 
 If the object does not provides any of that methods, it is used through
-an instance of [[StringStream|serializer.stringstream#StringStream]].
+an instance of [StringStream](serializer.stringstream#StringStream).
 
 
 ## TextStream.read
@@ -150,7 +150,7 @@ Returns an iterator on each remaining lines of the stream.
 
 
 Reads a word from the stream, and returns it as a string. Words are
-separated by whitespace (i.e., all characters for which [[isSpace|mint.string#isSpace]]
+separated by whitespace (i.e., all characters for which [isSpace](mint.string#isSpace)
 returns `true` ).
 
 Leading whitespace are skipped.

@@ -82,7 +82,7 @@ Global terminal instance
 `def (self, data)`
 
 
-Writes `data` to [[System.stdin|system.terminal#Systemstdin]], and returns a reference to the
+Writes `data` to [System.stdin](system.terminal#Systemstdin), and returns a reference to the
 stream.
 
 
@@ -91,7 +91,7 @@ stream.
 `def (self, data)`
 
 
-Reads a all remaining data in [[System.stdin|system.terminal#Systemstdin]] and stores it in `data` ,
+Reads a all remaining data in [System.stdin](system.terminal#Systemstdin) and stores it in `data` ,
 then returns a reference to the terminal.
 
 
@@ -281,7 +281,7 @@ Changes the current printer background color to yellow.
 `def (self, delim = '\n')`
 
 
-Reads all remaining data from [[System.stdin|system.terminal#Systemstdin]], and returns it as a
+Reads all remaining data from [System.stdin](system.terminal#Systemstdin), and returns it as a
 string.
 
 
@@ -290,7 +290,7 @@ string.
 `def (self)`
 
 
-Reads the next character from [[System.stdin|system.terminal#Systemstdin]], and returns it as a
+Reads the next character from [System.stdin](system.terminal#Systemstdin), and returns it as a
 string. Data is read until a valid character is read or if the end
 of input is detected.
 
@@ -300,7 +300,7 @@ of input is detected.
 `def (self)`
 
 
-Reads the next line from [[System.stdin|system.terminal#Systemstdin]], and returns it as a string.
+Reads the next line from [System.stdin](system.terminal#Systemstdin), and returns it as a string.
 Data is read until a `'\n'` character is read or if the end of
 input is detected.
 
@@ -310,8 +310,8 @@ input is detected.
 `def (self)`
 
 
-Reads a word from [[System.stdin|system.terminal#Systemstdin]], and returns it as a string. Words
-are separated by whitespace (i.e., all characters for which [[isSpace|mint.string#isSpace]]
+Reads a word from [System.stdin](system.terminal#Systemstdin), and returns it as a string. Words
+are separated by whitespace (i.e., all characters for which [isSpace](mint.string#isSpace)
 returns `true` ).
 
 Leading whitespace are skipped.
@@ -363,10 +363,10 @@ Changes the current printer foreground color to white.
 `def (self, data)`
 
 
-Writes the content of `data` to [[System.stdout|system.terminal#Systemstdout]]. Returns the number
+Writes the content of `data` to [System.stdout](system.terminal#Systemstdout). Returns the number
 of bytes that were actually written.
 
-An instance of [[SystemError|exception.system#SystemError]] is raised on error.
+An instance of [SystemError](exception.system#SystemError) is raised on error.
 
 
 ## System.Terminal.writeError
@@ -374,10 +374,10 @@ An instance of [[SystemError|exception.system#SystemError]] is raised on error.
 `def (self, data)`
 
 
-Writes the content of `data` to [[System.stderr|system.terminal#Systemstderr]]. Returns the number
+Writes the content of `data` to [System.stderr](system.terminal#Systemstderr). Returns the number
 of bytes that were actually written.
 
-An instance of [[SystemError|exception.system#SystemError]] is raised on error.
+An instance of [SystemError](exception.system#SystemError) is raised on error.
 
 
 ## System.Terminal.yellow

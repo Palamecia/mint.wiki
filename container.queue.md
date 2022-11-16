@@ -3,7 +3,7 @@
 `load container.queue`
 
 
-This module provides the [[Queue|container.queue#Queue]] class which store objects and retrives them
+This module provides the [Queue](container.queue#Queue) class which store objects and retrives them
 with the first in first out logic.
 
 
@@ -12,7 +12,7 @@ with the first in first out logic.
 ## Queue
 
 
-This class create a queue based on a [[LinkedList|container.linkedlist#LinkedList]] which stores a set of
+This class create a queue based on a [LinkedList](container.linkedlist#LinkedList) which stores a set of
 values.
 
 A queue is a first in, first out (FIFO) structure. Elements are added to the
@@ -48,7 +48,7 @@ Returns `true` if the queue is empty; otherwise returns `false` .
 `def (self)`
 
 
-Creates a new instance of [[Queue|container.queue#Queue]]. The created queue is empty.
+Creates a new instance of [Queue](container.queue#Queue). The created queue is empty.
 
 
 ## Queue.pop

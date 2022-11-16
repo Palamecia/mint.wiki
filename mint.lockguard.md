@@ -3,8 +3,8 @@
 `load mint.lockguard`
 
 
-This module provides the [[LockGuard|mint.lockguard#LockGuard]] class which allow to perform a scoped
-[[System.Mutex|system.mutex#SystemMutex]] lock.
+This module provides the [LockGuard](mint.lockguard#LockGuard) class which allow to perform a scoped
+[System.Mutex](system.mutex#SystemMutex) lock.
 
 
 # Classes
@@ -13,7 +13,7 @@ This module provides the [[LockGuard|mint.lockguard#LockGuard]] class which allo
 
 
 This class provides a scoped lock mecanisme. It allows to ensure that the
-[[System.Mutex|system.mutex#SystemMutex]] lock is released after a function call.
+[System.Mutex](system.mutex#SystemMutex) lock is released after a function call.
 
 Example :
 ```mint

@@ -5,5 +5,5 @@
 
 # Classes
 
-* [[Network.Ftp.Client|network.protocols.ftp.client#NetworkFtpClient]]
+* [Network.Ftp.Client](network.protocols.ftp.client#NetworkFtpClient)
 

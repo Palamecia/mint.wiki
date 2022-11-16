@@ -3,7 +3,7 @@
 `load system.locale`
 
 
-This module provides the [[System.Locale|system.locale#SystemLocale]] class which provides access to the
+This module provides the [System.Locale](system.locale#SystemLocale) class which provides access to the
 locale informations.
 
 
@@ -42,7 +42,7 @@ date and time informations to string.
 ## System.Month
 
 
-This enum provides the month values as returned by [[System.Date.getMonth|system.date#SystemDategetMonth]].
+This enum provides the month values as returned by [System.Date.getMonth](system.date#SystemDategetMonth).
 
 
 | Constant | Value | Description |
@@ -63,8 +63,8 @@ This enum provides the month values as returned by [[System.Date.getMonth|system
 ## System.WeekDay
 
 
-This enum provides the day of week values as returned by [[System.TimeZone.weekDayFromSeconds|system.timezone#SystemTimeZoneweekDayFromSeconds]]
-or [[System.TimeZone.weekDayFromMilliseconds|system.timezone#SystemTimeZoneweekDayFromMilliseconds]].
+This enum provides the day of week values as returned by [System.TimeZone.weekDayFromSeconds](system.timezone#SystemTimeZoneweekDayFromSeconds)
+or [System.TimeZone.weekDayFromMilliseconds](system.timezone#SystemTimeZoneweekDayFromMilliseconds).
 
 
 | Constant | Value | Description |
@@ -185,7 +185,7 @@ Returns the locale used by this application.
 `def (const self, type = System.DateType.DateAndTime)`
 
 
-Returns the localized format string for [[System.Date.toString|system.date#SystemDatetoString]], in the
+Returns the localized format string for [System.Date.toString](system.date#SystemDatetoString), in the
 format specified by `type` .
 
 
@@ -196,7 +196,7 @@ format specified by `type` .
 
 Returns the localized name of the `day` , in the format specified by `type` .
 
-The value of `day` can be a value from the [[System.WeekDay|system.locale#SystemWeekDay]] enum.
+The value of `day` can be a value from the [System.WeekDay](system.locale#SystemWeekDay) enum.
 
 
 ## System.Locale.g_lib
@@ -234,7 +234,7 @@ Internal locale informations.
 
 Returns the localized name of `month` , in the format specified by `type` .
 
-The value of `month` can be a value from the [[System.Month|system.locale#SystemMonth]] enum.
+The value of `month` can be a value from the [System.Month](system.locale#SystemMonth) enum.
 
 
 ## System.Locale.name
@@ -249,7 +249,7 @@ Internal locale name.
 
 
 Creates a new object for the locale identified by `desc` . The `desc`
-parameter must be a valid locale name or an instance of [[System.Locale|system.locale#SystemLocale]].
+parameter must be a valid locale name or an instance of [System.Locale](system.locale#SystemLocale).
 
 
 ## System.Locale.pmName
@@ -268,7 +268,7 @@ the conventions of the 12-hour clock.
 
 Changes the locale used by this application to `locale` .
 
-An instance of [[SystemError|exception.system#SystemError]] is raised on error.
+An instance of [SystemError](exception.system#SystemError) is raised on error.
 
 
 ## System.Month.April

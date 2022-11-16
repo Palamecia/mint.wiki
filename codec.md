@@ -10,11 +10,11 @@ perform data types checks and conversions.
 
 # Enums
 
-* [[Codec.Iconv.State|codec.iconv#CodecIconvState]]
+* [Codec.Iconv.State](codec.iconv#CodecIconvState)
 
 # Classes
 
-* [[Codec.Iconv|codec.iconv#CodecIconv]]
-* [[Codec.Iconv.InvalidByteSequence|codec.iconv#CodecIconvInvalidByteSequence]]
-* [[Codec.MimeTypes|codec.mimetypes#CodecMimeTypes]]
+* [Codec.Iconv](codec.iconv#CodecIconv)
+* [Codec.Iconv.InvalidByteSequence](codec.iconv#CodecIconvInvalidByteSequence)
+* [Codec.MimeTypes](codec.mimetypes#CodecMimeTypes)
 

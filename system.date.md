@@ -3,8 +3,8 @@
 `load system.date`
 
 
-This module provides the [[System.Date|system.date#SystemDate]] class which allow interactions with the
-system date and time for one specific [[System.TimeZone|system.timezone#SystemTimeZone]] or for modification of
+This module provides the [System.Date](system.date#SystemDate) class which allow interactions with the
+system date and time for one specific [System.TimeZone](system.timezone#SystemTimeZone) or for modification of
 the system date and time.
 
 
@@ -96,7 +96,7 @@ the same time point; otherwise returns `false` .
 `def (self, ndays)`
 
 
-Returns a new instance of [[System.Date|system.date#SystemDate]] containing a date `ndays`
+Returns a new instance of [System.Date](system.date#SystemDate) containing a date `ndays`
 later than the date of this object (or earlier if `ndays` is
 negative).
 
@@ -106,7 +106,7 @@ negative).
 `def (self, nhours)`
 
 
-Returns a new instance of [[System.Date|system.date#SystemDate]] containing a date `nhours`
+Returns a new instance of [System.Date](system.date#SystemDate) containing a date `nhours`
 hours later than the date of this object (or earlier if `nhours` is
 negative).
 
@@ -116,7 +116,7 @@ negative).
 `def (self, nmilliseconds)`
 
 
-Returns a new instance of [[System.Date|system.date#SystemDate]] containing a date
+Returns a new instance of [System.Date](system.date#SystemDate) containing a date
 `nmilliseconds` milliseconds later than the date of this object (or
 earlier if `nmilliseconds` is negative).
 
@@ -126,7 +126,7 @@ earlier if `nmilliseconds` is negative).
 `def (self, nminutes)`
 
 
-Returns a new instance of [[System.Date|system.date#SystemDate]] containing a date `nminutes`
+Returns a new instance of [System.Date](system.date#SystemDate) containing a date `nminutes`
 minutes later than the date of this object (or earlier if `nminutes`
 is negative).
 
@@ -136,7 +136,7 @@ is negative).
 `def (self, nmonths)`
 
 
-Returns a new instance of [[System.Date|system.date#SystemDate]] containing a date `nmonths`
+Returns a new instance of [System.Date](system.date#SystemDate) containing a date `nmonths`
 months later than the date of this object (or earlier if `nmonths` is
 negative).
 
@@ -146,7 +146,7 @@ negative).
 `def (self, nseconds)`
 
 
-Returns a new instance of [[System.Date|system.date#SystemDate]] containing a date `nseconds`
+Returns a new instance of [System.Date](system.date#SystemDate) containing a date `nseconds`
 seconds later than the date of this object (or earlier if `nseconds`
 is negative).
 
@@ -156,7 +156,7 @@ is negative).
 `def (self, nyears)`
 
 
-Returns a new instance of [[System.Date|system.date#SystemDate]] containing a date `nyears`
+Returns a new instance of [System.Date](system.date#SystemDate) containing a date `nyears`
 years later than the date of this object (or earlier if `nyears` is
 negative).
 
@@ -166,7 +166,7 @@ negative).
 `def ()`
 
 
-Returns the current date and time as an instance of [[System.Date|system.date#SystemDate]].
+Returns the current date and time as an instance of [System.Date](system.date#SystemDate).
 
 
 ## System.Date.daysIn
@@ -199,7 +199,7 @@ Returns the number of days in the year for this date.
 
 `none`
 
-Global instance of [[System.Date|system.date#SystemDate]] for epoch (1970-01-01T00:00:00Z).
+Global instance of [System.Date](system.date#SystemDate) for epoch (1970-01-01T00:00:00Z).
 
 ## System.Date.g_lib
 
@@ -260,7 +260,7 @@ The month-number is a number between 1 and 12 as follow :
 * 11 = "November"
 * 12 = "December"
 
-The [[System.Month|system.locale#SystemMonth]] enum can be used to check returned values.
+The [System.Month](system.locale#SystemMonth) enum can be used to check returned values.
 
 
 ## System.Date.getSeconds
@@ -276,7 +276,7 @@ Returns the second part (0 to 59) of the time.
 `def (const self)`
 
 
-Returns the instance of [[System.TimeZone|system.timezone#SystemTimeZone]] used by this date.
+Returns the instance of [System.TimeZone](system.timezone#SystemTimeZone) used by this date.
 
 
 ## System.Date.getWeekDay
@@ -295,7 +295,7 @@ The weekday is a number between 0 and 6 as follow :
 * 5 = "Friday"
 * 6 = "Saturday"
 
-The [[System.WeekDay|system.locale#SystemWeekDay]] enum can be used to check returned values.
+The [System.WeekDay](system.locale#SystemWeekDay) enum can be used to check returned values.
 
 
 ## System.Date.getWeekNumber
@@ -346,7 +346,7 @@ returns `false` .
 
 
 Creates a new instance for the current date and time with the current
-[[System.TimeZone|system.timezone#SystemTimeZone]].
+[System.TimeZone](system.timezone#SystemTimeZone).
 
 
 `def (self, desc)`
@@ -354,14 +354,14 @@ Creates a new instance for the current date and time with the current
 
 Creates a new instance for the date and time described by `desc` .
 
-If `desc` is an instance of [[System.Date|system.date#SystemDate]], this instance is returned.
+If `desc` is an instance of [System.Date](system.date#SystemDate), this instance is returned.
 
 If `desc` is a number, it is used as an unix timestamp to get the date
 and time (i.e. the amount of seconds since 1970-01-01T00:00:00Z). The
-current [[System.TimeZone|system.timezone#SystemTimeZone]] is used.
+current [System.TimeZone](system.timezone#SystemTimeZone) is used.
 
 If `desc` is a string, it is used as an ISO-8601 description of the
-date and time. The [[System.TimeZone|system.timezone#SystemTimeZone]] is selected from the informations
+date and time. The [System.TimeZone](system.timezone#SystemTimeZone) is selected from the informations
 provided by the string or is UTC if not specified.
 
 If `desc` provides a `toDate` method, this method is used to create
@@ -383,8 +383,8 @@ parameters.
 * `sec` is the amount of seconds of the time and must be a number between 0 and 60.
 * `ms` is the amount of milliseconds of the time and must be a number between 0 and 999.
 
-This informations are expressed relativelty to the [[System.TimeZone|system.timezone#SystemTimeZone]]
-described by the `timezone` parameter. The current [[System.TimeZone|system.timezone#SystemTimeZone]]
+This informations are expressed relativelty to the [System.TimeZone](system.timezone#SystemTimeZone)
+described by the `timezone` parameter. The current [System.TimeZone](system.timezone#SystemTimeZone)
 is used if the parameter is not provided. This instance is also used
 by the object.
 
@@ -396,7 +396,7 @@ by the object.
 
 Sets the system's current date and time to `date` .
 
-An instance of [[SystemError|exception.system#SystemError]] is raised on error.
+An instance of [SystemError](exception.system#SystemError) is raised on error.
 
 
 ## System.Date.setDay
@@ -513,18 +513,18 @@ Returns the date as a string. The `format` parameter determines the
 format of the result string. The `locale` parameter is used to get
 the localized name for days and month.
 
-If `format` is an instance of [[System.Locale|system.locale#SystemLocale]], the format string is
-retrieved from a call to [[System.Locale.dateFormat|system.locale#SystemLocaledateFormat]]. The `locale`
+If `format` is an instance of [System.Locale](system.locale#SystemLocale), the format string is
+retrieved from a call to [System.Locale.dateFormat](system.locale#SystemLocaledateFormat). The `locale`
 parameter is ignored and this value is used instead.
 
 If `format` is `none` , the format is retrieved from a call to
-[[System.Locale.dateFormat|system.locale#SystemLocaledateFormat]] on the `locale` parameter. If the `locale`
-parameter is not provided, the locale retrieved by [[System.Locale.current|system.locale#SystemLocalecurrent]]
+[System.Locale.dateFormat](system.locale#SystemLocaledateFormat) on the `locale` parameter. If the `locale`
+parameter is not provided, the locale retrieved by [System.Locale.current](system.locale#SystemLocalecurrent)
 is used instead.
 
 In other cases, the `format` parameter is used as the format string.
 If the `locale` parameter is not provided, the locale retrieved by
-[[System.Locale.current|system.locale#SystemLocalecurrent]] is used instead.
+[System.Locale.current](system.locale#SystemLocalecurrent) is used instead.
 
 The format string can use the following specifiers :
 | Specifier | Output | Example |
