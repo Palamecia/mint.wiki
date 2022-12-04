@@ -1,81 +1,57 @@
-# Module
+# Module `test.suite`
+
+## Description
 
 `load test.suite`
 
-
 This module provides the [Test.Suite](test.suite#TestSuite) class which schedule tests.
 
-
-# Packages
+## Packages
 
 * [[Test|Package Test]]
 
-# Classes
+## Classes
 
-## Test.Suite
-
+### Test.Suite
 
 This singleton schedule tests implemented in classes derived from [Test.Case](test.case#TestCase).
 
-
-### Members
+#### Public members
 
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
-| `-`  | [filter](#TestSuitefilter) | Internal test class filter. |
-| `-` `@`  | [g_instance](#TestSuiteg_instance) | Global instance. |
-| `+` `@` `const`  | [instance](#TestSuiteinstance) | Return the global Test.Suite instance.  |
-| `+` `const`  | [list](#TestSuitelist) | List attached tests on the standard output.  |
-| `~` `const`  | [new](#TestSuitenew) | Internal constructor. |
-| `+` `const`  | [run](#TestSuiterun) | Run attached Test.Cases.  |
+| `const`  | [list](#TestSuitelist) | List attached tests on the standard output.  |
+| `const`  | [run](#TestSuiterun) | Run attached `Test.Suite.Test.Case`s.  |
+
+#### Private members
+
+| Modifiers | Member | Description |
+|-----------|--------|-------------|
+| `final`  | [filter](#TestSuitefilter) | Internal test class filter.  |
 
 
-# Descriptions
 
-## Test.Suite.filter
+## Descriptions
+
+### Test.Suite.filter
 
 `/.*/`
 
 Internal test class filter.
 
-## Test.Suite.g_instance
-
-`none`
-
-Global instance.
-
-## Test.Suite.instance
-
-`def ()`
-
-
-Return the global [Test.Suite](test.suite#TestSuite) instance.
-
-
-## Test.Suite.list
+### Test.Suite.list
 
 `def (self)`
-
 
 List attached tests on the standard output.
 
-
-## Test.Suite.new
-
-`none`
-
-Internal constructor.
-
-## Test.Suite.run
+### Test.Suite.run
 
 `def (self)`
 
-
 Run attached [Test.Case](test.case#TestCase)s.
 
-
 `def (self, args)`
-
 
 Loads each modules with a name that match `/test-.*\.mn/` in the
 module's directory and run attached [Test.Case](test.case#TestCase)s.
@@ -91,5 +67,4 @@ Options:
   --list                 List the names of all tests instead of running them.
   -h, --help             Print this message and exit.
 ```
-
 

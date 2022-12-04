@@ -1,32 +1,66 @@
-# About mint
+# Introduction
 
-Mint is an object oriented scripting language. The file extension of a mint script is `.mn`.
+## About mint
 
-# Run mint
+Mint is an object-oriented scripting language. The file extension for a mint script is `.mn`.
 
-Mint can be run in interactive mode by launching mint without arguments :
-```
-$ mint
-```
+## Running mint
 
-Mint can also run a script file by launching mint with the path to the file and optionals script arguments :
-```
-$ mint ./my-script.mn arg1 arg2 arg3
+Mint can be run in REPL mode by simply launching mint without any arguments:
+
+```shell
+mint
 ```
 
-Or run a script in line with the `--exec` option :
+Alternatively, mint can run a script file by providing the path to the file along with optional script arguments:
+
+```shell
+mint ./my-script.mn arg1 arg2 arg3
 ```
-$ mint --exec "print { 'Hello world !\n' }"
+
+A directory can be given instead of a script file. Mint then runs the `main.mn` file of this directory. The directory is added to the places where [[modules|Work-with-modules]] are searched, so that the application can load its own modules.
+
+```shell
+mint ./my-app arg1 arg2
 ```
 
-# Syntax
+```
+my-app/
+├── main.mn         # the script run by mint
+└── my-app/
+    └── tools.mn    # loaded with `load my-app.tools`
+```
 
-A mint script is a sequence of instructions separated with the line feed character. A `\` character can be added before a line feed character to continue the sequence of instructions to the next line. A mint script can also contains blocks delimited by braces (started with `{` and finished with `}`).
+Mint distinguishes a name from a path in the same way a shell does. A path (`./my-app`, `../my-app` or an absolute path) designates a script file or a directory that is run as described above. A name alone (`mint my-app`) is searched among the installed applications, in the `lib/mint-scripts` directory of the installation. You can also use the `MINT_SCRIPT_PATH` environment variable to specify additional search paths.
 
-Mint use UTF-8 as character encoding, therefore a mint script can only contain ASCII or UTF-8 characters.
+```shell
+mint ./my-app   # the file or the directory my-app of the current directory
+mint my-app     # the installed application my-app
+```
 
-Mint use a C++ like comment syntax. A comment can be stared with `//` and continue until the end of the line or be started with `/*` and ended with `*/`. A line starting with `#!` is also a comment (useful to add a shebang).
+If nothing matches, mint stops with the error `parameter 'my-app' is not valid`, as for any parameter that it does not handle.
 
-# Garbage collector
+It's also possible to run a script inline with the `--exec` option:
 
-Mint use a garbage collector to automatically handle memory deallocation. This garbage collector use reference counting and a mark and sweep algorithm to handle reference cycles. In order to reduce computation time, garbage collection with the mark and sweep algorithm only occur when a thread has finished. The collection can also be started manually using the [[mint.garbagecollector]] module.
+```shell
+mint --exec "print('Hello world !\n')"
+```
+
+## Syntax
+
+A mint script is a sequence of instructions separated by the line feed character. A `\` character can be added before a line feed character to continue the sequence of instructions onto the next line. Additionally, a mint script can contain blocks delimited by braces (started with `{` and finished with `}`).
+
+Mint uses UTF-8 as its character encoding, therefore a mint script can only contain ASCII or UTF-8 characters.
+
+Mint employs a C++-like comment syntax. A comment can begin with `//` and continue until the end of the line, or be enclosed between `/*` and `*/`. A line starting with `#!` is also considered a comment (useful for adding a shebang).
+
+## Garbage Collector
+
+Mint utilizes a garbage collector to automatically handle memory deallocation. This garbage collector uses reference counting and a mark-and-sweep algorithm to handle reference cycles. To reduce computation time, garbage collection with the mark-and-sweep algorithm only occurs when a thread has finished. The collection can also be initiated manually using the [[mint.garbage-collector]] module.
+
+---
+
+<div align="right">
+[[Quick tour »|Quick-tour]]
+</div>
+

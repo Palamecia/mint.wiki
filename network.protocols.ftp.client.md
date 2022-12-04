@@ -1,29 +1,23 @@
-# Module
+# Module `network.protocols.ftp.client`
+
+## Description
 
 `load network.protocols.ftp.client`
 
-
-
-# Packages
+## Packages
 
 * [[Network|Package Network]]
 * [[Network.Ftp|Package Network.Ftp]]
 
-# Classes
+## Classes
 
-## Network.Ftp.Client
+### Network.Ftp.Client
 
-
-
-### Inherits
+#### Inherits
 
 * [Protocol](Protocol)
 
-### Members
-
-| Modifiers | Member | Description |
-|-----------|--------|-------------|
 
 
-# Descriptions
+## Descriptions
 

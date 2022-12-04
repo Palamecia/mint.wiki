@@ -1,57 +1,62 @@
-User defined types are custom types that can be described. They allow to describe custom values, data structures and behaviours. There is two kind of user defined types :
-* [[Enumerations|User defined types#Enumerations]]
-* [[Classes|User defined types#Classes]]
+# User-defined types
 
-Once defined, those types can be used like others [[built-in types|Built in types]].
+User-defined types are custom types that allow for the description of custom values, data structures, and behaviors. There are two kinds of user-defined types:
 
-> **Note** : if a type is defined in a [[control structure|Control-structures]], the type will be effectively defined only if the definition script is executed.
+* [[Enumerations|User-defined-types#Enumerations]]
+* [[Classes|User-defined-types#Classes]]
 
-# Enumerations
+Once defined, these types can be used like other [[built-in types|Built-in-types]].
 
-The enumerations are the most simple type definitions. They only provide a list of [[global constant values|Variables#access-modifiers]]. The definition of an enumeration is introduced by the `enum` keyword followed by a name corresponding to the type name. The definition open a bloc of constants definitions.
+> [!NOTE]
+> If a type is defined within a [[control structure|Control-structures]], the type will be effectively defined only if the definition script is executed.
 
-Example :
-```mint
+## Enumerations
+
+Enumerations are the simplest type definitions, providing only a list of [[global constant values|Modifiers#access-modifiers]].
+
+The definition of an enumeration is introduced by the `enum` keyword followed by a name corresponding to the type name. The definition opens a block of constant definitions.
+
+```mn
 enum MyEnum {
 }
 ```
 
-The constants are defined in the bloc with a list of [[symbol names|Variables]]. The `=` operator can follow the name to set the value of the constant. The value must be a [[number|Built-in-types#number]]. If no value is given, a value is automatically setted by adding one to the previous value inserted. If no previous value was inserted, `0` is used.
+Constants are defined within the block using a list of [[symbol names|Variables]]. The `=` operator can follow the name to set the value of the constant. The value must be a [[number|Built-in-types-number]]. If no value is given, a value is automatically set by adding one to the previous value inserted. If no previous value was inserted, `0` is used.
 
-Example :
-```mint
+```mn
 enum MyEnum {
-    first       // give 0
-    second = 5  // give 5
-    third       // give 6
+    first       // gives 0
+    second = 5  // gives 5
+    third       // gives 6
 }
 ```
 
-> **Note** : the `is` [[operator|Arithmetic-operations#comparison-operators]] can be used to check if the value of a variable is a constant of an enumeration.
+> [!TIP]
+> The `is` [[operator|Arithmetic-operations#comparison-operators]] can be used to check if the value of a variable is a constant of an enumeration.
 
-# Classes
+## Classes
 
-Classes describe a list of member [[symbols|Variables]] that will be associated with each instance of the class. Each member have a [[visibility|User defined types#Members visibility]] and a [[value|User defined types#Members value]]. A class definition is introduced by the `class` keyword followed by a name corresponding to the type name. The `:` operator can be optionally added to introduce a list of [[base classes|User defined types#Inheritance]]. The definition open a bloc of members definitions.
+Classes describe a list of member [[symbols|Variables]] that will be associated with each instance of the class. Each member has a [[visibility|User-defined-types#Members visibility]] and a [[value|User-defined-types#Members value]].
 
-Example :
-```mint
+A class definition is introduced by the `class` keyword followed by a name corresponding to the type name. The `:` operator can optionally be added to introduce a list of [[base classes|User-defined-types#Inheritance]]. The definition opens a block of member definitions.
+
+```mn
 class MyClass {
 }
 ```
 
-## Members visibility
+### Members visibility
 
-Members visibility modifiers can be added next to [[access modifiers|Variables#access-modifiers]]. They change the accessibility of the member depending on the [[context|Function-definition#context]]. By default, each member can be accessed from anywhere.
+Members visibility modifiers can be added before [[access modifiers|Modifiers#access-modifiers]]. They change the accessibility of the member depending on the [[context|Function-definition#context]]. By default, each member can be accessed from anywhere.
 
-The following visibility modifiers can by added on any member :
+The following visibility modifiers can be added to any member:
 
-* `+` (**public**) : the member can be accessed from anywhere. This is the default.
-* `#` (**protected**) : the member can only be accessed from inside the class or from a [[derived or base class|User defined types#Inheritance]].
-* `-` (**private**) : the member can only be accessed from inside the class.
-* `~` (**package**) : the member can only be accessed from the same [[package|Built-in-types#package]].
+* `+` (**public**): The member can be accessed from anywhere. This is the default.
+* `#` (**protected**): The member can only be accessed from inside the class or from a [[derived or base class|User-defined-types#Inheritance]].
+* `-` (**private**): The member can only be accessed from inside the class.
+* `~` (**package**): The member can only be accessed from the same [[package|Built-in-types-package]].
 
-Example :
-```mint
+```mn
 class MyClass {
     publicMember
     + otherPublicMember
@@ -63,14 +68,14 @@ class MyClass {
 }
 ```
 
-> **Note** : Members with a global access modifier initialized to [[none|Built-in-types#none]] have a special behaviour. They can be accessed from anywhere regardless to the visibility modifier used until its value is initialized.
+> [!IMPORTANT]
+> Members with a global access modifier initialized to [[none|Built-in-types-none]] have a special behavior. They can be accessed from anywhere regardless of the visibility modifier used until their value is initialized.
 
-## Members value
+### Members value
 
-Each member of a class have a value. The `=` operator can follow the member name to initialize this value. If no value is given, the [[none|Built-in-types#none]] value is used.
+Each member of a class has a value. The `=` operator can follow the member name to initialize this value. If no value is given, the [[none|Built-in-types-none]] value is used.
 
-Example :
-```mint
+```mn
 class MyClass {
     member1 = 0
     member2 = 'text'
@@ -78,73 +83,98 @@ class MyClass {
 }
 ```
 
-The member definition block has no [[context|Function-definition#context]]. Therefore, no variable or user defined type can be used to initialize a member. The [[null|Built-in-types#null]] value can then be used as a place holder before the initialisation of the member in the [[constructor|User defined types#Constructor and destructor]].
+The member definition block has no [[context|Function-definition#context]]. Therefore, no variable or user-defined type can be used to initialize a member. The [[null|Built-in-types-null]] value can then be used as a placeholder before the initialization of the member in the [[constructor|User-defined-types#Constructor and destructor]].
 
-> **Note** : it is recommended to use the [[null|Built-in-types#null]] value for members that will be initialized later like in a [[constructor|User defined types#Constructor and destructor]] or in an update method and the [[none|Built-in-types#none]] value for optional members like callbacks or handlers.
+> [!NOTE]
+> It is recommended to use the [[null|Built-in-types-null]] value for members that will be initialized later, like in a [[constructor|User-defined-types#Constructor and destructor]] or in an update method, and the [[none|Built-in-types-none]] value for optional members like callbacks or handlers.
 
-### Values from built-in type
+#### Values from built-in type
 
-Any [[built-in type|Built-in-types]] can be used as member value. However, as the member definition block has no [[context|Function-definition#context]], some special condition apply to some types.
+Any [[built-in type|Built-in-types]] can be used as a member value. However, as the member definition block has no [[context|Function-definition#context]], some special conditions apply to some types:
 
-* The [[array|Built-in-types#array]] and [[hash|Built-in-types#hash]] values can only be empty. Values can be added in the [[constructor|User defined types#Constructor and destructor]]. Members using the [[iterator|Built-in-types#iterator]] type must also be initialized in the [[constructor|User defined types#Constructor and destructor]].
-* Members using the [[package|Built-in-types#package]] type must be initialized in the [[constructor|User defined types#Constructor and destructor]] because no package is accessible in the member definition block.
-* Members using the [[function|Built-in-types#function]] type can not use the [[capture parameter list|Function-definition#Capture-parameter-list]] mechanism. If a capture list must be used, the member must be initialized in the [[constructor|User defined types#Constructor and destructor]]. The [[call parameter list|Function-definition#Call-parameter-list]] can not use [[variables|Variables]] for parameters default value.
-* Members using the [[library|Built-in-types#library]] type can not use [[variables|Variables]] for the library path. Members using the [[libobject|Built-in-types#libobject]] type must be initialized in the [[constructor|User defined types#Constructor and destructor]] because no library is accessible in the member definition block.
+* The [[array|Built-in-types-array]] and [[hash|Built-in-types-hash]] values can only be empty. Values can be added in the [[constructor|User-defined-types#Constructor and destructor]]. Members using the [[iterator|Built-in-types-iterator]] type must also be initialized in the [[constructor|User-defined-types#Constructor and destructor]].
+* Members using the [[package|Built-in-types-package]] type must be initialized in the [[constructor|User-defined-types#Constructor and destructor]] because no package is accessible in the member definition block.
+* Members using the [[function|Built-in-types-function]] type cannot use the [[capture parameter list|Function-definition#Capture-parameter-list]] mechanism. If a capture list must be used, the member must be initialized in the [[constructor|User-defined-types#Constructor and destructor]]. The [[call parameter list|Function-definition#Call-parameter-list]] cannot use [[variables|Variables]] for parameter default value.
+* Members using the [[library|Built-in-types-library]] type cannot use [[variables|Variables]] for the library path. Members using the [[libobject|Built-in-types-libobject]] type must be initialized in the [[constructor|User-defined-types#Constructor and destructor]] because no library is accessible in the member definition block.
 
-### User defined member types
+#### User defined member types
 
-Classes can also contains other user defined types as [[global|Variables#access-modifiers]] members. Those types can use the [[visibility|User-defined-types#Members visibility]] mechanism and are introduced by the corresponding keyword.
+Classes can also contain other user-defined types as [[global|Modifiers#access-modifiers]] members. Those types can use the [[visibility|User-defined-types#Members visibility]] mechanism and are introduced by the corresponding keyword.
 
-Example :
-```mint
+```mn
 class MyClass {
-    enum MyEnum {
-    }
+    enum MyEnum {}
 
-    class MyChildClass {
-    }
+    class MyChildClass {}
 
-    - class MyPrivateClass {
-    }
+    - class MyPrivateClass {}
 }
 ```
 
-### Methods
+#### Methods
 
-Members using the [[function|Built-in-types#function]] type are called methods. Non [[global|Variables#access-modifiers]] methods must have at least one parameter. This first parameter will be used to store the object [[instance|User-defined-types#Instantiation]].
+Members using the [[function|Built-in-types-function]] type are called methods. Non-[[global|Modifiers#access-modifiers]] methods must have at least one parameter. This first parameter will be used to store the object [[instance|User-defined-types#Instantiation]].
 
-> **Note** : by convention, the first parameter of a method is named `self`, but any name can be used.
+> [!NOTE]
+> By convention, the first parameter of a method is named `self`, but any name can be used.
 
-As a [[function|Built-in-types#function]] value can have several associated blocks, the `+=` operator can be used to add a bloc to a function member.
+As a [[function|Built-in-types-function]] value can have several associated blocks, the `+=` operator can be used to add a block to a method. The method must have been declared before, in the same class, with the `=` operator or the `def` keyword.
 
-Example :
-```mint
+```mn
 class MyClass {
     method = def (self) {}
     method += def (self, value) {}
 }
 ```
 
+Declaring a member twice with the `=` operator is an error, even if the blocks have different parameters: the `+=` operator tells that adding a block is intended.
+
+```mn
+class MyClass {
+    method = def (self) {}
+    method = def (self, value) {}    // error, member 'method' is already declared; use '+=' to add a block
+}
+```
+
 The `def` keyword can also be placed before the member name to create a method. In this case, the method will be automatically created or extended.
 
-Example :
-```mint
+```mn
 class MyClass {
     def method(self) {}
     def method(self, value) {}
 }
 ```
 
-## Constructor and destructor
+The blocks of a method must have different numbers of parameters:
 
-Classes can have two special members `new` and `delete`.
+```mn
+class MyClass {
+    def method(self, a) {}
+    def method(self, b) {}    // error, method 'method' is already defined with 2 parameters
+}
+```
 
-The `new` member is called constructor. When a new [[instance|User defined types#Instantiation]] of the class is created, this member is [[called|Arithmetic-operations#function-call]]. The returned value is then used as the new instance.
+> [!NOTE]
+> The `+=` operator only extends a method declared in the same class. It accepts modifiers, which must be identical to those of the other blocks of the method.
 
-The call parameter list of the constructor starts with the instance of the object being created. This instance is only initialized with the values associated to the class members. Additional parameters can follow and must then be passed when the class is [[instantiated|User defined types#Instantiation]].
+> [!NOTE]
+> By default, methods are re-bindable. Which mean, the associated function can be changed on the instance using the `=` operator. To make methods non re-bindable, they should be declared `const`.
+> 
+> ```mn
+> class MyClass {
+>     const def method(self) {}
+> }
+> ```
 
-Example :
-```mint
+### Constructor and destructor
+
+Classes can have two special members: `new` and `delete`.
+
+The `new` member is called the constructor. When an [[instance|User-defined-types#instantiation]] of the class is created, the interpreter creates the object, then calls this member with the object as its first parameter. The result of the instantiation is this object.
+
+The call parameter list of the constructor starts with the instance of the object being created. This instance is only initialized with the values associated with the class members. Additional parameters can follow and must then be passed when the class is [[instantiated|User-defined-types#Instantiation]].
+
+```mn
 class MyClass {
     def new(self, value) {
         self.value = value
@@ -155,19 +185,113 @@ class MyClass {
 }
 ```
 
-> **Note** : if the constructor is not defined, the class instantiation gives an object only initialized with the values associated to the class members. 
+> [!NOTE]
+> If the constructor is not defined, the class instantiation gives an object only initialized with the values associated with the class members.
 
-The `delete` member is called constructor. When an instance is [[destroyed|Introduction#garbage-collector]], this member is [[called|Arithmetic-operations#function-call]]. The returned value is ignored.
+#### What a constructor does
+
+The role of a constructor is to initialize `self`. It never gives another value:
+
+* the end of the constructor, and a `return` without value, give `self`. Writing `return self` is allowed but not required
+* a `return` followed by another value is an error
+* `self` cannot be assigned
+* to report a failure, the constructor raises an [[exception|Control-structures#exception-handling-control-structures]]
+
+```mn
+class MyClass {
+    def new(self, value) {
+        if value is null {
+            raise Exception.ValueError('value must not be null', value)
+        }
+        self.value = value
+    }
+
+    - value = null
+}
+```
+
+```mn
+class MyClass {
+    def new(self, other) {
+        return other    // error, a constructor can only return 'self'
+    }
+}
+```
+
+> [!WARNING]
+> Reaching the end of a constructor gives `self`. A constructor that returns `self` on some paths and reaches its end on others is rejected, because it used to be the way of giving `none` to report a failure. Raise an exception instead.
+> 
+> ```mn
+> class MyClass {
+>     def new(self, value) {
+>         if value {
+>             return self
+>         }
+>     }   // error, 'self' is returned explicitly on some paths and implicitly on others
+> }
+> ```
+
+Thanks to this rule, an instantiation always gives an instance of the class that is instantiated, even if the constructor is inherited from a base class: the type of `MyClass(...)` is `MyClass` (see [[Type annotations|Type-annotations#instances]]).
+
+> [!TIP]
+> A constructor always creates a new instance. To convert a value that may already be an instance of the class, write a function named `to` followed by the name of the class, as the standard library does: [[Type casting|Type-casting#conversion-functions]] describes the functions of the built-in types, and the conversion functions of the other types are documented in the module of the target type. They are never called implicitly. A [[final class|User-defined-types#final-classes]] can also give a constructor that behaves like a function.
+
+Classes also provides a global `allocate` method that create an object instance only initialized with the values associated with the class members. The constructor is not called by this method. This is useful to create named constructors where the default constructor is not suitable.
+
+```mn
+class Result {
+    def new(self, value) {
+        self.value = value
+        return self
+    }
+
+    @def fromError(error) {
+        let self = Result.allocate()
+        self.error = error
+        return self
+    }
+
+    - error = none
+    - value = none
+}
+```
+
+As this method is defined for any user defined classes, it can also be called as an instance method to allocate the real type of an object.
+
+```mn
+class Foo {
+    def clone(const self) {
+        let other = self.allocate()
+        // ...
+        return self
+    }
+}
+
+class Bar : Foo {
+    // ...
+}
+
+let foo = Foo()
+let bar = Bar()
+
+let otherFoo = foo.clone()  // `otherFoo` is an instance of `Foo`
+let otherBar = bar.clone()  // `otherBar` is an instance of `Bar`
+```
+
+> [!NOTE]
+> This class method has a [[protected|User-defined-types#Members-visibility]] visibility. So it can not be called outside of the class hierarchy.
+
+The `delete` member is called the destructor. When an instance is [[destroyed|Introduction#garbage-collector]], this member is [[called|Arithmetic-operations#function-call]]. The returned value is ignored.
 
 The destructor can take only one parameter corresponding to the instance of the object being destroyed. Some final operations can then be processed on the object.
 
-Example :
-```mint
+```mn
 class MyClass {
     def new(self) {
         if MyClass.user is null {
             MyClass.user = self
-            return self
+        } else {
+            raise Exception.ValueError('MyClass already has a user', MyClass.user)
         }
     }
 
@@ -181,12 +305,14 @@ class MyClass {
 }
 ```
 
-## Operator overloading
+> [!CAUTION]
+> [[Exceptions|Control-structures#Exception-handling-control-structures]] can not be raised from a destructor. In such cases, the interpreter will immediately stop with an error.
 
-Some [[operators|Arithmetic-operations]] can be overloaded by a class. To override the default behaviour of an operator, a special member can be added. Those members are introduced by the `def` keyword followed by the name of the operator to overload. They use a call parameter list with an amount of parameters depending on the overloaded operator.
+### Operator overloading
 
-Example :
-```mint
+Some [[operators|Arithmetic-operations]] can be overloaded by a class. To override the default behavior of an operator, a special member can be added. These members are introduced by the `def` keyword followed by the name of the operator to overload. They use a call parameter list with an amount of parameters depending on the overloaded operator.
+
+```mn
 def MyClass {
     def +(self) {}
     def +(self, value) {}
@@ -198,12 +324,11 @@ def MyClass {
 }
 ```
 
-## Inheritance
+### Inheritance
 
 After the class name, the `:` operator can be added to insert a base class list. The base class list contains the names of the classes to extend separated by `,`.
 
-Example :
-```mint
+```mn
 class MyBase {
 }
 
@@ -214,12 +339,12 @@ class MyClass : MyBase, MyOtherBase {
 }
 ```
 
-> **Note** : a class can also extend an [[enumeration|User defined types#Enumerations]] but [[built-in types|Built-in-types]] can not be extended.
+> [!NOTE]
+> A class can also extend an [[enumeration|User-defined-types#Enumerations]], but [[built-in types|Built-in-types]] cannot be extended.
 
-Each [[non global|Variables#access-modifiers]] members of the extended classes will then be copied to the new created class with their [[values|User defined types#Members value]] and [[modifiers|User defined types#Members visibility]] except for members already defined in the class.
+Each [[non-global|Modifiers#access-modifiers]] member of the extended classes will then be copied to the newly created class with their [[values|User-defined-types#Members-value]] and [[modifiers|User-defined-types#Members-visibility]], except for members already defined in the class.
 
-Example :
-```mint
+```mn
 class MyBase {
     member1 = 1
     member2 = 2
@@ -231,14 +356,55 @@ class MyClass : MyBase {
 }
 ```
 
-> **Note** : when a class extend several classes that contains members in common, those members must be redefined in the new class to resolve them.
+> [!IMPORTANT]
+> When a class extends several classes that contain members in common, those members must be redefined in the new class to resolve them.
 
-Base classes members default value is accessible from derived classes. To access a base class member, the base class name is used followed by the `.` operator and the member name. This behaviour allow to use base classes constructor/destructor, methods implementation and default values.
+Members can also be defined with the `final` or `override` modifier to change the behavior when a member is redefined in the child class.
 
-> **Note** : to use a base class method implementation, the object instance must be explicitly passed as first parameter.
+A member defined with the `final` modifier cannot be redefined in child classes.
 
-Example :
-```mint
+```mn
+class MyBase {
+    final member = 1
+}
+
+class MyClass : MyBase {
+    member = 5  // error: member 'member' overrides a final member of 'MyBase' for class 'MyClass'
+}
+```
+
+A member defined with the `override` modifier must be already defined in at least one base class.
+
+```mn
+class MyBase {
+    member1 = 1
+}
+
+class MyClass : MyBase {
+    override member2 = 5  // error: member 'member2' is marked override but does not override a member for class 'MyClass'
+}
+```
+
+A method defined with the `override` modifier also requires that the child class redefine each signature of the base class's member.
+
+```mn
+class MyBase {
+    def method(self) {}
+    def method(self, value) {}
+}
+
+class MyClass : MyBase {
+    override def method(self) {}
+    // error: member 'method' is marked override but is missing signature '()'(2) for class 'MyClass'
+}
+```
+
+Base class members' default value is accessible from derived classes. To access a base class member, the base class name is used followed by the `.` operator and the member name. This behavior allows to use base classes' constructor/destructor, method implementation, and default values.
+
+> [!IMPORTANT]
+> To use a base class method implementation, the object instance must be explicitly passed as the first parameter.
+
+```mn
 class MyBase {
     def new(self) {}
     def method(self) {}
@@ -255,12 +421,9 @@ class MyOtherBase {
 
 class MyClass : MyBase, MyOtherBase {
     def new(self) {
-        if self = MyBase.new(self) {
-            if self = MyOtherBase.new(self) {
-                self.member = MyBase.member
-                return self
-            }
-        }
+        MyBase.new(self)
+        MyOtherBase.new(self)
+        self.member = MyBase.member
     }
 
     def method(self) {
@@ -271,10 +434,10 @@ class MyClass : MyBase, MyOtherBase {
 }
 ```
 
-> **Note** : base classes methods can also be redefined in the constructor of the derived class. The method override will then be on the [[instance|User-defined-types#Instantiation]] and not on the whole class.
+> [!NOTE]
+> Base class methods can also be redefined in the constructor of the derived class. The method override will then be on the [[instance|User-defined-types#Instantiation]] and not on the whole class.
 > 
-> Example :
-> ```mint
+> ```mn
 > class MyBase {
 >     # def method(self) {
 >         return false
@@ -293,63 +456,221 @@ class MyClass : MyBase, MyOtherBase {
 > }
 > ```
 
-# Instantiation
+### Final classes
 
-A user defined type instance is created with the [[call operator|Arithmetic-operations#function-call]] on the type. The operator gives then an object containing a copy of each [[non global|Variables#access-modifiers]] members of the type initialized by the [[constructor|User defined types#Constructor and destructor]] if any.
+A class declared with the `final` modifier cannot be extended.
 
-The amount of parameters of the operator depends on the [[constructor|User defined types#Constructor and destructor]] but the first parameter must not be passed. If the type dose not have a constructor, the operator take no parameters.
+```mn
+final class MyClass {}
 
-Example :
-```mint
+class MyChild : MyClass {}    // error, cannot inherit from final class 'MyClass'
+```
+
+As no class can inherit from it, a final class can have a constructor that behaves like a function: when the constructor declares a return type, it can give any compatible value instead of `self`. This is useful for the classes that stand for a value, where creating an instance from an existing instance can simply give it back.
+
+```mn
+final class Temperature {
+    def new(self, value) -> Temperature {
+        if typeof value === 'Temperature' {
+            return value    // gives the instance as is
+        }
+        self.degrees = number(value)
+        return self
+    }
+
+    - degrees = 0
+}
+```
+
+> [!NOTE]
+> A constructor of a class that is not final cannot declare a return type: other classes may inherit it, and must be able to count on it giving an instance of their own type.
+
+The `final` modifier is placed like the other [[modifiers|Modifiers#access-modifiers]]: `@final class MyClass {}` is a global final class.
+
+## Instantiation
+
+A user-defined type instance is created with the [[call operator|Arithmetic-operations#function-call]] on the type. The operator gives an object containing a copy of each [[non-global|Modifiers#access-modifiers]] member of the type initialized by the [[constructor|User-defined-types#Constructor-and-destructor]] if any.
+
+The amount of parameters of the operator depends on the [[constructor|User-defined-types#Constructor-and-destructor]], but the first parameter must not be passed. If the type does not have a constructor, the operator takes no parameters.
+
+```mn
 class MyClass {
     def new(self, value) {}
 }
 
-my_object = MyClass(5)
+let myObject = MyClass(5)
 ```
 
-> **Note** : the instantiation of an [[enumeration|User defined types#Enumerations]] is meaningless because those type can only have [[global|Variables#access-modifiers]] members.
+> [!NOTE]
+> The instantiation of an [[enumeration|User-defined-types#Enumerations]] is meaningless because those types can only have [[global|Modifiers#access-modifiers]] members.
 
-To access a member of the object, the `.` operator is used. If the member is a [[method|User defined types#Methods]] and the [[call operator|Arithmetic-operations#function-call]] is used on the member, the object will automatically be passed as the first parameter.
+To access a member of the object, the `.` operator is used. If the member is a [[method|User-defined-types#Methods]] and the [[call operator|Arithmetic-operations#function-call]] is used on the member, the object will automatically be passed as the first parameter.
 
-Example :
-```mint
+```mn
 class MyClass {
     def method(self, value) {}
     member = 5
 }
 
-my_object = MyClass()
-my_object.member    // gives 5
-my_object.method(5) // call MyClass.method(my_object, 5)
+let myObject = MyClass()
+myObject.member    // gives 5
+myObject.method(5) // call MyClass.method(myObject, 5)
 ```
 
-> **Note** : to call a member function without using the object instance as the first parameter, the `(` and `)` operators can be used around the function access.
+The `?.` operator can also be used to access a member of the object. With this operator, if the object is [[none|Built-in-types-none]], the object is returned; otherwise the behavior is the same as with the `.` operator.
+
+```mn
+let myObject = MyClass()
+myObject?.member    // gives the value of myObject.member
+
+myObject = none
+myObject?.member    // gives none
+```
+
+> [!NOTE]
+> To call a member function without using the object instance as the first parameter, the `(` and `)` operators can be used around the function access.
 > 
-> Example :
-> ```mint
-> (my_object.func)() // call the function with no parameters
+> ```mn
+> (myObject.func)() // call the function with no parameters
 > ```
 
-[[Global|Variables#access-modifiers]] members can be accessed in the same way but they can also be directly accessed from the class.
+[[Global|Modifiers#access-modifiers]] members can be accessed in the same way, but they can also be directly accessed from the class.
 
-Example :
-```mint
+```mn
 class MyClass {
     @member = 5
 }
 
-my_object = MyClass()
-my_object.member  // gives 5
+myObject = MyClass()
+myObject.member   // gives 5
 MyClass.member    // gives 5
 ```
 
-> **Note** : the object instance is not passed to the parameter list when the called method is global.
+> [!IMPORTANT]
+> The object instance is not passed to the parameter list when the called method is global.
 
-A user defined type can also be stored in a [[variable|Variables]], this allow to use types as parameters or to create type aliases. To store the type, the type name can be used without the [[call operator|Arithmetic-operations#function-call]].
+A user-defined type can also be stored in a [[variable|Variables]]. This allows for the use of types as parameters or to create type aliases. To store the type, the type name can be used without the [[call operator|Arithmetic-operations#function-call]].
 
-Example :
-```mint
-@TheClass = MyClass      // TheClass is an alias of MyClass
-create_list(MyClass, 5)  // Call create_list with MyClass as first parameter
+```mn
+@const TheClass = MyClass      // TheClass is an alias of MyClass
+createList(MyClass, 5)   // Call createList with MyClass as the first parameter
 ```
+
+## Copy
+
+If a copy of an object is required, a new instance will be created without member initialization or a call to the constructor. The value of each member will then be copied from the object to the copy instance recursively. This mechanism keeps track of any copied instance created for each value, and the same instance will be used if the same value is used more than once.
+
+If extra operations should be performed during the copy, a special member `clone` can be declared. If this attribute is added to a class, the standard copy mechanism is disabled, and the method should be called instead. This member will also disable the standard copy mechanism for any class that uses the class using inheritance or composition.
+
+```mn
+class MyClass {
+    // Count
+    @copyCount = 0
+    - value = 0
+
+    const def clone(const self) {
+        MyClass.copyCount++
+        let other = self.allocate()
+        other.value = self.value
+        return other
+    }
+}
+```
+
+> [!IMPORTANT]
+> The `allocate` method should be used to create the copy instance. Calling the class constructor could performs unwanted operations and break inheritance.
+
+> [!TIP]
+> The `clone` member can also be declared as a private member to disable the copy.
+
+> [!NOTE]
+> The [[mint.type]] module provides a `clone` function that calls the `clone` method of the provided object and falls back to the standard copy mechanism if not defined.
+
+## Internal types
+
+A user-defined type like **enum** or **class** can be declared in a [[function body|Function-definition]]. These local types behave exactly like regular user-defined types but are only visible within the scope in which they are declared.
+
+```mn
+def func() {
+
+    enum Foo {}
+
+    class Bar {}
+
+    defined Foo  // gives true
+    defined Bar  // gives true
+}
+
+defined Foo      // gives false
+defined Bar      // gives false
+```
+
+Local classes support all standard features, including fields, methods, and inheritance:
+
+```mn
+const def func() {
+
+    class Base {
+        const def name(self) {
+            return 'Base'
+        }
+    }
+
+    class Derived : Base {}
+
+    let obj = Derived()
+    typeof obj  // gives 'Derived'
+}
+```
+
+Local classes defined within the same scope can reference each other, as well as themselves, from within their method bodies. Name resolution follows the lexical scope in which the classes are defined.
+
+```mn
+const def func() {
+
+    class A {
+        def makeB(self) {
+            return B()
+        }
+    }
+
+    class B {
+        def name(self) {
+            return 'B'
+        }
+    }
+
+    let a = A()
+    let b = a.makeB()
+
+    b.name()  // gives 'B'
+}
+```
+
+They can safely escape their defining scope by being returned or stored, as they do not rely on any external execution context.
+
+To export a local type to the global scope, the type definition can be prefixed with an `@`:
+
+```mn
+def func() {
+
+    @enum Foo {}
+
+    @class Bar {}
+
+    defined Foo  // gives true
+    defined Bar  // gives true
+}
+
+defined Foo      // gives true
+defined Bar      // gives true
+```
+
+---
+
+<div align="right">
+[[« libobject|Built-in-types-libobject]]
+&nbsp;
+[[Type annotations »|Type-annotations]]
+</div>
+

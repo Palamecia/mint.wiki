@@ -1,93 +1,94 @@
-# Module
+# Module `mint.regex`
+
+## Description
 
 `load mint.regex`
 
-
 This module provides tools to extend regular expressions capabilities.
 
+## Classes
 
-# Classes
-
-## RegexMatch
-
+### RegexMatch
 
 This class provides a context to access match informations.
 
-Example :
-```mint
+```mn
 if match = RegexMatch(re.match(str)) {
     first = match.capturedText(1)
     second = match.capturedText(2)
 }
 ```
 
-
-### Members
+#### Public members
 
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
-| `-` `class` | [Item](#RegexMatchItem) | Internal match item structure. |
-| `+` `const`  | [capturedText](#RegexMatchcapturedText) | Returns the captured text at position `index` . The text returned for positio... |
-| `+` `const`  | [count](#RegexMatchcount) | Returns the number of captured texts including the whole match. Example : ``... |
-| `+` `const`  | [length](#RegexMatchlength) | Returns the length of the captured text at position `index` in the original s... |
-| `-`  | [matches](#RegexMatchmatches) | Internal match items. |
-| `+` `const`  | [new](#RegexMatchnew) | Creates a new context for `match` . If `match` is an empty match, `none` is r... |
-| `+` `const`  | [position](#RegexMatchposition) | Returns the position of the captured text at position `index` in the original... |
+| `const`  | [capturedText](#RegexMatchcapturedText) | Returns the captured text at position `index`. The text returned for position `0`... |
+| `const`  | [count](#RegexMatchcount) | Returns the number of captured texts including the whole match. ```mn
+re = /Looking```... |
+| `const`  | [length](#RegexMatchlength) | Returns the length of the captured text at position `index` in the original str... |
+| `const`  | [new](#RegexMatchnew) | Creates a new context for `match`. If `match` is an empty match, `none` is returned.  |
+| `const`  | [position](#RegexMatchposition) | Returns the position of the captured text at position `index` in the original s... |
 
-## RegexMatch.Item
+#### Private members
+
+| Modifiers | Member | Description |
+|-----------|--------|-------------|
+| `class` | [Item](#RegexMatchItem) | Internal match item structure.  |
+| `final`  | [matches](#RegexMatchmatches) | Internal match items.  |
+
+
+### RegexMatch.Item
 
 Internal match item structure.
 
-### Members
+#### Public members
 
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
-| `+`  | [length](#RegexMatchItemlength) | Match item's length. |
-| `+`  | [matchString](#RegexMatchItemmatchString) | Match item's sub-string. |
-| `+` `const`  | [new](#RegexMatchItemnew) | Creates a new match item with the givens `str` sub-string, `pos` position in ... |
-| `+`  | [position](#RegexMatchItemposition) | Match item's position. |
+| `final`  | [length](#RegexMatchItemlength) | Match item's length.  |
+| `final`  | [matchString](#RegexMatchItemmatchString) | Match item's sub-string.  |
+| `const`  | [new](#RegexMatchItemnew) | Creates a new match item with the givens `str` sub-string, `pos` position in text... |
+| `final`  | [position](#RegexMatchItemposition) | Match item's position.  |
 
 
-# Descriptions
 
-## RegexMatch.Item.length
+## Descriptions
+
+### RegexMatch.Item.length
 
 `0`
 
 Match item's length.
 
-## RegexMatch.Item.matchString
+### RegexMatch.Item.matchString
 
 `''`
 
 Match item's sub-string.
 
-## RegexMatch.Item.new
+### RegexMatch.Item.new
 
 `def (self, str, pos, len)`
 
-
 Creates a new match item with the givens `str` sub-string, `pos`
 position in text and `len` length.
-/
 
-## RegexMatch.Item.position
+### RegexMatch.Item.position
 
 `0`
 
 Match item's position.
 
-## RegexMatch.capturedText
+### RegexMatch.capturedText
 
 `def (self, index)`
 
-
-Returns the captured text at position `index` . The text returned for
+Returns the captured text at position `index`. The text returned for
 position `0` is the entire matched string. Each subsequent indexes
-returns a string that matched a (capturing) subexpression of the regexp.
+returns a string that matched a (capturing) subexpressions of the regexp.
 
-Example :
-```mint
+```mn
 re = /Looking for (\S+) (and (\S+))/
 str = 'Looking for this and that'
 if match = RegexMatch(re.match(str)) {
@@ -102,16 +103,13 @@ if match = RegexMatch(re.match(str)) {
 }
 ```
 
-
-## RegexMatch.count
+### RegexMatch.count
 
 `def (self)`
 
-
 Returns the number of captured texts including the whole match.
 
-Example :
-```mint
+```mn
 re = /Looking for (\S+) (and (\S+))/
 str = 'Looking for this and that'
 if match = RegexMatch(re.match(str)) {
@@ -120,17 +118,14 @@ if match = RegexMatch(re.match(str)) {
 }
 ```
 
-
-## RegexMatch.length
+### RegexMatch.length
 
 `def (self, index)`
 
-
 Returns the length of the captured text at position `index` in the original
-string. If `index` is `0` , the length of the whole match is returned.
+string. If `index` is `0`, the length of the whole match is returned.
 
-Example :
-```mint
+```mn
 re = /Looking for (\S+) (and (\S+))/
 str = 'Looking for this and that'
 if match = RegexMatch(re.match(str)) {
@@ -145,33 +140,28 @@ if match = RegexMatch(re.match(str)) {
 }
 ```
 
-
-## RegexMatch.matches
+### RegexMatch.matches
 
 `[]`
 
 Internal match items.
 
-## RegexMatch.new
+### RegexMatch.new
 
 `def (self, match)`
 
-
-Creates a new context for `match` . If `match` is an empty match, `none`
+Creates a new context for `match`. If `match` is an empty match, `none`
 is returned.
 
-
-## RegexMatch.position
+### RegexMatch.position
 
 `def (self, index)`
 
-
 Returns the position of the captured text at position `index` in the
-original string. If `index` is `0` , the position of the whole match is
+original string. If `index` is `0`, the position of the whole match is
 returned.
 
-Example :
-```mint
+```mn
 re = /Looking for (\S+) (and (\S+))/
 str = 'Looking for this and that'
 if match = RegexMatch(re.match(str)) {
@@ -185,5 +175,4 @@ if match = RegexMatch(re.match(str)) {
     // gives 21
 }
 ```
-
 

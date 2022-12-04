@@ -1,13 +1,13 @@
-# Description
+# Module `network.protocols.ftp`
 
+## Description
 
-
-# Packages
+## Packages
 
 * [[Network|Package Network]]
 * [[Network.Ftp|Package Network.Ftp]]
 
-# Classes
+## Classes
 
 * [Network.Ftp.Client](network.protocols.ftp.client#NetworkFtpClient)
 

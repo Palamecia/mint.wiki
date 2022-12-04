@@ -1,185 +1,127 @@
-# Module
+# Module `network.endpoints.ip`
+
+## Description
 
 `load network.endpoints.ip`
 
+This module provides the [Network.IpEndpoint](network.endpoints.ip#NetworkIpEndpoint) abstraction for representing
+IPv4 and IPv6 network addresses and ports.
 
-This module provides the [Network.IpEndPoint](network.endpoints.ip#NetworkIpEndPoint) class which provides an abstract
-interface to implement end point classes that manage communication with a
-peer using one specific protocol from layer 4 of the OSI model over the IP
-protocol.
-
-
-# Packages
+## Packages
 
 * [[Network|Package Network]]
 
-# Classes
+## Classes
 
-## Network.IpEndPoint
+### Network.IpEndpoint
 
+This class provides an address to access a peer device using the IP protocol.
 
-This class provides an abstract interface to implement end point classes
-that manage communication with a peer using one specific protocol from
-layer 4 of the OSI model over the IP protocol. It also implement the
-internal mechanisms of the interface.
+#### Inherits
 
+* [Network.Endpoint](network.endpoint#NetworkEndpoint)
 
-### Inherits
-
-* [Network.EndPoint](network.endpoint#NetworkEndPoint)
-
-### Members
+#### Public members
 
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
-| `-`  | [address](#NetworkIpEndPointaddress) | Internal IP address. |
-| `+` `const`  | [close](#NetworkIpEndPointclose) | Closes the communication with the peer if the end point was in the Network.En... |
-| `+` `const`  | [finalizeConnexion](#NetworkIpEndPointfinalizeConnexion) | Finalize the connection to the peer. Return `true` if the connection succed; ... |
-| `-` `@`  | [g_lib](#NetworkIpEndPointg_lib) | Global library handle. |
-| `+` `const`  | [getAddress](#NetworkIpEndPointgetAddress) | Returns the end point's IP address as a string.  |
-| `+` `const`  | [getIpVersion](#NetworkIpEndPointgetIpVersion) | Returns the internet protocol (IP) version used by the end point as a number ... |
-| `+` `const`  | [getSocket](#NetworkIpEndPointgetSocket) | Returns the end point's socket as a number or `none` if the end point has no ... |
-| `-`  | [ipVersion](#NetworkIpEndPointipVersion) | Internal IP version. |
-| `+` `const`  | [isNonBlocking](#NetworkIpEndPointisNonBlocking) | Returns `true` if the end point performs I/O operations without blocking (i.e... |
-| `+` `@` `const`  | [isV4Address](#NetworkIpEndPointisV4Address) | Returns `true` if the IP address described by the `address` parameter follow ... |
-| `+` `@` `const`  | [isV6Address](#NetworkIpEndPointisV6Address) | Returns `true` if the IP address described by the `address` parameter follow ... |
-| `+` `const`  | [new](#NetworkIpEndPointnew) | Creates a new end point for the IP address descibed by `address` . The protoc... |
-| `+` `const`  | [setNonBlocking](#NetworkIpEndPointsetNonBlocking) | Sets the non blocking mode of the end point to `enabled` . Returns `true` if ... |
-| `#` `const`  | [setSocket](#NetworkIpEndPointsetSocket) | Sets the end point's socket to `socket` . If the end point already had a sock... |
-| `-`  | [socket](#NetworkIpEndPointsocket) | Internal socket. |
+| `@` `const`  | [addressVersion](#NetworkIpEndpointaddressVersion) | Returns version of the IP protocol corresponding to the address format as a n... |
+| `const`  | [getAddress](#NetworkIpEndpointgetAddress) | Returns the end point's IP address as a string.  |
+| `const`  | [getIpVersion](#NetworkIpEndpointgetIpVersion) | Returns the internet protocol (IP) version used by the end point as a number (`4`... |
+| `const`  | [getPort](#NetworkIpEndpointgetPort) | Returns the end point's IP port as a number.  |
+| `@` `const`  | [isV4Address](#NetworkIpEndpointisV4Address) | Returns `true` if the IP address described by the `address` parameter follow the ... |
+| `@` `const`  | [isV6Address](#NetworkIpEndpointisV6Address) | Returns `true` if the IP address described by the `address` parameter follow the ... |
+| `const`  | [new](#NetworkIpEndpointnew) | Creates a new end point for the IP address described by `address` and the port ... |
+| `const`  | [toString](#NetworkIpEndpointtoString) | Returns the endpoint's target as a string.  |
+
+#### Package members
+
+| Modifiers | Member | Description |
+|-----------|--------|-------------|
+| `override` `const`  | [to_sockaddr](#NetworkIpEndpointto_sockaddr) | Returns the pointer to the internal `struct sockaddr` instance.  |
+
+#### Private members
+
+| Modifiers | Member | Description |
+|-----------|--------|-------------|
+| `final`  | [d_ptr](#NetworkIpEndpointd_ptr) | Object data.  |
+| `@` `const`  | [g_lib](#NetworkIpEndpointg_lib) | Global library handle.  |
 
 
-# Descriptions
 
-## Network.IpEndPoint.address
+## Descriptions
 
-`''`
+### Network.IpEndpoint.addressVersion
 
-Internal IP address.
+`def (address)`
 
-## Network.IpEndPoint.close
+Returns version of the IP protocol corresponding to the address format
+as a number. If the address format does not match an IP address format,
+`none` is returned.
 
-`def (self)`
+### Network.IpEndpoint.d_ptr
 
+`null`
 
-Closes the communication with the peer if the end point was in the
-[Network.EndPoint.State.Connected](network.endpoint#NetworkEndPointStateConnected) state or stops listening if the
-end point was in the [Network.EndPoint.State.Listening](network.endpoint#NetworkEndPointStateListening) state.
+Object data.
 
-
-## Network.IpEndPoint.finalizeConnexion
-
-`def (self)`
-
-
-Finalize the connection to the peer. Return `true` if the connection
-succed; otherwise returns `false` . On success, the end point enter
-the [Network.EndPoint.State.Connected](network.endpoint#NetworkEndPointStateConnected) state.
-
-An instance of [SocketError](exception.network#SocketError) is raised on error.
-
-
-## Network.IpEndPoint.g_lib
+### Network.IpEndpoint.g_lib
 
 `lib ('libmint-network')`
 
 Global library handle.
 
-## Network.IpEndPoint.getAddress
+### Network.IpEndpoint.getAddress
 
 `def (const self)`
-
 
 Returns the end point's IP address as a string.
 
-
-## Network.IpEndPoint.getIpVersion
+### Network.IpEndpoint.getIpVersion
 
 `def (const self)`
-
 
 Returns the internet protocol (IP) version used by the end point as
 a number (`4` for IP v4 and `6` for IP v6) or `none` if the version
 is unknown.
 
-
-## Network.IpEndPoint.getSocket
-
-`def (const self)`
-
-
-Returns the end point's socket as a number or `none` if the end point
-has no socket.
-
-
-## Network.IpEndPoint.ipVersion
-
-`none`
-
-Internal IP version.
-
-## Network.IpEndPoint.isNonBlocking
+### Network.IpEndpoint.getPort
 
 `def (const self)`
 
+Returns the end point's IP port as a number.
 
-Returns `true` if the end point performs I/O operations without blocking
-(i.e. [Network.EndPoint.read](network.endpoint#NetworkEndPointread) or [Network.EndPoint.write](network.endpoint#NetworkEndPointwrite) returns
-immediately without waiting for I/O completion); otherwise returns
-`false` .
-
-
-## Network.IpEndPoint.isV4Address
+### Network.IpEndpoint.isV4Address
 
 `def (address)`
 
-
 Returns `true` if the IP address described by the `address` parameter
-follow the IP v4 format; otherwise returns `false` .
+follow the IP v4 format; otherwise returns `false`.
 
-
-## Network.IpEndPoint.isV6Address
+### Network.IpEndpoint.isV6Address
 
 `def (address)`
 
-
 Returns `true` if the IP address described by the `address` parameter
-follow the IP v6 format; otherwise returns `false` .
+follow the IP v6 format; otherwise returns `false`.
 
+### Network.IpEndpoint.new
 
-## Network.IpEndPoint.new
+`def (self, address, port)`
 
-`def (self, address)`
+Creates a new end point for the IP address described by `address` and the port described by `port`.
 
+Raises [Exception.SocketError](exception.network#ExceptionSocketError) if the endpoint cannot be created.
 
-Creates a new end point for the IP address descibed by `address` . The
-protocol version is automaticaly detected using the address format.
+### Network.IpEndpoint.toString
 
+`def (const self)`
 
-## Network.IpEndPoint.setNonBlocking
+Returns the endpoint's target as a string.
 
-`def (self, enabled)`
+### Network.IpEndpoint.to_sockaddr
 
+`def (self)`
 
-Sets the non blocking mode of the end point to `enabled` . Returns
-`true` if the mode was successfully changed; otherwise returns
-`false` .
-
-An instance of [SocketError](exception.network#SocketError) is raised on error.
-
-
-## Network.IpEndPoint.setSocket
-
-`def (self, socket)`
-
-
-Sets the end point's socket to `socket` . If the end point already had
-a socket, the previous socket is closed and replaced.
-
-
-## Network.IpEndPoint.socket
-
-`none`
-
-Internal socket.
+Returns the pointer to the internal `struct sockaddr` instance.
 

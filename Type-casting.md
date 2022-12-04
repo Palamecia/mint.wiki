@@ -1,139 +1,195 @@
-Some operators only works with data of the same type[[|Built-in-types]] :
-* Operators applied to some [[built in types|Built-in-types]]
+# Type casting
+
+Some operators only work with data of the same [[type|Built-in-types]]:
+
+* Operators applied to some [[built-in types|Built-in-types]]
 * The `:=` [[operator|Arithmetic-operations#copy-assignment]]
 
-When data of different types are passed to those operators, an automatic cast is applied to the right part of the operation. This automatic cast mechanism is only available for [[built in types|Built-in-types]]. On [[user defined types|User-defined-types]] the cast must be done explicitly.
+When data of different types are passed to those operators, an automatic cast is applied to the right part of the operation. This automatic cast mechanism is only available for [[built-in types|Built-in-types]]. On [[user-defined types|User-defined-types]], the cast must be done explicitly.
 
-> **Note** : The module [[mint.type]] also provide functions to cast explicitly built-in types.
+> [!NOTE]
+> The module [[mint.type]] also provides functions to explicitly cast built-in types.
 
-The following table show the available cast mechanisms :
+The following table shows the available cast mechanisms:
 
-|  _from / to_  | none | null | boolean | number | string | regex | array | hash | iterator | package | function | library | libobject |
-|---------------|------|------|---------|--------|--------|-------|-------|------|----------|---------|----------|---------|-----------|
-| **none**      |      |      | &check; |        | &check; | &check; | &check; | &check; | &check; |  |          |         |           |
-| **null**      |      |      | &check; |        | &check; | &check; | &check; | &check; | &check; |  |          |         |           |
-| **boolean**   |      |      |         | &check; | &check; | &check; | &check; | &check; | &check; | |          |         |           |
-| **number**    |      |      | &check; |        | &check; | &check; | &check; | &check; | &check; |  |          |         |           |
-| **string**    |      |      | &check; | &check; |       | &check; | &check; | &check; | &check; |   |          |         |           |
-| **regex**     |      |      | &check; |        | &check; |      | &check; | &check; | &check; |     |          |         |           |
-| **array**     |      |      | &check; |        | &check; | &check; |    | &check; | &check; |       |          |         |           |
-| **hash**      |      |      | &check; |        | &check; | ?    | &check; |    | &check;  |         |          |         |           |
-| **iterator**  |      |      | &check; | &check; | &check; | &check; | &check; | &check; | |         |          |         |           |
-| **package**   |      |      | &check; |        | &check; | &check; | &check; | ? | &check; |        |          |         |           |
-| **function**  |      |      | &check; |        | &check; | &check; | &check; | ? | &check; |        |          |         |           |
-| **library**   |      |      | &check; |        | &check; | &check; | &check; | ? | &check; |        |          |         |           |
-| **libobject** |      |      | &check; |        | &check; | &check; | &check; | ? | &check; |        |          |         |           |
+| Source (`from`) | `boolean` | `number` | `string` | `regex` | `array` | `hash` | `iterator` |
+|:----------------|:---------:|:--------:|:--------:|:-------:|:-------:|:------:|:----------:|
+| **`none`** | &#x1F7E2; | &#x26AA; | &#x1F7E2; | &#x1F7E2; | &#x1F7E2; | &#x1F7E2; | &#x1F7E2; |
+| **`null`** | &#x1F7E2; | &#x26AA; | &#x1F7E2; | &#x1F7E2; | &#x1F7E2; | &#x1F7E2; | &#x1F7E2; |
+| **`boolean`** | &#x2796; | &#x1F7E2; | &#x1F7E2; | &#x1F7E2; | &#x1F7E2; | &#x1F7E2; | &#x1F7E2; |
+| **`number`** | &#x1F7E2; | &#x2796; | &#x1F7E2; | &#x1F7E2; | &#x1F7E2; | &#x1F7E2; | &#x1F7E2; |
+| **`string`** | &#x1F7E2; | &#x1F7E2; | &#x2796; | &#x1F7E2; | &#x1F7E2; | &#x1F7E2; | &#x1F7E2; |
+| **`regex`** | &#x1F7E2; | &#x26AA; | &#x1F7E2; | &#x2796; | &#x1F7E2; | &#x1F7E2; | &#x1F7E2; |
+| **`array`** | &#x1F7E2; | &#x26AA; | &#x1F7E2; | &#x1F7E2; | &#x2796; | &#x1F7E2; | &#x1F7E2; |
+| **`hash`** | &#x1F7E2; | &#x26AA; | &#x1F7E2; | &#x1F7E1; | &#x1F7E2; | &#x2796; | &#x1F7E2; |
+| **`iterator`** | &#x1F7E2; | &#x1F7E2; | &#x1F7E2; | &#x1F7E2; | &#x1F7E2; | &#x1F7E2; | &#x2796; |
+| **`package`** | &#x1F7E2; | &#x26AA; | &#x1F7E2; | &#x1F7E2; | &#x1F7E2; | &#x1F7E1; | &#x1F7E2; |
+| **`function`** | &#x1F7E2; | &#x26AA; | &#x1F7E2; | &#x1F7E2; | &#x1F7E2; | &#x1F7E1; | &#x1F7E2; |
+| **`library`** | &#x1F7E2; | &#x26AA; | &#x1F7E2; | &#x1F7E2; | &#x1F7E2; | &#x1F7E1; | &#x1F7E2; |
+| **`libobject`** | &#x1F7E2; | &#x26AA; | &#x1F7E2; | &#x1F7E2; | &#x1F7E2; | &#x1F7E1; | &#x1F7E2; |
 
-# Cast from none
+> **Legend:** &#x1F7E2; Supported · &#x1F7E1; Conditional / Partial · &#x26AA; Not supported · &#x2796; Same type
 
-* **boolean** : create a boolean initialized to `false`
-* **string** : create an empty string
-* **regex** : create an empty regex
-* **array** : create an empty array
-* **hash** : create an empty hash
-* **iterator** : create an empty iterator
+> [!NOTE]
+> *Implicit conversions to `none`, `null`, `package`, `function`, `library`, or `libobject` are not supported.*
 
-# Cast from null
+## Conversion functions
 
-* **boolean** : create a boolean initialized to `false`
-* **string** : create a string initialized to `'(null)'`
-* **regex** : create a regex initialized to `/(null)/`
-* **array** : create an array containing one `null` element
-* **hash** : create an hash containing one `null` element mapped to `none`
-* **iterator** : create an iterator on the value
+A conversion to a built-in type is done by a function whose name is `to` followed by the name of the type: `toNumber`, `toBoolean`, `toString`, `toRegex`, `toArray` and `toHash`. The virtual machine uses them for the implicit conversions described in this page. They can also be called explicitly:
 
-# Cast from boolean
+```mn
+'5'.toNumber()       // 5
+(5).toString()       // '5'
+```
 
-* **number** : create a number initialized to `0` on `false` or `1` on `true`
-* **string** : create a string initialized  to `'false'` on `false` or `'true'` on `true`
-* **regex** : create a regex initialized  to `/false/` on `false` or `/true/` on `true`
-* **array** : create an array containing the value
-* **hash** : create an hash containing the value mapped to `none`
-* **iterator** : create an iterator on the value
+Each function proceeds in the same order:
 
-# Cast from number
+1. if the value already has the target type, the value itself is returned
+2. if the value provides a member with the name of the function, the result of calling it is returned
+3. otherwise, the cast described in the next sections is applied
 
-* **boolean** : create a boolean initialized to `false` on `0` or `true` for other values
-* **string** : create a string initialized to the decimal representation of the number
-* **regex** : create a regex matching to the decimal representation of the number
-* **array** : create an array containing the value
-* **hash** : create an hash containing the value mapped to `none`
-* **iterator** : create an iterator on the value
+A class can therefore define how its instances are converted by providing the member:
 
-# Cast from string
+```mn
+class Temperature {
+    def new(self, degrees) {
+        self.degrees = degrees
+    }
 
-* **boolean** : create a boolean initialized to `true`
-* **number** : create a number initialized to the constant in the string; an error occur if the string is not a number constant
-* **regex** : create a regex matching the string's pattern
-* **array** : create an array containing the value
-* **hash** : create an hash containing the value mapped to `none`
-* **iterator** : create an iterator on each character contained in the value
+    def toString(self) {
+        return 'T=' + self.degrees
+    }
 
-# Cast from regex
+    - degrees = 0
+}
 
-* **boolean** : create a boolean initialized to `true`
-* **string** : create a string containing the pattern
-* **array** : create an array containing the value
-* **hash** : create an hash containing the value mapped to `none`
-* **iterator** : create an iterator on the value
+Temperature(21).toString()   // 'T=21'
+```
 
-# Cast from array
+> [!NOTE]
+> These functions convert a value. To check that a value has a given type without changing it, use the [[as operator|Type-annotations#the-as-operator]].
 
-* **boolean** : create a boolean initialized to `true`
-* **string** : create a string initialized to the string representation of each element separated with `', '` between `'['` and `']'`
-* **regex** : create a regex matching the string representation's pattern (invalid object)
-* **hash** : create an hash containing each index of the value mapped to the element
-* **iterator** : create an iterator on each element of the value
+The conversion functions of the other types of the standard library are documented in the module of the target type. Unlike the functions above, they are never called implicitly.
 
-# Cast from hash
+## Cast from none
 
-* **boolean** : create a boolean initialized to `true`
-* **string** : create a string initialized to the string representation of each element separated with `', '` between `'{'` and `'}'`; key and values are separated with `' : '`
-* **regex** : create a regex matching the string representation's pattern
-* **array** : create an array containing each key of the value
-* **iterator** : create an iterator of iterators on pairs (key, value) of each element of the value
+* **boolean**: create a boolean initialized to `false`
+* **string**: create an empty string
+* **regex**: create an empty regex
+* **array**: create an empty array
+* **hash**: create an empty hash
+* **iterator**: create an empty iterator
 
-# Cast from iterator
+## Cast from null
 
-* **boolean** : create a boolean initialized to `false` if the iterator is empty and `true` otherwise
-* **number** : casts the next element to number
-* **string** : casts the next element to string
-* **regex** : casts the next element to regex
-* **array** : create an array containing each next elements
-* **hash** : create an hash containing each next elements mapped to `none`
+* **boolean**: create a boolean initialized to `false`
+* **string**: create a string initialized to `'(null)'`
+* **regex**: create a regex initialized to `/(null)/`
+* **array**: create an array containing one `null` element
+* **hash**: create a hash containing one `null` element mapped to `none`
+* **iterator**: create an iterator on the value
 
-# Cast from package
+## Cast from boolean
 
-* **boolean** : create a boolean initialized to `true`
-* **string** : create a string initialized to `'(package)'`
-* **regex** : create a regex initialized to `/(package)/`
-* **array** : create an array containing the package
-* **hash** : create an hash containing the package mapped to `none` (invalid object)
-* **iterator** : create an iterator on the package
+* **number**: create a number initialized to `0` on `false` or `1` on `true`
+* **string**: create a string initialized to `'false'` on `false` or `'true'` on `true`
+* **regex**: create a regex initialized to `/false/` on `false` or `/true/` on `true`
+* **array**: create an array containing the value
+* **hash**: create a hash containing the value mapped to `none`
+* **iterator**: create an iterator on the value
 
-# Cast from function
+## Cast from number
 
-* **boolean** : create a boolean initialized to `true`
-* **string** : create a string initialized to `'(function)'`
-* **regex** : create a regex initialized to `/(function)/`
-* **array** : create an array containing the function
-* **hash** : create an hash containing the function mapped to `none` (invalid object)
-* **iterator** : create an iterator on the function
+* **boolean**: create a boolean initialized to `false` on `0` or `true` for other values
+* **string**: create a string initialized to the decimal representation of the number
+* **regex**: create a regex matching to the decimal representation of the number
+* **array**: create an array containing the value
+* **hash**: create a hash containing the value mapped to `none`
+* **iterator**: create an iterator on the value
 
-# Cast from library
+## Cast from string
 
-* **boolean** : create a boolean initialized to `true`
-* **string** : create a string initialized to the address of the library in hexadecimal
-* **regex** : create a regex matching the address of the library in hexadecimal
-* **array** : create an array containing the library
-* **hash** : create an hash containing the library mapped to `none` (invalid object)
-* **iterator** : create an iterator on the library
+* **boolean**: create a boolean initialized to `true`
+* **number**: create a number initialized to the constant in the string; an error occurs if the string is not a number constant
+* **regex**: create a regex matching the string's pattern
+* **array**: create an array containing the value
+* **hash**: create a hash containing the value mapped to `none`
+* **iterator**: create an iterator on each character contained in the value
 
-# Cast from libobject
+## Cast from regex
 
-* **boolean** : create a boolean initialized to `true`
-* **string** : create a string initialized to the address of the libobject in hexadecimal
-* **regex** : create a regex matching the address of the libobject in hexadecimal
-* **array** : create an array containing the libobject
-* **hash** : create an hash containing the libobject mapped to `none` (invalid object)
-* **iterator** : create an iterator on the libobject
+* **boolean**: create a boolean initialized to `true`
+* **string**: create a string containing the pattern
+* **array**: create an array containing the value
+* **hash**: create a hash containing the value mapped to `none`
+* **iterator**: create an iterator on the value
+
+## Cast from array
+
+* **boolean**: create a boolean initialized to `true`
+* **string**: create a string initialized to the string representation of each element separated with `', '` between `'['` and `']'`
+* **regex**: create a regex matching the string representation's pattern (invalid object)
+* **hash**: create a hash containing each index of the value mapped to the element
+* **iterator**: create an iterator on each element of the value
+
+## Cast from hash
+
+* **boolean**: create a boolean initialized to `true`
+* **string**: create a string initialized to the string representation of each element separated with `', '` between `'{'` and `'}'`; keys and values are separated with `' : '`
+* **regex**: create a regex matching the string representation's pattern
+* **array**: create an array containing each key of the value
+* **iterator**: create an iterator of iterators on pairs (key, value) of each element of the value
+
+## Cast from iterator
+
+* **boolean**: create a boolean initialized to `false` if the iterator is empty and `true` otherwise
+* **number**: casts the next element to number
+* **string**: casts the next element to string
+* **regex**: casts the next element to regex
+* **array**: create an array containing each next element
+* **hash**: create a hash containing each next element mapped to `none`
+
+## Cast from package
+
+* **boolean**: create a boolean initialized to `true`
+* **string**: create a string initialized to `'(package)'`
+* **regex**: create a regex initialized to `/(package)/`
+* **array**: create an array containing the package
+* **hash**: create a hash containing the package mapped to `none` (invalid object)
+* **iterator**: create an iterator on the package
+
+## Cast from function
+
+* **boolean**: create a boolean initialized to `true`
+* **string**: create a string initialized to `'(function)'`
+* **regex**: create a regex initialized to `/(function)/`
+* **array**: create an array containing the function
+* **hash**: create a hash containing the function mapped to `none` (invalid object)
+* **iterator**: create an iterator on the function
+
+## Cast from library
+
+* **boolean**: create a boolean initialized to `true`
+* **string**: create a string initialized to `'(library)'`
+* **regex**: create a regex initialized to `/(library)/`
+* **array**: create an array containing the library
+* **hash**: create a hash containing the library mapped to `none` (invalid object)
+* **iterator**: create an iterator on the library
+
+## Cast from libobject
+
+* **boolean**: create a boolean initialized to `true`
+* **string**: create a string initialized to `'(libobject)'`
+* **regex**: create a regex initialized to `/(libobject)/`
+* **array**: create an array containing the libobject
+* **hash**: create a hash containing the libobject mapped to `none` (invalid object)
+* **iterator**: create an iterator on the libobject
+
+---
+
+<div align="right">
+[[« Type annotations|Type-annotations]]
+&nbsp;
+[[Work with modules »|Work-with-modules]]
+</div>
+

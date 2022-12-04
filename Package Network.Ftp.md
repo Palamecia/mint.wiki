@@ -1,9 +1,8 @@
-# Description
+# Package `Network.Ftp`
 
+## Description
 
-
-
-# Classes
+## Classes
 
 * [Network.Ftp.Client](network.protocols.ftp.client#NetworkFtpClient)
 

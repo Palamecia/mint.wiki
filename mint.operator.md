@@ -1,12 +1,12 @@
-# Module
+# Module `mint.operator`
+
+## Description
 
 `load mint.operator`
 
-
 This module provides functions to perform operator calls.
 
-
-# Functions
+## Functions
 
 * [addOperator](#addOperator)
 * [andOperator](#andOperator)
@@ -43,343 +43,275 @@ This module provides functions to perform operator calls.
 * [preIncOperator](#preIncOperator)
 * [shiftLeftOperator](#shiftLeftOperator)
 * [shiftRightOperator](#shiftRightOperator)
+* [strictEqOperator](#strictEqOperator)
+* [strictNeOperator](#strictNeOperator)
 * [subOperator](#subOperator)
 * [subscriptMoveOperator](#subscriptMoveOperator)
 * [subscriptOperator](#subscriptOperator)
 * [typeofOperator](#typeofOperator)
 * [xorOperator](#xorOperator)
 
-# Descriptions
+## Descriptions
 
-## addOperator
-
-`def (left, right)`
-
-
-Returns the result of the `+` operator applied to `left` and `right` .
-
-
-## andOperator
+### addOperator
 
 `def (left, right)`
 
+Returns the result of the `+` operator applied to `left` and `right`.
 
-Returns the result of the `&&` operator applied to `left` and `right` .
-
-
-## bandOperator
+### andOperator
 
 `def (left, right)`
 
+Returns the result of the `&&` operator applied to `left` and `right`.
 
-Returns the result of the `&` operator applied to `left` and `right` .
-
-
-## borOperator
+### bandOperator
 
 `def (left, right)`
 
+Returns the result of the `&` operator applied to `left` and `right`.
 
-Returns the result of the `|` operator applied to `left` and `right` .
+### borOperator
 
+`def (left, right)`
 
-## callMemberOperator
+Returns the result of the `|` operator applied to `left` and `right`.
+
+### callMemberOperator
 
 `def (object, member, ...)`
 
-
 Returns the result of the `()` operator applied to `member` member of `object`
 as a member call. The `member` parameter can either be a member name of a
-member function of `object` . Extra arguments will be passed to the operator.
+member function of `object`. Extra arguments will be passed to the operator.
 
-
-## callOperator
+### callOperator
 
 `def (func, ...)`
 
-
-Returns the result of the `()` operator applied to `func` . Extra arguments
+Returns the result of the `()` operator applied to `func`. Extra arguments
 will be passed to the operator.
 
-
-## complOperator
+### complOperator
 
 `def (value)`
 
+Returns the result of the `~` operator applied to `value`.
 
-Returns the result of the `~` operator applied to `value` .
-
-
-## copyOperator
+### copyOperator
 
 `def (left, right)`
 
+Returns the result of the `:=` operator applied to `left` and `right`.
 
-Returns the result of the `:=` operator applied to `left` and `right` .
-
-
-## divOperator
+### divOperator
 
 `def (left, right)`
 
+Returns the result of the `/` operator applied to `left` and `right`.
 
-Returns the result of the `/` operator applied to `left` and `right` .
-
-
-## eqOperator
+### eqOperator
 
 `def (left, right)`
 
+Returns the result of the `==` operator applied to `left` and `right`.
 
-Returns the result of the `==` operator applied to `left` and `right` .
-
-
-## exclusiveRangeOperator
+### exclusiveRangeOperator
 
 `def (left, right)`
 
+Returns the result of the `...` operator applied to `left` and `right`.
 
-Returns the result of the `...` operator applied to `left` and `right` .
-
-
-## geOperator
+### geOperator
 
 `def (left, right)`
 
+Returns the result of the `>=` operator applied to `left` and `right`.
 
-Returns the result of the `>=` operator applied to `left` and `right` .
-
-
-## gtOperator
+### gtOperator
 
 `def (left, right)`
 
+Returns the result of the `>` operator applied to `left` and `right`.
 
-Returns the result of the `>` operator applied to `left` and `right` .
-
-
-## hashKeyCompareOperator
+### hashKeyCompareOperator
 
 `def (left, right)`
 
+Returns the priority of the hash of `left` on the hash of `right`.
 
-Returns the priority of the hash of `left` on the hash of `right` .
-
-
-## inOperator
+### inOperator
 
 `def (range)`
 
-
 Returns an iterator on the elements provided by the `in` operator applied to
-`range` .
-
+`range`.
 
 `def (range, value)`
 
+Returns the result of the `in` operator applied to `range` to search for `value`.
 
-Returns the result of the `in` operator applied to `range` to search for `value` .
-
-
-## inclusiveRangeOperator
+### inclusiveRangeOperator
 
 `def (left, right)`
 
+Returns the result of the `..` operator applied to `left` and `right`.
 
-Returns the result of the `..` operator applied to `left` and `right` .
-
-
-## isOperator
+### isOperator
 
 `def (left, right)`
 
+Returns the result of the `is` operator applied to `left` and `right`.
 
-Returns the result of the `is` operator applied to `left` and `right` .
-
-
-## leOperator
+### leOperator
 
 `def (left, right)`
 
+Returns the result of the `<=` operator applied to `left` and `right`.
 
-Returns the result of the `<=` operator applied to `left` and `right` .
-
-
-## ltOperator
+### ltOperator
 
 `def (left, right)`
 
+Returns the result of the `<` operator applied to `left` and `right`.
 
-Returns the result of the `<` operator applied to `left` and `right` .
-
-
-## membersofOperator
+### membersofOperator
 
 `def (value)`
 
+Returns the result of the `membersof` operator applied to `value`.
 
-Returns the result of the `membersof` operator applied to `value` .
-
-
-## modOperator
+### modOperator
 
 `def (left, right)`
 
+Returns the result of the `%` operator applied to `left` and `right`.
 
-Returns the result of the `%` operator applied to `left` and `right` .
-
-
-## moveOperator
+### moveOperator
 
 `def (left, right)`
 
+Returns the result of the `=` operator applied to `left` and `right`.
 
-Returns the result of the `=` operator applied to `left` and `right` .
-
-
-## mulOperator
+### mulOperator
 
 `def (left, right)`
 
+Returns the result of the `*` operator applied to `left` and `right`.
 
-Returns the result of the `*` operator applied to `left` and `right` .
-
-
-## neOperator
+### neOperator
 
 `def (left, right)`
 
+Returns the result of the `!=` operator applied to `left` and `right`.
 
-Returns the result of the `!=` operator applied to `left` and `right` .
-
-
-## negOperator
+### negOperator
 
 `def (value)`
 
+Returns the result of the `-` operator applied to `value`.
 
-Returns the result of the `-` operator applied to `value` .
-
-
-## notOperator
+### notOperator
 
 `def (value)`
 
+Returns the result of the `!` operator applied to `value`.
 
-Returns the result of the `!` operator applied to `value` .
-
-
-## orOperator
+### orOperator
 
 `def (left, right)`
 
+Returns the result of the `||` operator applied to `left` and `right`.
 
-Returns the result of the `||` operator applied to `left` and `right` .
-
-
-## posOperator
+### posOperator
 
 `def (value)`
 
+Returns the result of the `+` operator applied to `value`.
 
-Returns the result of the `+` operator applied to `value` .
-
-
-## postDecOperator
+### postDecOperator
 
 `def (value)`
 
+Returns the result of the suffix `--` operator applied to `value`.
 
-Returns the result of the sufix `--` operator applied to `value` .
-
-
-## postIncOperator
+### postIncOperator
 
 `def (value)`
 
+Returns the result of the suffix `++` operator applied to `value`.
 
-Returns the result of the sufix `++` operator applied to `value` .
-
-
-## powOperator
+### powOperator
 
 `def (left, right)`
 
+Returns the result of the `**` operator applied to `left` and `right`.
 
-Returns the result of the `**` operator applied to `left` and `right` .
-
-
-## preDecOperator
+### preDecOperator
 
 `def (value)`
 
+Returns the result of the prefix `--` operator applied to `value`.
 
-Returns the result of the prefix `--` operator applied to `value` .
-
-
-## preIncOperator
+### preIncOperator
 
 `def (value)`
 
+Returns the result of the prefix `++` operator applied to `value`.
 
-Returns the result of the prefix `++` operator applied to `value` .
-
-
-## shiftLeftOperator
+### shiftLeftOperator
 
 `def (left, right)`
 
+Returns the result of the `<<` operator applied to `left` and `right`.
 
-Returns the result of the `<<` operator applied to `left` and `right` .
-
-
-## shiftRightOperator
+### shiftRightOperator
 
 `def (left, right)`
 
+Returns the result of the `>>` operator applied to `left` and `right`.
 
-Returns the result of the `>>` operator applied to `left` and `right` .
-
-
-## subOperator
+### strictEqOperator
 
 `def (left, right)`
 
+Returns the result of the `===` operator applied to `left` and `right`.
 
-Returns the result of the `-` operator applied to `left` and `right` .
+### strictNeOperator
 
+`def (left, right)`
 
-## subscriptMoveOperator
+Returns the result of the `!==` operator applied to `left` and `right`.
+
+### subOperator
+
+`def (left, right)`
+
+Returns the result of the `-` operator applied to `left` and `right`.
+
+### subscriptMoveOperator
 
 `def (container, index, value)`
 
-
 Returns the result of the `[]=` operator applied to `container` with the given
-`index` to set the element to `value` .
+`index` to set the element to `value`.
 
-
-## subscriptOperator
+### subscriptOperator
 
 `def (container, index)`
 
-
 Returns the result of the `[]` operator applied to `container` with the given
-`index` .
+`index`.
 
-
-## typeofOperator
+### typeofOperator
 
 `def (value)`
 
+Returns the result of the `typeof` operator applied to `value`.
 
-Returns the result of the `typeof` operator applied to `value` .
-
-
-## xorOperator
+### xorOperator
 
 `def (left, right)`
 
-
-Returns the result of the `^` operator applied to `left` and `right` .
-
+Returns the result of the `^` operator applied to `left` and `right`.
 

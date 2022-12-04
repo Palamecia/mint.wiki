@@ -1,60 +1,37 @@
-# Description
+# Module `network.serializers`
 
-This module provides classes implementing the network serializer interface. A
-network serializer class allows conversions between message objects and byte
-streams (represented by an instance of [DataStream](serializer.datastream#DataStream)).
+## Description
 
-A serializer class must follow this interface :
+This module describes the serializer contract used by the network channel
+classes.
 
-## appendMessage
+A serializer implementation converts between message objects and byte streams
+represented by [Serializer.DataStream](serializer.data-stream#SerializerDataStream). The same contract is used by
+[Network.Channel](network.channel#NetworkChannel), [Network.AsyncChannel](network.channel#NetworkAsyncChannel), and [Network.EventChannel](network.channel#NetworkEventChannel).
 
-`def appendMessage(self, message)`
+The core synchronous interface consists of the following methods:
 
-Appends the message object provided by `message` to the serializer's buffer.
+- `appendMessage` to queue a message in the serializer buffer.
+- `nextMessage` and `containsMessage` to decode and inspect complete messages.
+- `read`, `write`, and `accept` to exchange data with an underlying socket or accepted peer.
 
-## nextMessage
+For coroutine-based code, a second implementation may also provide async variants. The methods suspend until more data
+becomes available or a connection is accepted, and they are used by [Network.AsyncChannel](network.channel#NetworkAsyncChannel). Event-driven code typically
+relies on the synchronous interface together with the channel layer's readiness handling.
 
-`def nextMessage(self)`
-
-Returns the next message object in the serializer's buffer or `none` if no
-message object can be constructed from the data in the buffer. The data used to
-create the message is then removed from the buffer.
-
-## containsMessage
-
-`def containsMessage(const self)`
-
-Returns `true` if a message can be constructed from the data in the serializer's
-buffer; otherwise returns `false` .
-
-## write
-
-`def write(self, data)`
-
-Appends the data provided by `data` to the serializer's buffer. The `data`
-parameter must be an instance of [DataStream](serializer.datastream#DataStream).
-
-## read
-
-`def read(self)`
-
-Returns the serializer's buffer as an instance of [DataStream](serializer.datastream#DataStream) or `none` if the
-buffer is empty.
-
-## remove
-
-`def remove(self, count)`
-
-Removes the `count` first bytes from the begining of the serializer's buffer.
-
-
-# Packages
+## Packages
 
 * [[Network|Package Network]]
 
-# Classes
+## Classes
 
+* [Network.AsyncDataSerializer](network.serializers.data#NetworkAsyncDataSerializer)
+* [Network.AsyncDatagramSerializer](network.serializers.datagram#NetworkAsyncDatagramSerializer)
+* [Network.AsyncServerSerializer](network.serializers.server#NetworkAsyncServerSerializer)
+* [Network.AsyncTextSerializer](network.serializers.text#NetworkAsyncTextSerializer)
 * [Network.DataSerializer](network.serializers.data#NetworkDataSerializer)
+* [Network.Datagram](network.serializers.datagram#NetworkDatagram)
+* [Network.DatagramSerializer](network.serializers.datagram#NetworkDatagramSerializer)
 * [Network.ServerSerializer](network.serializers.server#NetworkServerSerializer)
 * [Network.TextSerializer](network.serializers.text#NetworkTextSerializer)
 

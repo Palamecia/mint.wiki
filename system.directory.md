@@ -1,243 +1,279 @@
-# Module
+# Module `system.directory`
+
+## Description
 
 `load system.directory`
-
 
 This module provides the [System.Directory](system.directory#SystemDirectory) class which allow interactions
 with the filesystem for one specific directory or for navigation over the
 filesystem.
 
-
-# Packages
+## Packages
 
 * [[System|Package System]]
 
-# Classes
+## Classes
 
-## System.Directory
-
+### System.Directory
 
 This class is used to manipulate path names, access information regarding
-paths and files, and manipulate the underling file system.
+paths and files, and manipulate the underlying file system.
 
 The "/" character is used as a universal directory separator in the same
 way that "/" is used as a path separator in URLs. If you always use "/"
 as a directory separator, this class will translate your paths to conform
-to the underling operating system.
+to the underlying operating system.
 
-
-### Members
+#### Public members
 
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
-| `+` `const`  | [/](#SystemDirectory-1) | Returns an instance of System.Directory that point to the sub-directory ident... |
-| `+` `const`  | [absoluteFilePath](#SystemDirectoryabsoluteFilePath) | Returns the path of the file identified by `file_name` under the directory as... |
-| `+` `const`  | [absolutePath](#SystemDirectoryabsolutePath) | Returns the directory path as an absolute path.  |
-| `+` `const`  | [cd](#SystemDirectorycd) | Changes directory to `dir_name` . An instance of SystemError is raised on err... |
-| `+` `const`  | [cdUp](#SystemDirectorycdUp) | Changes directory by moving one directory up from the current directory. An i... |
-| `+` `const`  | [contains](#SystemDirectorycontains) | Returns `true` if the file or directory called `file_name` exists; otherwise ... |
-| `+` `@` `const`  | [current](#SystemDirectorycurrent) | Returns the application's current directory.  |
-| `+` `const`  | [exists](#SystemDirectoryexists) | Returns `true` if the directory exists; otherwise returns `false` .  |
-| `+` `const`  | [filePath](#SystemDirectoryfilePath) | Returns the path of the file identified by `file_name` under the directory.  |
-| `-` `@`  | [g_lib](#SystemDirectoryg_lib) | Global library handle. |
-| `+` `const`  | [getFile](#SystemDirectorygetFile) | Returns the file identified by `file_name` under the directory as an instance... |
-| `+` `const`  | [getName](#SystemDirectorygetName) | Returns the name of the directory, excluding the path.  |
-| `+` `const`  | [getPath](#SystemDirectorygetPath) | Returns the directory path.  |
-| `+` `@` `const`  | [home](#SystemDirectoryhome) | Returns the user's home directory.  |
-| `+` `const`  | [isAbsolute](#SystemDirectoryisAbsolute) | Returns `true` if the directory's path is absolute; otherwise returns `false` .  |
-| `+` `const`  | [isReadable](#SystemDirectoryisReadable) | Returns `true` if the directory is readable and we can open files by name; ot... |
-| `+` `const`  | [isRelative](#SystemDirectoryisRelative) | Returns `true` if the directory path is relative; otherwise returns `false` .... |
-| `+` `const`  | [isRoot](#SystemDirectoryisRoot) | Returns `true` if the directory is the root directory; otherwise returns `fa`... |
-| `+` `const`  | [list](#SystemDirectorylist) | Returns an iterator on each file and directory name contained in this directo... |
-| `+` `const`  | [makeAbsolute](#SystemDirectorymakeAbsolute) | Converts the directory path to an absolute path. If it is already absolute no... |
-| `+` `const`  | [mkdir](#SystemDirectorymkdir) | Creates a sub-directory called `path` with default permissions. An instance o... |
-| `+` `const`  | [mkpath](#SystemDirectorymkpath) | Creates the directory path `path` under this directory. The function will cre... |
-| `+` `const`  | [new](#SystemDirectorynew) | Creates a new instance pointing to the directory specified by the given `pat`... |
-| `-`  | [path](#SystemDirectorypath) | Internal directory path. |
-| `+` `const`  | [relativeFilePath](#SystemDirectoryrelativeFilePath) | Returns the path of the file identified by `file_name` as a path relative to ... |
-| `+` `const`  | [remove](#SystemDirectoryremove) | Removes the file or directory `file_name` . If `file_name` identify a directo... |
-| `+` `const`  | [rename](#SystemDirectoryrename) | Renames a file or directory from `old_file_name` to `new_file_name` . An inst... |
-| `+` `const`  | [rmdir](#SystemDirectoryrmdir) | Removes the directory specified by `path` . The directory must be empty to su... |
-| `+` `const`  | [rmpath](#SystemDirectoryrmpath) | Removes the directory path `path` . The function will remove all parent direc... |
-| `+` `@` `const`  | [root](#SystemDirectoryroot) | Returns the root directory.  |
-| `+` `@` `const`  | [separator](#SystemDirectoryseparator) | Native directory separator: "/" under Unix and "\" under Windows. |
-| `+` `@` `const`  | [separatorPattern](#SystemDirectoryseparatorPattern) | Pattern used to search for a separator in a path. |
-| `+` `@` `const`  | [setCurrent](#SystemDirectorysetCurrent) | Sets the application's current working directory to `path` . An instance of S... |
+| `const`  | [/](#SystemDirectory-1) | Returns an instance of `System.Directory.System.Directory` that point to the su... |
+| `const`  | [cd](#SystemDirectorycd) | Changes directory to `dir_name`. Raises `System.Directory.Exception.SystemError` ... |
+| `const`  | [cdUp](#SystemDirectorycdUp) | Changes directory by moving one directory up from the current directory. Raises ``... |
+| `const`  | [contains](#SystemDirectorycontains) | Returns `true` if the file or directory called `fileName` exists; otherwise returns ``... |
+| `@` `const`  | [current](#SystemDirectorycurrent) | Returns the application's current directory.  |
+| `const`  | [exists](#SystemDirectoryexists) | Returns `true` if the directory exists; otherwise returns `false`. Raises `System.`... |
+| `const`  | [getAbsoluteFilePath](#SystemDirectorygetAbsoluteFilePath) | Returns the path of the file identified by `fileName` under the directory as an... |
+| `const`  | [getAbsolutePath](#SystemDirectorygetAbsolutePath) | Returns the directory path as an absolute path. Raises `System.Directory.Excep`... |
+| `const`  | [getCanonicalFilePath](#SystemDirectorygetCanonicalFilePath) | Returns the path of the file identified by `fileName` under the directory as a ... |
+| `const`  | [getCanonicalPath](#SystemDirectorygetCanonicalPath) | Returns the directory path as a canonical path. Raises `System.Directory.Excep`... |
+| `const`  | [getFile](#SystemDirectorygetFile) | Returns the file identified by `fileName` under the directory as an instance of ``... |
+| `const`  | [getFilePath](#SystemDirectorygetFilePath) | Returns the path of the file identified by `fileName` under the directory.  |
+| `const`  | [getName](#SystemDirectorygetName) | Returns the name of the directory, excluding the path.  |
+| `const`  | [getPath](#SystemDirectorygetPath) | Returns the directory path.  |
+| `const`  | [getRelativeFilePath](#SystemDirectorygetRelativeFilePath) | Returns the path of the file identified by `fileName` as a path relative to the... |
+| `@` `const`  | [home](#SystemDirectoryhome) | Returns the user's home directory.  |
+| `const`  | [isAbsolute](#SystemDirectoryisAbsolute) | Returns `true` if the directory's path is absolute; otherwise returns `false`. Ra... |
+| `const`  | [isCanonical](#SystemDirectoryisCanonical) | Returns `true` if the directory's path is canonical; otherwise returns `false`. R... |
+| `const`  | [isReadable](#SystemDirectoryisReadable) | Returns `true` if the directory is readable and we can open files by name; othe... |
+| `const`  | [isRelative](#SystemDirectoryisRelative) | Returns `true` if the directory path is relative; otherwise returns `false`. (Und... |
+| `const`  | [isRoot](#SystemDirectoryisRoot) | Returns `true` if the directory is the root directory; otherwise returns `false`. ... |
+| `const`  | [isSubPath](#SystemDirectoryisSubPath) | Returns `true` if the path identified by `path` is a sub path of `self`; otherwise ... |
+| `const`  | [list](#SystemDirectorylist) | Returns an iterator on each file and directory name contained in this directo... |
+| `const`  | [makeAbsolute](#SystemDirectorymakeAbsolute) | Converts the directory path to an absolute path. If it is already absolute no... |
+| `const`  | [makeCanonical](#SystemDirectorymakeCanonical) | Converts the directory path to a canonical path. If it is already canonical n... |
+| `const`  | [mkdir](#SystemDirectorymkdir) | Creates a sub-directory called `path` with default permissions. Raises `System.D`... |
+| `const`  | [mkpath](#SystemDirectorymkpath) | Creates the directory path `path` under this directory. The function will creat... |
+| `const`  | [new](#SystemDirectorynew) | Creates a new instance pointing to the directory specified by the given `path`.... |
+| `const`  | [remove](#SystemDirectoryremove) | Removes the file or directory `fileName`. If `fileName` identify a directory, all... |
+| `const`  | [rename](#SystemDirectoryrename) | Renames a file or directory from `oldFileName` to `newFileName`. Raises `System.Di`... |
+| `const`  | [rmdir](#SystemDirectoryrmdir) | Removes the directory specified by `path`. The directory must be empty to succeed.... |
+| `const`  | [rmpath](#SystemDirectoryrmpath) | Removes the directory path `path`. The function will remove all parent director... |
+| `@` `const`  | [root](#SystemDirectoryroot) | Returns the root directory.  |
+| `@` `const`  | [setCurrent](#SystemDirectorysetCurrent) | Sets the application's current working directory to `path`. Raises `System.Direc`... |
+
+#### Private members
+
+| Modifiers | Member | Description |
+|-----------|--------|-------------|
+| `@` `const`  | [g_lib](#SystemDirectoryg_lib) | Global library handle.  |
+| `final`  | [path](#SystemDirectorypath) | Internal directory path.  |
 
 
-# Constants
+
+## Constants
 
 * [System.Dir](#SystemDir)
 
-# Descriptions
+## Functions
 
-## System.Dir
+* [toDirectory](#toDirectory)
 
-`Directory`
+## Descriptions
+
+### System.Dir
+
+`System.Directory`
 
 Shortcut alias for [System.Directory](system.directory#SystemDirectory).
 
-## System.Directory./
+### System.Directory./
 
 `def (self, path)`
 
-
 Returns an instance of [System.Directory](system.directory#SystemDirectory) that point to the
-sub-directory identified by `path` .
+sub-directory identified by `path`.
 
-
-## System.Directory.absoluteFilePath
-
-`def (const self, file_name)`
-
-
-Returns the path of the file identified by `file_name` under the
-directory as an absolute path.
-
-
-## System.Directory.absolutePath
-
-`def (const self)`
-
-
-Returns the directory path as an absolute path.
-
-
-## System.Directory.cd
+### System.Directory.cd
 
 `def (self, dir_name)`
 
+Changes directory to `dir_name`.
 
-Changes directory to `dir_name` .
+Raises [Exception.SystemError](exception.system#ExceptionSystemError) on error.
 
-An instance of [SystemError](exception.system#SystemError) is raised on error.
-
-
-## System.Directory.cdUp
+### System.Directory.cdUp
 
 `def (self)`
-
 
 Changes directory by moving one directory up from the current
 directory.
 
-An instance of [SystemError](exception.system#SystemError) is raised on error.
+Raises [Exception.SystemError](exception.system#ExceptionSystemError) on error.
 
+### System.Directory.contains
 
-## System.Directory.contains
+`def (const self, fileName)`
 
-`def (const self, file_name)`
+Returns `true` if the file or directory called `fileName` exists;
+otherwise returns `false`.
 
+Raises [Exception.SystemError](exception.system#ExceptionSystemError) on error.
 
-Returns `true` if the file or directory called `file_name` exists;
-otherwise returns `false` .
-
-
-## System.Directory.current
+### System.Directory.current
 
 `def ()`
 
-
 Returns the application's current directory.
 
-
-## System.Directory.exists
+### System.Directory.exists
 
 `def (const self)`
 
+Returns `true` if the directory exists; otherwise returns `false`.
 
-Returns `true` if the directory exists; otherwise returns `false` .
+Raises [Exception.SystemError](exception.system#ExceptionSystemError) on error.
 
-
-## System.Directory.filePath
-
-`def (const self, file_name)`
-
-
-Returns the path of the file identified by `file_name` under the
-directory.
-
-
-## System.Directory.g_lib
+### System.Directory.g_lib
 
 `lib ('libmint-system')`
 
 Global library handle.
 
-## System.Directory.getFile
+### System.Directory.getAbsoluteFilePath
 
-`def (const self, file_name)`
+`def (const self, fileName)`
 
+Returns the path of the file identified by `fileName` under the
+directory as an absolute path.
 
-Returns the file identified by `file_name` under the directory as an
-instance of [System.File](system.file#SystemFile).
+Raises [Exception.SystemError](exception.system#ExceptionSystemError) on error.
 
-
-## System.Directory.getName
+### System.Directory.getAbsolutePath
 
 `def (const self)`
 
+Returns the directory path as an absolute path.
+
+Raises [Exception.SystemError](exception.system#ExceptionSystemError) on error.
+
+### System.Directory.getCanonicalFilePath
+
+`def (const self, fileName)`
+
+Returns the path of the file identified by `fileName` under the
+directory as a canonical path.
+
+Raises [Exception.SystemError](exception.system#ExceptionSystemError) on error.
+
+### System.Directory.getCanonicalPath
+
+`def (const self)`
+
+Returns the directory path as a canonical path.
+
+Raises [Exception.SystemError](exception.system#ExceptionSystemError) on error.
+
+### System.Directory.getFile
+
+`def (const self, fileName)`
+
+Returns the file identified by `fileName` under the directory as an
+instance of [System.File](system.file#SystemFile).
+
+### System.Directory.getFilePath
+
+`def (const self, fileName)`
+
+Returns the path of the file identified by `fileName` under the
+directory.
+
+### System.Directory.getName
+
+`def (const self)`
 
 Returns the name of the directory, excluding the path.
 
-
-## System.Directory.getPath
+### System.Directory.getPath
 
 `def (const self)`
-
 
 Returns the directory path.
 
+### System.Directory.getRelativeFilePath
 
-## System.Directory.home
+`def (const self, fileName)`
+
+Returns the path of the file identified by `fileName` as a path
+relative to the directory.
+
+Raises [Exception.SystemError](exception.system#ExceptionSystemError) on error.
+
+### System.Directory.home
 
 `def ()`
 
-
 Returns the user's home directory.
 
-
-## System.Directory.isAbsolute
+### System.Directory.isAbsolute
 
 `def (const self)`
-
 
 Returns `true` if the directory's path is absolute; otherwise returns
-`false` .
+`false`.
 
+Raises [Exception.SystemError](exception.system#ExceptionSystemError) on error.
 
-## System.Directory.isReadable
+### System.Directory.isCanonical
 
 `def (const self)`
 
+Returns `true` if the directory's path is canonical; otherwise returns
+`false`.
+
+Raises [Exception.SystemError](exception.system#ExceptionSystemError) on error.
+
+### System.Directory.isReadable
+
+`def (const self)`
 
 Returns `true` if the directory is readable and we can open files by
-name; otherwise returns `false` .
+name; otherwise returns `false`.
 
+Raises [Exception.SystemError](exception.system#ExceptionSystemError) on error.
 
-## System.Directory.isRelative
+### System.Directory.isRelative
 
 `def (const self)`
-
 
 Returns `true` if the directory path is relative; otherwise returns
-`false` . (Under Unix a path is relative if it does not start with a
+`false`. (Under Unix a path is relative if it does not start with a
 "/").
 
+Raises [Exception.SystemError](exception.system#ExceptionSystemError) on error.
 
-## System.Directory.isRoot
+### System.Directory.isRoot
 
 `def (const self)`
 
-
 Returns `true` if the directory is the root directory; otherwise returns
-`false` .
+`false`.
 
+Raises [Exception.SystemError](exception.system#ExceptionSystemError) on error.
 
-## System.Directory.list
+### System.Directory.isSubPath
+
+`def (const self, path)`
+
+Returns `true` if the path identified by `path` is a sub path of `self`;
+otherwise returns `false`.
+
+Raises [Exception.SystemError](exception.system#ExceptionSystemError) on error.
+
+### System.Directory.list
 
 `def (const self, filter = none)`
-
 
 Returns an iterator on each file and directory name contained in this
 directory. If `filter` is given and is a valid regex, the returned
@@ -246,153 +282,144 @@ iterator is pre-filtered to provide only name that match the pattern.
 The results of this method can be used with the [System.Directory.getFile](system.directory#SystemDirectorygetFile)
 method to get extra informations.
 
-Example:
-```mint
+```mn
 dir = System.Directory(path)
 
 for entry in dir.list() {
     file = dir.getFile(entry)
     if file.isDirectory() {
-         // handle directories
+        // handle directories
     } else {
         // handle files
     }
 }
 ```
 
+Raises [Exception.SystemError](exception.system#ExceptionSystemError) on error.
 
-## System.Directory.makeAbsolute
+### System.Directory.makeAbsolute
 
 `def (self)`
-
 
 Converts the directory path to an absolute path. If it is already
 absolute nothing happens.
 
+Raises [Exception.SystemError](exception.system#ExceptionSystemError) on error.
 
-## System.Directory.mkdir
+### System.Directory.makeCanonical
 
-`def (self, path)`
+`def (self)`
 
+Converts the directory path to a canonical path. If it is already
+canonical nothing happens.
+
+Raises [Exception.SystemError](exception.system#ExceptionSystemError) on error.
+
+### System.Directory.mkdir
+
+`def (const self, path)`
 
 Creates a sub-directory called `path` with default permissions.
 
-An instance of [SystemError](exception.system#SystemError) is raised on error.
+Raises [Exception.SystemError](exception.system#ExceptionSystemError) on error.
 
+### System.Directory.mkpath
 
-## System.Directory.mkpath
-
-`def (self, path)`
-
+`def (const self, path)`
 
 Creates the directory path `path` under this directory. The function
 will create all parent directories necessary to create the directory.
 
-An instance of [SystemError](exception.system#SystemError) is raised on error.
+Raises [Exception.SystemError](exception.system#ExceptionSystemError) on error.
 
+`def (const self)`
 
-## System.Directory.new
+Creates the directory path of this object. The function will create
+all parent directories necessary to create the directory.
+
+Raises [Exception.SystemError](exception.system#ExceptionSystemError) on error.
+
+### System.Directory.new
 
 `def (self, path = '.')`
 
-
 Creates a new instance pointing to the directory specified by the
-given `path` .
+given `path`. The parameter is used as a string to get the target directory path.
 
-If `path` is already an instance of [System.Directory](system.directory#SystemDirectory), this instance
-is returned.
-
-If `path` provides a `toDirectory` method, this method is used to
-create the returned value; otherwise the variable is used as a string
-to get the target directory path.
-
-
-## System.Directory.path
+### System.Directory.path
 
 `''`
 
 Internal directory path.
 
-## System.Directory.relativeFilePath
+### System.Directory.remove
 
-`def (const self, file_name)`
+`def (self, fileName)`
 
+Removes the file or directory `fileName`. If `fileName` identify
+a directory, all its content is removed recursively.
 
-Returns the path of the file identified by `file_name` as a path
-relative to the directory.
+Raises [Exception.SystemError](exception.system#ExceptionSystemError) on error.
 
+### System.Directory.rename
 
-## System.Directory.remove
+`def (self, oldFileName, newFileName)`
 
-`def (self, file_name)`
+Renames a file or directory from `oldFileName` to `newFileName`.
 
+Raises [Exception.SystemError](exception.system#ExceptionSystemError) on error.
 
-Removes the file or directory `file_name` . If `file_name` identify
-a directory, all its content is removbed recusively.
+### System.Directory.rmdir
 
-An instance of [SystemError](exception.system#SystemError) is raised on error.
+`def (const self, path)`
 
-
-## System.Directory.rename
-
-`def (self, old_file_name, new_file_name)`
-
-
-Renames a file or directory from `old_file_name` to `new_file_name` .
-
-An instance of [SystemError](exception.system#SystemError) is raised on error.
-
-
-## System.Directory.rmdir
-
-`def (self, path)`
-
-
-Removes the directory specified by `path` . The directory must be empty
+Removes the directory specified by `path`. The directory must be empty
 to succeed.
 
-An instance of [SystemError](exception.system#SystemError) is raised on error.
+Raises [Exception.SystemError](exception.system#ExceptionSystemError) on error.
 
+`def (const self)`
 
-## System.Directory.rmpath
+Removes this directory. The directory must be empty to succeed.
 
-`def (self, path)`
+Raises [Exception.SystemError](exception.system#ExceptionSystemError) on error.
 
+### System.Directory.rmpath
 
-Removes the directory path `path` . The function will remove all parent
-directories in `path` , provided that they are empty. This is the opposite
+`def (const self, path)`
+
+Removes the directory path `path`. The function will remove all parent
+directories in `path`, provided that they are empty. This is the opposite
 of [System.Directory.mkpath](system.directory#SystemDirectorymkpath).
 
-An instance of [SystemError](exception.system#SystemError) is raised on error.
+Raises [Exception.SystemError](exception.system#ExceptionSystemError) on error.
 
+`def (const self)`
 
-## System.Directory.root
+Removes this directory path. The function will remove all parent
+directories in this path, provided that they are empty. This is the
+opposite of [System.Directory.mkpath](system.directory#SystemDirectorymkpath).
+
+Raises [Exception.SystemError](exception.system#ExceptionSystemError) on error.
+
+### System.Directory.root
 
 `def ()`
 
-
 Returns the root directory.
 
-
-## System.Directory.separator
-
-`none`
-
-Native directory separator: "/" under Unix and "\" under Windows.
-
-## System.Directory.separatorPattern
-
-`none`
-
-Pattern used to search for a separator in a path.
-
-## System.Directory.setCurrent
+### System.Directory.setCurrent
 
 `def (path)`
 
+Sets the application's current working directory to `path`.
 
-Sets the application's current working directory to `path` .
+Raises [Exception.SystemError](exception.system#ExceptionSystemError) on error.
 
-An instance of [SystemError](exception.system#SystemError) is raised on error.
+### toDirectory
 
+`def (self)`
+
+Converts `self` to [System.Directory](system.directory#SystemDirectory). If `value` is already a [System.Directory](system.directory#SystemDirectory), the object is returned; otherwise,
+if it provides a `toDirectory` method, the result of the method call is returned; otherwise, a new object is created.
 

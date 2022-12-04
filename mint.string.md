@@ -1,12 +1,12 @@
-# Module
+# Module `mint.string`
+
+## Description
 
 `load mint.string`
 
-
 This module provides a set of functions to perform extra operations on strings.
 
-
-# Functions
+## Functions
 
 * [isAlnum](#isAlnum)
 * [isAlpha](#isAlpha)
@@ -28,179 +28,147 @@ This module provides a set of functions to perform extra operations on strings.
 * [toLower](#toLower)
 * [toUpper](#toUpper)
 * [trim](#trim)
+* [utf8ByteCount](#utf8ByteCount)
 
-# Descriptions
+## Descriptions
 
-## isAlnum
+### isAlnum
 
 `def (const self)`
-
 
 Returns `true` if any character in `self` a decimal digit or a letter; otherwise
-returns `false` .
+returns `false`.
 
-
-## isAlpha
-
-`def (const self)`
-
-
-Returns `true` if any character in `self` a letter; otherwise returns `false` .
-
-
-## isAscii
+### isAlpha
 
 `def (const self)`
 
+Returns `true` if any character in `self` a letter; otherwise returns `false`.
 
-Returns `true` if any character in `self` is ASCII; otherwise returns `false` .
-
-
-## isBlank
+### isAscii
 
 `def (const self)`
 
+Returns `true` if any character in `self` is ASCII; otherwise returns `false`.
+
+### isBlank
+
+`def (const self)`
 
 Returns `true` if any character in `self` a blank character; otherwise
-returns `false` .
+returns `false`.
 
-
-## isCapitalized
+### isCapitalized
 
 `def (const self)`
-
 
 Returns `true` if `self` is capitalized (the first character of each word is
-uppercase and remaining characters are lowercase); otherwise returns `false` .
+uppercase and remaining characters are lowercase); otherwise returns `false`.
 
-
-## isCntrl
+### isCntrl
 
 `def (const self)`
-
 
 Returns `true` if any character in `self` a control character; otherwise
-returns `false` .
+returns `false`.
 
-
-## isDigit
+### isDigit
 
 `def (const self)`
-
 
 Returns `true` if any character in `self` a decimal digit; otherwise returns
-`false` .
+`false`.
 
-
-## isGraph
-
-`def (const self)`
-
-
-Returns `true` if any character in `self` has a graphical representation;
-otherwise returns `false` .
-
-
-## isLower
+### isGraph
 
 `def (const self)`
 
+Returns `true` if any character in `self` has a graphical representation; 
+otherwise returns `false`.
+
+### isLower
+
+`def (const self)`
 
 Returns `true` if any character in `self` is lowercase; otherwise
-returns `false` .
+returns `false`.
 
-
-## isPrint
+### isPrint
 
 `def (const self)`
-
 
 Returns `true` if any character in `self` is printable; otherwise returns
-`false` .
+`false`.
 
-
-## isPunct
+### isPunct
 
 `def (const self)`
-
 
 Returns `true` if any character in `self` is a punctuation character; otherwise
-returns `false` .
+returns `false`.
 
-
-## isSpace
+### isSpace
 
 `def (const self)`
-
 
 Returns `true` if any character in `self` a space character; otherwise
-returns `false` .
+returns `false`.
 
-
-## isUpper
+### isUpper
 
 `def (const self)`
-
 
 Returns `true` if any character in `self` is uppercase; otherwise
-returns `false` .
+returns `false`.
 
-
-## isWord
+### isWord
 
 `def (const self)`
 
-
 Returns `true` if any character in `self` a decimal digit, a letter, or an
-underscore (`'_'` ); otherwise returns `false` .
+underscore (`'_'`); otherwise returns `false`.
 
-
-## ltrim
+### ltrim
 
 `def (self)`
-
 
 Returns a new string after removing any leading whitespaces.
 
-
-## rtrim
+### rtrim
 
 `def (self)`
 
-
 Returns a new string after removing any trailing whitespaces.
 
-
-## toCapitalized
+### toCapitalized
 
 `def (const self)`
-
 
 Returns a new string after replacing each first character of each word by
 uppercase and remaining characters by lowercase.
 
-
-## toLower
+### toLower
 
 `def (const self)`
-
 
 Returns a new string after replacing each character by lowercase.
 
-
-## toUpper
+### toUpper
 
 `def (const self)`
 
-
 Returns a new string after replacing each character by uppercase.
 
-
-## trim
+### trim
 
 `def (self)`
 
-
 Returns a new string after removing any leading and trailing whitespaces.
 
+### utf8ByteCount
+
+`def (self)`
+
+Returns the amount of bytes used to represent the string using the UTF-8
+encoding (excluding the trailing `'\0'` character).
 

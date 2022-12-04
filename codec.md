@@ -1,20 +1,21 @@
-# Description
+# Module `codec`
+
+## Description
 
 This module provides tool to manage data types and encodings. It allow to
 perform data types checks and conversions.
 
-
-# Packages
+## Packages
 
 * [[Codec|Package Codec]]
 
-# Enums
+## Enums
 
-* [Codec.Iconv.State](codec.iconv#CodecIconvState)
+* [Codec.Status](codec.codec#CodecStatus)
 
-# Classes
+## Classes
 
 * [Codec.Iconv](codec.iconv#CodecIconv)
-* [Codec.Iconv.InvalidByteSequence](codec.iconv#CodecIconvInvalidByteSequence)
-* [Codec.MimeTypes](codec.mimetypes#CodecMimeTypes)
+* [Codec.MimeTypes](codec.mime-types#CodecMimeTypes)
+* [Codec.TextCodec](codec.codec#CodecTextCodec)
 

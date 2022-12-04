@@ -1,986 +1,1144 @@
-# Module
+# Module `exception.system`
+
+## Description
 
 `load exception.system`
-
 
 This module provides classes to store exception contexts raised by the
 [system](system) module.
 
+## Packages
 
-# Enums
+* [[Exception|Package Exception]]
 
-## SystemError.Errno
+## Enums
 
+### Exception.SystemError.Errno
 
-This enum provides the list of `errno` codes.
-
+This enum provides the list of `errno` codes. The effective value of the
+error code can depend on the current system.
 
 | Constant | Value | Description |
 |----------|-------|-------------|
-| [E2BIG](#SystemErrorErrnoE2BIG) | `7` | Arg list too long |
-| [EACCES](#SystemErrorErrnoEACCES) | `13` | Permission denied |
-| [EADDRINUSE](#SystemErrorErrnoEADDRINUSE) | `112` | Address already in use |
-| [EADDRNOTAVAIL](#SystemErrorErrnoEADDRNOTAVAIL) | `125` | Address not available |
-| [EADV](#SystemErrorErrnoEADV) | `68` | Advertise error |
-| [EAFNOSUPPORT](#SystemErrorErrnoEAFNOSUPPORT) | `106` | Address family not supported by protocol family |
-| [EAGAIN](#SystemErrorErrnoEAGAIN) | `11` | No more processes |
-| [EALREADY](#SystemErrorErrnoEALREADY) | `120` | Socket already connected |
-| [EBADE](#SystemErrorErrnoEBADE) | `50` | Invalid exchange |
-| [EBADF](#SystemErrorErrnoEBADF) | `9` | Bad file number |
-| [EBADFD](#SystemErrorErrnoEBADFD) | `81` | f.d. invalid for this operation |
-| [EBADMSG](#SystemErrorErrnoEBADMSG) | `77` | Trying to read unreadable message |
-| [EBADR](#SystemErrorErrnoEBADR) | `51` | Invalid request descriptor |
-| [EBADRQC](#SystemErrorErrnoEBADRQC) | `54` | Invalid request code |
-| [EBADSLT](#SystemErrorErrnoEBADSLT) | `55` | Invalid slot |
-| [EBFONT](#SystemErrorErrnoEBFONT) | `57` | Bad font file fmt |
-| [EBUSY](#SystemErrorErrnoEBUSY) | `16` | Mount device busy |
-| [ECASECLASH](#SystemErrorErrnoECASECLASH) | `137` | Filename exists with different case |
-| [ECHILD](#SystemErrorErrnoECHILD) | `10` | No children |
-| [ECHRNG](#SystemErrorErrnoECHRNG) | `37` | Channel number out of range |
-| [ECOMM](#SystemErrorErrnoECOMM) | `70` | Communication error on send |
-| [ECONNABORTED](#SystemErrorErrnoECONNABORTED) | `113` | Connection aborted |
-| [ECONNREFUSED](#SystemErrorErrnoECONNREFUSED) | `111` | Connection refused |
-| [ECONNRESET](#SystemErrorErrnoECONNRESET) | `104` | Connection reset by peer |
-| [EDEADLK](#SystemErrorErrnoEDEADLK) | `45` | Deadlock condition |
-| [EDEADLOCK](#SystemErrorErrnoEDEADLOCK) | `56` | File locking deadlock error |
-| [EDESTADDRREQ](#SystemErrorErrnoEDESTADDRREQ) | `121` | Destination address required |
-| [EDOM](#SystemErrorErrnoEDOM) | `33` | Math arg out of domain of func |
-| [EDOTDOT](#SystemErrorErrnoEDOTDOT) | `76` | Cross mount point (not really error) |
-| [EDQUOT](#SystemErrorErrnoEDQUOT) | `132` |  |
-| [EEXIST](#SystemErrorErrnoEEXIST) | `17` | File exists |
-| [EFAULT](#SystemErrorErrnoEFAULT) | `14` | Bad address |
-| [EFBIG](#SystemErrorErrnoEFBIG) | `27` | File too large |
-| [EFTYPE](#SystemErrorErrnoEFTYPE) | `79` | Inappropriate file type or format |
-| [EHOSTDOWN](#SystemErrorErrnoEHOSTDOWN) | `117` | Host is down |
-| [EHOSTUNREACH](#SystemErrorErrnoEHOSTUNREACH) | `118` | Host is unreachable |
-| [EIDRM](#SystemErrorErrnoEIDRM) | `36` | Identifier removed |
-| [EILSEQ](#SystemErrorErrnoEILSEQ) | `138` |  |
-| [EINPROGRESS](#SystemErrorErrnoEINPROGRESS) | `119` | Connection already in progress |
-| [EINTR](#SystemErrorErrnoEINTR) | `4` | Interrupted system call |
-| [EINVAL](#SystemErrorErrnoEINVAL) | `22` | Invalid argument |
-| [EIO](#SystemErrorErrnoEIO) | `5` | I/O error |
-| [EISCONN](#SystemErrorErrnoEISCONN) | `127` | Socket is already connected |
-| [EISDIR](#SystemErrorErrnoEISDIR) | `21` | Is a directory |
-| [EL2HLT](#SystemErrorErrnoEL2HLT) | `44` | Level 2 halted |
-| [EL2NSYNC](#SystemErrorErrnoEL2NSYNC) | `38` | Level 2 not synchronized |
-| [EL3HLT](#SystemErrorErrnoEL3HLT) | `39` | Level 3 halted |
-| [EL3RST](#SystemErrorErrnoEL3RST) | `40` | Level 3 reset |
-| [ELBIN](#SystemErrorErrnoELBIN) | `75` | Inode is remote (not really error) |
-| [ELIBACC](#SystemErrorErrnoELIBACC) | `83` | Can't access a needed shared lib |
-| [ELIBBAD](#SystemErrorErrnoELIBBAD) | `84` | Accessing a corrupted shared lib |
-| [ELIBEXEC](#SystemErrorErrnoELIBEXEC) | `87` | Attempting to exec a shared library |
-| [ELIBMAX](#SystemErrorErrnoELIBMAX) | `86` | Attempting to link in too many libs |
-| [ELIBSCN](#SystemErrorErrnoELIBSCN) | `85` | .lib section in a.out corrupted |
-| [ELNRNG](#SystemErrorErrnoELNRNG) | `41` | Link number out of range |
-| [ELOOP](#SystemErrorErrnoELOOP) | `92` | Too many symbolic links |
-| [EMFILE](#SystemErrorErrnoEMFILE) | `24` | Too many open files |
-| [EMLINK](#SystemErrorErrnoEMLINK) | `31` | Too many links |
-| [EMSGSIZE](#SystemErrorErrnoEMSGSIZE) | `122` | Message too long |
-| [EMULTIHOP](#SystemErrorErrnoEMULTIHOP) | `74` | Multihop attempted |
-| [ENAMETOOLONG](#SystemErrorErrnoENAMETOOLONG) | `91` | File or path name too long |
-| [ENETDOWN](#SystemErrorErrnoENETDOWN) | `115` | Network interface is not configured |
-| [ENETRESET](#SystemErrorErrnoENETRESET) | `126` |  |
-| [ENETUNREACH](#SystemErrorErrnoENETUNREACH) | `114` | Network is unreachable |
-| [ENFILE](#SystemErrorErrnoENFILE) | `23` | Too many open files in system |
-| [ENMFILE](#SystemErrorErrnoENMFILE) | `89` | No more files |
-| [ENOANO](#SystemErrorErrnoENOANO) | `53` | No anode |
-| [ENOBUFS](#SystemErrorErrnoENOBUFS) | `105` | No buffer space available |
-| [ENOCSI](#SystemErrorErrnoENOCSI) | `43` | No CSI structure available |
-| [ENODATA](#SystemErrorErrnoENODATA) | `61` | No data (for no delay io) |
-| [ENODEV](#SystemErrorErrnoENODEV) | `19` | No such device |
-| [ENOENT](#SystemErrorErrnoENOENT) | `2` | No such file or directory |
-| [ENOEXEC](#SystemErrorErrnoENOEXEC) | `8` | Exec format error |
-| [ENOLCK](#SystemErrorErrnoENOLCK) | `46` | No record locks available |
-| [ENOLINK](#SystemErrorErrnoENOLINK) | `67` | The link has been severed |
-| [ENOMEDIUM](#SystemErrorErrnoENOMEDIUM) | `135` | No medium (in tape drive) |
-| [ENOMEM](#SystemErrorErrnoENOMEM) | `12` | Not enough core |
-| [ENOMSG](#SystemErrorErrnoENOMSG) | `35` | No message of desired type |
-| [ENONET](#SystemErrorErrnoENONET) | `64` | Machine is not on the network |
-| [ENOPKG](#SystemErrorErrnoENOPKG) | `65` | Package not installed |
-| [ENOPROTOOPT](#SystemErrorErrnoENOPROTOOPT) | `109` | Protocol not available |
-| [ENOSHARE](#SystemErrorErrnoENOSHARE) | `136` | No such host or network path |
-| [ENOSPC](#SystemErrorErrnoENOSPC) | `28` | No space left on device |
-| [ENOSR](#SystemErrorErrnoENOSR) | `63` | Out of streams resources |
-| [ENOSTR](#SystemErrorErrnoENOSTR) | `60` | Device not a stream |
-| [ENOSYS](#SystemErrorErrnoENOSYS) | `88` | Function not implemented |
-| [ENOTBLK](#SystemErrorErrnoENOTBLK) | `15` | Block device required |
-| [ENOTCONN](#SystemErrorErrnoENOTCONN) | `128` | Socket is not connected |
-| [ENOTDIR](#SystemErrorErrnoENOTDIR) | `20` | Not a directory |
-| [ENOTEMPTY](#SystemErrorErrnoENOTEMPTY) | `90` | Directory not empty |
-| [ENOTSOCK](#SystemErrorErrnoENOTSOCK) | `108` | Socket operation on non-socket |
-| [ENOTSUP](#SystemErrorErrnoENOTSUP) | `134` | Not supported |
-| [ENOTTY](#SystemErrorErrnoENOTTY) | `25` | Not a typewriter |
-| [ENOTUNIQ](#SystemErrorErrnoENOTUNIQ) | `80` | Given log. name not unique |
-| [ENXIO](#SystemErrorErrnoENXIO) | `6` | No such device or address |
-| [EOPNOTSUPP](#SystemErrorErrnoEOPNOTSUPP) | `95` | Operation not supported on transport endpoint |
-| [EOVERFLOW](#SystemErrorErrnoEOVERFLOW) | `139` | Value too large for defined data type |
-| [EPERM](#SystemErrorErrnoEPERM) | `1` | Not super-user |
-| [EPFNOSUPPORT](#SystemErrorErrnoEPFNOSUPPORT) | `96` | Protocol family not supported |
-| [EPIPE](#SystemErrorErrnoEPIPE) | `32` | Broken pipe |
-| [EPROCLIM](#SystemErrorErrnoEPROCLIM) | `130` |  |
-| [EPROTO](#SystemErrorErrnoEPROTO) | `71` | Protocol error |
-| [EPROTONOSUPPORT](#SystemErrorErrnoEPROTONOSUPPORT) | `123` | Unknown protocol |
-| [EPROTOTYPE](#SystemErrorErrnoEPROTOTYPE) | `107` | Protocol wrong type for socket |
-| [ERANGE](#SystemErrorErrnoERANGE) | `34` | Math result not representable |
-| [EREMCHG](#SystemErrorErrnoEREMCHG) | `82` | Remote address changed |
-| [EREMOTE](#SystemErrorErrnoEREMOTE) | `66` | The object is remote |
-| [EROFS](#SystemErrorErrnoEROFS) | `30` | Read only file system |
-| [ESHUTDOWN](#SystemErrorErrnoESHUTDOWN) | `110` | Can't send after socket shutdown |
-| [ESOCKTNOSUPPORT](#SystemErrorErrnoESOCKTNOSUPPORT) | `124` | Socket type not supported |
-| [ESPIPE](#SystemErrorErrnoESPIPE) | `29` | Illegal seek |
-| [ESRCH](#SystemErrorErrnoESRCH) | `3` | No such process |
-| [ESRMNT](#SystemErrorErrnoESRMNT) | `69` | Srmount error |
-| [ESTALE](#SystemErrorErrnoESTALE) | `133` |  |
-| [ETIME](#SystemErrorErrnoETIME) | `62` | Timer expired |
-| [ETIMEDOUT](#SystemErrorErrnoETIMEDOUT) | `116` | Connection timed out |
-| [ETOOMANYREFS](#SystemErrorErrnoETOOMANYREFS) | `129` |  |
-| [ETXTBSY](#SystemErrorErrnoETXTBSY) | `26` | Text file busy |
-| [EUNATCH](#SystemErrorErrnoEUNATCH) | `42` | Protocol driver not attached |
-| [EUSERS](#SystemErrorErrnoEUSERS) | `131` |  |
-| [EXDEV](#SystemErrorErrnoEXDEV) | `18` | Cross-device link |
-| [EXFULL](#SystemErrorErrnoEXFULL) | `52` | Exchange full |
+| [E2BIG](#ExceptionSystemErrorErrnoE2BIG) | `7` | Argument list too long  |
+| [EACCES](#ExceptionSystemErrorErrnoEACCES) | `13` | Permission denied  |
+| [EADDRINUSE](#ExceptionSystemErrorErrnoEADDRINUSE) | `98` | Address already in use  |
+| [EADDRNOTAVAIL](#ExceptionSystemErrorErrnoEADDRNOTAVAIL) | `99` | Cannot assign requested address  |
+| [EADV](#ExceptionSystemErrorErrnoEADV) | `68` | Advertise error  |
+| [EAFNOSUPPORT](#ExceptionSystemErrorErrnoEAFNOSUPPORT) | `97` | Address family not supported by protocol  |
+| [EAGAIN](#ExceptionSystemErrorErrnoEAGAIN) | `11` | Try again  |
+| [EALREADY](#ExceptionSystemErrorErrnoEALREADY) | `114` | Operation already in progress  |
+| [EBADCOOKIE](#ExceptionSystemErrorErrnoEBADCOOKIE) | `523` | Cookie is stale  |
+| [EBADE](#ExceptionSystemErrorErrnoEBADE) | `52` | Invalid exchange  |
+| [EBADF](#ExceptionSystemErrorErrnoEBADF) | `9` | Bad file number  |
+| [EBADFD](#ExceptionSystemErrorErrnoEBADFD) | `77` | File descriptor in bad state  |
+| [EBADHANDLE](#ExceptionSystemErrorErrnoEBADHANDLE) | `521` | Illegal NFS file handle  |
+| [EBADMSG](#ExceptionSystemErrorErrnoEBADMSG) | `74` | Not a data message  |
+| [EBADR](#ExceptionSystemErrorErrnoEBADR) | `53` | Invalid request descriptor  |
+| [EBADRQC](#ExceptionSystemErrorErrnoEBADRQC) | `56` | Invalid request code  |
+| [EBADSLT](#ExceptionSystemErrorErrnoEBADSLT) | `57` | Invalid slot  |
+| [EBADTYPE](#ExceptionSystemErrorErrnoEBADTYPE) | `527` | Type not supported by server  |
+| [EBFONT](#ExceptionSystemErrorErrnoEBFONT) | `59` | Bad font file format  |
+| [EBUSY](#ExceptionSystemErrorErrnoEBUSY) | `16` | Device or resource busy  |
+| [ECANCELED](#ExceptionSystemErrorErrnoECANCELED) | `125` | Operation Canceled  |
+| [ECHILD](#ExceptionSystemErrorErrnoECHILD) | `10` | No child processes  |
+| [ECHRNG](#ExceptionSystemErrorErrnoECHRNG) | `44` | Channel number out of range  |
+| [ECOMM](#ExceptionSystemErrorErrnoECOMM) | `70` | Communication error on send  |
+| [ECONNABORTED](#ExceptionSystemErrorErrnoECONNABORTED) | `103` | Software caused connection abort  |
+| [ECONNREFUSED](#ExceptionSystemErrorErrnoECONNREFUSED) | `111` | Connection refused  |
+| [ECONNRESET](#ExceptionSystemErrorErrnoECONNRESET) | `104` | Connection reset by peer  |
+| [EDEADLK](#ExceptionSystemErrorErrnoEDEADLK) | `35` | Resource deadlock would occur  |
+| [EDESTADDRREQ](#ExceptionSystemErrorErrnoEDESTADDRREQ) | `89` | Destination address required  |
+| [EDOM](#ExceptionSystemErrorErrnoEDOM) | `33` | Math argument out of domain of func  |
+| [EDOTDOT](#ExceptionSystemErrorErrnoEDOTDOT) | `73` | RFS specific error  |
+| [EDQUOT](#ExceptionSystemErrorErrnoEDQUOT) | `122` | Quota exceeded  |
+| [EEXIST](#ExceptionSystemErrorErrnoEEXIST) | `17` | File exists  |
+| [EFAULT](#ExceptionSystemErrorErrnoEFAULT) | `14` | Bad address  |
+| [EFBIG](#ExceptionSystemErrorErrnoEFBIG) | `27` | File too large  |
+| [EHOSTDOWN](#ExceptionSystemErrorErrnoEHOSTDOWN) | `112` | Host is down  |
+| [EHOSTUNREACH](#ExceptionSystemErrorErrnoEHOSTUNREACH) | `113` | No route to host  |
+| [EHWPOISON](#ExceptionSystemErrorErrnoEHWPOISON) | `133` | Memory page has hardware error  |
+| [EIDRM](#ExceptionSystemErrorErrnoEIDRM) | `43` | Identifier removed  |
+| [EILSEQ](#ExceptionSystemErrorErrnoEILSEQ) | `84` | Illegal byte sequence  |
+| [EINPROGRESS](#ExceptionSystemErrorErrnoEINPROGRESS) | `115` | Operation now in progress  |
+| [EINTR](#ExceptionSystemErrorErrnoEINTR) | `4` | Interrupted system call  |
+| [EINVAL](#ExceptionSystemErrorErrnoEINVAL) | `22` | Invalid argument  |
+| [EIO](#ExceptionSystemErrorErrnoEIO) | `5` | I/O error  |
+| [EIOCBQUEUED](#ExceptionSystemErrorErrnoEIOCBQUEUED) | `529` | iocb queued, will get completion event  |
+| [EIOCBRETRY](#ExceptionSystemErrorErrnoEIOCBRETRY) | `530` | iocb queued, will trigger a retry  |
+| [EISCONN](#ExceptionSystemErrorErrnoEISCONN) | `106` | Transport endpoint is already connected  |
+| [EISDIR](#ExceptionSystemErrorErrnoEISDIR) | `21` | Is a directory  |
+| [EISNAM](#ExceptionSystemErrorErrnoEISNAM) | `120` | Is a named type file  |
+| [EJUKEBOX](#ExceptionSystemErrorErrnoEJUKEBOX) | `528` | Request initiated, but will not complete before timeout  |
+| [EKEYEXPIRED](#ExceptionSystemErrorErrnoEKEYEXPIRED) | `127` | Key has expired  |
+| [EKEYREJECTED](#ExceptionSystemErrorErrnoEKEYREJECTED) | `129` | Key was rejected by service  |
+| [EKEYREVOKED](#ExceptionSystemErrorErrnoEKEYREVOKED) | `128` | Key has been revoked  |
+| [EL2HLT](#ExceptionSystemErrorErrnoEL2HLT) | `51` | Level 2 halted  |
+| [EL2NSYNC](#ExceptionSystemErrorErrnoEL2NSYNC) | `45` | Level 2 not synchronized  |
+| [EL3HLT](#ExceptionSystemErrorErrnoEL3HLT) | `46` | Level 3 halted  |
+| [EL3RST](#ExceptionSystemErrorErrnoEL3RST) | `47` | Level 3 reset  |
+| [ELIBACC](#ExceptionSystemErrorErrnoELIBACC) | `79` | Can not access a needed shared library  |
+| [ELIBBAD](#ExceptionSystemErrorErrnoELIBBAD) | `80` | Accessing a corrupted shared library  |
+| [ELIBEXEC](#ExceptionSystemErrorErrnoELIBEXEC) | `83` | Cannot exec a shared library directly  |
+| [ELIBMAX](#ExceptionSystemErrorErrnoELIBMAX) | `82` | Attempting to link in too many shared libraries  |
+| [ELIBSCN](#ExceptionSystemErrorErrnoELIBSCN) | `81` | lib section in a.out corrupted  |
+| [ELNRNG](#ExceptionSystemErrorErrnoELNRNG) | `48` | Link number out of range  |
+| [ELOOP](#ExceptionSystemErrorErrnoELOOP) | `40` | Too many symbolic links encountered  |
+| [EMEDIUMTYPE](#ExceptionSystemErrorErrnoEMEDIUMTYPE) | `124` | Wrong medium type  |
+| [EMFILE](#ExceptionSystemErrorErrnoEMFILE) | `24` | Too many open files  |
+| [EMLINK](#ExceptionSystemErrorErrnoEMLINK) | `31` | Too many links  |
+| [EMSGSIZE](#ExceptionSystemErrorErrnoEMSGSIZE) | `90` | Message too long  |
+| [EMULTIHOP](#ExceptionSystemErrorErrnoEMULTIHOP) | `72` | Multihop attempted  |
+| [ENAMETOOLONG](#ExceptionSystemErrorErrnoENAMETOOLONG) | `36` | File name too long  |
+| [ENAVAIL](#ExceptionSystemErrorErrnoENAVAIL) | `119` | No XENIX semaphores available  |
+| [ENETDOWN](#ExceptionSystemErrorErrnoENETDOWN) | `100` | Network is down  |
+| [ENETRESET](#ExceptionSystemErrorErrnoENETRESET) | `102` | Network dropped connection because of reset  |
+| [ENETUNREACH](#ExceptionSystemErrorErrnoENETUNREACH) | `101` | Network is unreachable  |
+| [ENFILE](#ExceptionSystemErrorErrnoENFILE) | `23` | File table overflow  |
+| [ENOANO](#ExceptionSystemErrorErrnoENOANO) | `55` | No anode  |
+| [ENOBUFS](#ExceptionSystemErrorErrnoENOBUFS) | `105` | No buffer space available  |
+| [ENOCSI](#ExceptionSystemErrorErrnoENOCSI) | `50` | No CSI structure available  |
+| [ENODATA](#ExceptionSystemErrorErrnoENODATA) | `61` | No data available  |
+| [ENODEV](#ExceptionSystemErrorErrnoENODEV) | `19` | No such device  |
+| [ENOENT](#ExceptionSystemErrorErrnoENOENT) | `2` | No such file or directory  |
+| [ENOEXEC](#ExceptionSystemErrorErrnoENOEXEC) | `8` | Exec format error  |
+| [ENOIOCTLCMD](#ExceptionSystemErrorErrnoENOIOCTLCMD) | `515` | No ioctl command  |
+| [ENOKEY](#ExceptionSystemErrorErrnoENOKEY) | `126` | Required key not available  |
+| [ENOLCK](#ExceptionSystemErrorErrnoENOLCK) | `37` | No record locks available  |
+| [ENOLINK](#ExceptionSystemErrorErrnoENOLINK) | `67` | Link has been severed  |
+| [ENOMEDIUM](#ExceptionSystemErrorErrnoENOMEDIUM) | `123` | No medium found  |
+| [ENOMEM](#ExceptionSystemErrorErrnoENOMEM) | `12` | Out of memory  |
+| [ENOMSG](#ExceptionSystemErrorErrnoENOMSG) | `42` | No message of desired type  |
+| [ENONET](#ExceptionSystemErrorErrnoENONET) | `64` | Machine is not on the network  |
+| [ENOPKG](#ExceptionSystemErrorErrnoENOPKG) | `65` | Package not installed  |
+| [ENOPROTOOPT](#ExceptionSystemErrorErrnoENOPROTOOPT) | `92` | Protocol not available  |
+| [ENOSPC](#ExceptionSystemErrorErrnoENOSPC) | `28` | No space left on device  |
+| [ENOSR](#ExceptionSystemErrorErrnoENOSR) | `63` | Out of streams resources  |
+| [ENOSTR](#ExceptionSystemErrorErrnoENOSTR) | `60` | Device not a stream  |
+| [ENOSYS](#ExceptionSystemErrorErrnoENOSYS) | `38` | Function not implemented  |
+| [ENOTBLK](#ExceptionSystemErrorErrnoENOTBLK) | `15` | Block device required  |
+| [ENOTCONN](#ExceptionSystemErrorErrnoENOTCONN) | `107` | Transport endpoint is not connected  |
+| [ENOTDIR](#ExceptionSystemErrorErrnoENOTDIR) | `20` | Not a directory  |
+| [ENOTEMPTY](#ExceptionSystemErrorErrnoENOTEMPTY) | `39` | Directory not empty  |
+| [ENOTNAM](#ExceptionSystemErrorErrnoENOTNAM) | `118` | Not a XENIX named type file  |
+| [ENOTRECOVERABLE](#ExceptionSystemErrorErrnoENOTRECOVERABLE) | `131` | State not recoverable  |
+| [ENOTSOCK](#ExceptionSystemErrorErrnoENOTSOCK) | `88` | Socket operation on non-socket  |
+| [ENOTSUPP](#ExceptionSystemErrorErrnoENOTSUPP) | `524` | Operation is not supported  |
+| [ENOTSYNC](#ExceptionSystemErrorErrnoENOTSYNC) | `522` | Update synchronization mismatch  |
+| [ENOTTY](#ExceptionSystemErrorErrnoENOTTY) | `25` | Not a typewriter  |
+| [ENOTUNIQ](#ExceptionSystemErrorErrnoENOTUNIQ) | `76` | Name not unique on network  |
+| [ENXIO](#ExceptionSystemErrorErrnoENXIO) | `6` | No such device or address  |
+| [EOPNOTSUPP](#ExceptionSystemErrorErrnoEOPNOTSUPP) | `95` | Operation not supported on transport endpoint  |
+| [EOVERFLOW](#ExceptionSystemErrorErrnoEOVERFLOW) | `75` | Value too large for defined data type  |
+| [EOWNERDEAD](#ExceptionSystemErrorErrnoEOWNERDEAD) | `130` | Owner died  |
+| [EPERM](#ExceptionSystemErrorErrnoEPERM) | `1` | Operation not permitted  |
+| [EPFNOSUPPORT](#ExceptionSystemErrorErrnoEPFNOSUPPORT) | `96` | Protocol family not supported  |
+| [EPIPE](#ExceptionSystemErrorErrnoEPIPE) | `32` | Broken pipe  |
+| [EPROTO](#ExceptionSystemErrorErrnoEPROTO) | `71` | Protocol error  |
+| [EPROTONOSUPPORT](#ExceptionSystemErrorErrnoEPROTONOSUPPORT) | `93` | Protocol not supported  |
+| [EPROTOTYPE](#ExceptionSystemErrorErrnoEPROTOTYPE) | `91` | Protocol wrong type for socket  |
+| [ERANGE](#ExceptionSystemErrorErrnoERANGE) | `34` | Math result not representable  |
+| [EREMCHG](#ExceptionSystemErrorErrnoEREMCHG) | `78` | Remote address changed  |
+| [EREMOTE](#ExceptionSystemErrorErrnoEREMOTE) | `66` | Object is remote  |
+| [EREMOTEIO](#ExceptionSystemErrorErrnoEREMOTEIO) | `121` | Remote I/O error  |
+| [ERESTART](#ExceptionSystemErrorErrnoERESTART) | `85` | Interrupted system call should be restarted  |
+| [ERESTARTNOHAND](#ExceptionSystemErrorErrnoERESTARTNOHAND) | `514` | restart if no handler..  |
+| [ERESTARTNOINTR](#ExceptionSystemErrorErrnoERESTARTNOINTR) | `513` |    |
+| [ERESTARTSYS](#ExceptionSystemErrorErrnoERESTARTSYS) | `512` |    |
+| [ERESTART_RESTARTBLOCK](#ExceptionSystemErrorErrnoERESTART_RESTARTBLOCK) | `516` | restart by calling sys_restart_syscall  |
+| [ERFKILL](#ExceptionSystemErrorErrnoERFKILL) | `132` | Operation not possible due to RF-kill  |
+| [EROFS](#ExceptionSystemErrorErrnoEROFS) | `30` | Read-only file system  |
+| [ESERVERFAULT](#ExceptionSystemErrorErrnoESERVERFAULT) | `526` | An untranslatable error occurred  |
+| [ESHUTDOWN](#ExceptionSystemErrorErrnoESHUTDOWN) | `108` | Cannot send after transport endpoint shutdown  |
+| [ESOCKTNOSUPPORT](#ExceptionSystemErrorErrnoESOCKTNOSUPPORT) | `94` | Socket type not supported  |
+| [ESPIPE](#ExceptionSystemErrorErrnoESPIPE) | `29` | Illegal seek  |
+| [ESRCH](#ExceptionSystemErrorErrnoESRCH) | `3` | No such process  |
+| [ESRMNT](#ExceptionSystemErrorErrnoESRMNT) | `69` | Srmount error  |
+| [ESTALE](#ExceptionSystemErrorErrnoESTALE) | `116` | Stale NFS file handle  |
+| [ESTRPIPE](#ExceptionSystemErrorErrnoESTRPIPE) | `86` | Streams pipe error  |
+| [ETIME](#ExceptionSystemErrorErrnoETIME) | `62` | Timer expired  |
+| [ETIMEDOUT](#ExceptionSystemErrorErrnoETIMEDOUT) | `110` | Connection timed out  |
+| [ETOOMANYREFS](#ExceptionSystemErrorErrnoETOOMANYREFS) | `109` | Too many references: cannot splice  |
+| [ETOOSMALL](#ExceptionSystemErrorErrnoETOOSMALL) | `525` | Buffer or request is too small  |
+| [ETXTBSY](#ExceptionSystemErrorErrnoETXTBSY) | `26` | Text file busy  |
+| [EUCLEAN](#ExceptionSystemErrorErrnoEUCLEAN) | `117` | Structure needs cleaning  |
+| [EUNATCH](#ExceptionSystemErrorErrnoEUNATCH) | `49` | Protocol driver not attached  |
+| [EUSERS](#ExceptionSystemErrorErrnoEUSERS) | `87` | Too many users  |
+| [EWOULDBLOCK](#ExceptionSystemErrorErrnoEWOULDBLOCK) | `11` | Operation would block  |
+| [EXDEV](#ExceptionSystemErrorErrnoEXDEV) | `18` | Cross-device link  |
+| [EXFULL](#ExceptionSystemErrorErrnoEXFULL) | `54` | Exchange full  |
 
+## Classes
 
-# Classes
-
-## SystemError
-
+### Exception.SystemError
 
 This class provides the context of an exception raised by the system.
 
+#### Inherits
 
-### Inherits
+* [Exception.Exception](exception.exception#ExceptionException)
 
-* [Exception](exception.exception#Exception)
-
-### Members
+#### Public members
 
 | Modifiers | Member | Description |
 |-----------|--------|-------------|
-| `+` `enum` | [Errno](#SystemErrorErrno) | This enum provides the list of `errno` codes.  |
-| `-`  | [errno](#SystemErrorerrno) | Internal error identifier. |
-| `-` `@`  | [g_lib](#SystemErrorg_lib) | Global library handle. |
-| `+` `const`  | [getDescription](#SystemErrorgetDescription) | Returns the error description.  |
-| `+` `const`  | [getErrno](#SystemErrorgetErrno) | Returns the error identifier.  |
-| `+` `const`  | [getObject](#SystemErrorgetObject) | Returns the object that raised the error or `none` if not specified.  |
-| `+` `const`  | [new](#SystemErrornew) | Creates a new context initialized to the last encountred error.  |
-| `-`  | [object](#SystemErrorobject) | Internal involved object. |
-| `+` `const`  | [show](#SystemErrorshow) | Prints the exception informations on the error output.  |
-| `+` `const`  | [toString](#SystemErrortoString) | Returns the error description.  |
+| `enum` | [Errno](#ExceptionSystemErrorErrno) | This enum provides the list of `errno` codes. The effective value of the error ... |
+| `const`  | [getDescription](#ExceptionSystemErrorgetDescription) | Returns the error description.  |
+| `const`  | [getErrno](#ExceptionSystemErrorgetErrno) | Returns the error identifier.  |
+| `const`  | [getObject](#ExceptionSystemErrorgetObject) | Returns the object that raised the error or `none` if not specified.  |
+| `const`  | [new](#ExceptionSystemErrornew) | Creates a new context initialized to the last encountred error.  |
+| `const`  | [toString](#ExceptionSystemErrortoString) | Returns the exception informations as a string.  |
+
+#### Private members
+
+| Modifiers | Member | Description |
+|-----------|--------|-------------|
+| `final` `%`  | [errno](#ExceptionSystemErrorerrno) | Internal error identifier.  |
+| `@` `const`  | [g_lib](#ExceptionSystemErrorg_lib) | Global library handle.  |
+| `final` `%`  | [object](#ExceptionSystemErrorobject) | Internal involved object.  |
 
 
-# Descriptions
 
-## SystemError.Errno.E2BIG
+## Descriptions
+
+### Exception.SystemError.Errno.E2BIG
 
 `7`
 
-Arg list too long
+Argument list too long
 
-## SystemError.Errno.EACCES
+### Exception.SystemError.Errno.EACCES
 
 `13`
 
 Permission denied
 
-## SystemError.Errno.EADDRINUSE
+### Exception.SystemError.Errno.EADDRINUSE
 
-`112`
+`98`
 
 Address already in use
 
-## SystemError.Errno.EADDRNOTAVAIL
+### Exception.SystemError.Errno.EADDRNOTAVAIL
 
-`125`
+`99`
 
-Address not available
+Cannot assign requested address
 
-## SystemError.Errno.EADV
+### Exception.SystemError.Errno.EADV
 
 `68`
 
 Advertise error
 
-## SystemError.Errno.EAFNOSUPPORT
+### Exception.SystemError.Errno.EAFNOSUPPORT
 
-`106`
+`97`
 
-Address family not supported by protocol family
+Address family not supported by protocol
 
-## SystemError.Errno.EAGAIN
+### Exception.SystemError.Errno.EAGAIN
 
 `11`
 
-No more processes
+Try again
 
-## SystemError.Errno.EALREADY
+### Exception.SystemError.Errno.EALREADY
 
-`120`
+`114`
 
-Socket already connected
+Operation already in progress
 
-## SystemError.Errno.EBADE
+### Exception.SystemError.Errno.EBADCOOKIE
 
-`50`
+`523`
+
+Cookie is stale
+
+### Exception.SystemError.Errno.EBADE
+
+`52`
 
 Invalid exchange
 
-## SystemError.Errno.EBADF
+### Exception.SystemError.Errno.EBADF
 
 `9`
 
 Bad file number
 
-## SystemError.Errno.EBADFD
-
-`81`
-
-f.d. invalid for this operation
-
-## SystemError.Errno.EBADMSG
+### Exception.SystemError.Errno.EBADFD
 
 `77`
 
-Trying to read unreadable message
+File descriptor in bad state
 
-## SystemError.Errno.EBADR
+### Exception.SystemError.Errno.EBADHANDLE
 
-`51`
+`521`
+
+Illegal NFS file handle
+
+### Exception.SystemError.Errno.EBADMSG
+
+`74`
+
+Not a data message
+
+### Exception.SystemError.Errno.EBADR
+
+`53`
 
 Invalid request descriptor
 
-## SystemError.Errno.EBADRQC
+### Exception.SystemError.Errno.EBADRQC
 
-`54`
+`56`
 
 Invalid request code
 
-## SystemError.Errno.EBADSLT
-
-`55`
-
-Invalid slot
-
-## SystemError.Errno.EBFONT
+### Exception.SystemError.Errno.EBADSLT
 
 `57`
 
-Bad font file fmt
+Invalid slot
 
-## SystemError.Errno.EBUSY
+### Exception.SystemError.Errno.EBADTYPE
+
+`527`
+
+Type not supported by server
+
+### Exception.SystemError.Errno.EBFONT
+
+`59`
+
+Bad font file format
+
+### Exception.SystemError.Errno.EBUSY
 
 `16`
 
-Mount device busy
+Device or resource busy
 
-## SystemError.Errno.ECASECLASH
+### Exception.SystemError.Errno.ECANCELED
 
-`137`
+`125`
 
-Filename exists with different case
+Operation Canceled
 
-## SystemError.Errno.ECHILD
+### Exception.SystemError.Errno.ECHILD
 
 `10`
 
-No children
+No child processes
 
-## SystemError.Errno.ECHRNG
+### Exception.SystemError.Errno.ECHRNG
 
-`37`
+`44`
 
 Channel number out of range
 
-## SystemError.Errno.ECOMM
+### Exception.SystemError.Errno.ECOMM
 
 `70`
 
 Communication error on send
 
-## SystemError.Errno.ECONNABORTED
+### Exception.SystemError.Errno.ECONNABORTED
 
-`113`
+`103`
 
-Connection aborted
+Software caused connection abort
 
-## SystemError.Errno.ECONNREFUSED
+### Exception.SystemError.Errno.ECONNREFUSED
 
 `111`
 
 Connection refused
 
-## SystemError.Errno.ECONNRESET
+### Exception.SystemError.Errno.ECONNRESET
 
 `104`
 
 Connection reset by peer
 
-## SystemError.Errno.EDEADLK
+### Exception.SystemError.Errno.EDEADLK
 
-`45`
+`35`
 
-Deadlock condition
+Resource deadlock would occur
 
-## SystemError.Errno.EDEADLOCK
+### Exception.SystemError.Errno.EDESTADDRREQ
 
-`56`
-
-File locking deadlock error
-
-## SystemError.Errno.EDESTADDRREQ
-
-`121`
+`89`
 
 Destination address required
 
-## SystemError.Errno.EDOM
+### Exception.SystemError.Errno.EDOM
 
 `33`
 
-Math arg out of domain of func
+Math argument out of domain of func
 
-## SystemError.Errno.EDOTDOT
+### Exception.SystemError.Errno.EDOTDOT
 
-`76`
+`73`
 
-Cross mount point (not really error)
+RFS specific error
 
-## SystemError.Errno.EDQUOT
+### Exception.SystemError.Errno.EDQUOT
 
-`132`
+`122`
 
+Quota exceeded
 
-
-## SystemError.Errno.EEXIST
+### Exception.SystemError.Errno.EEXIST
 
 `17`
 
 File exists
 
-## SystemError.Errno.EFAULT
+### Exception.SystemError.Errno.EFAULT
 
 `14`
 
 Bad address
 
-## SystemError.Errno.EFBIG
+### Exception.SystemError.Errno.EFBIG
 
 `27`
 
 File too large
 
-## SystemError.Errno.EFTYPE
+### Exception.SystemError.Errno.EHOSTDOWN
 
-`79`
-
-Inappropriate file type or format
-
-## SystemError.Errno.EHOSTDOWN
-
-`117`
+`112`
 
 Host is down
 
-## SystemError.Errno.EHOSTUNREACH
+### Exception.SystemError.Errno.EHOSTUNREACH
 
-`118`
+`113`
 
-Host is unreachable
+No route to host
 
-## SystemError.Errno.EIDRM
+### Exception.SystemError.Errno.EHWPOISON
 
-`36`
+`133`
+
+Memory page has hardware error
+
+### Exception.SystemError.Errno.EIDRM
+
+`43`
 
 Identifier removed
 
-## SystemError.Errno.EILSEQ
+### Exception.SystemError.Errno.EILSEQ
 
-`138`
+`84`
 
+Illegal byte sequence
 
+### Exception.SystemError.Errno.EINPROGRESS
 
-## SystemError.Errno.EINPROGRESS
+`115`
 
-`119`
+Operation now in progress
 
-Connection already in progress
-
-## SystemError.Errno.EINTR
+### Exception.SystemError.Errno.EINTR
 
 `4`
 
 Interrupted system call
 
-## SystemError.Errno.EINVAL
+### Exception.SystemError.Errno.EINVAL
 
 `22`
 
 Invalid argument
 
-## SystemError.Errno.EIO
+### Exception.SystemError.Errno.EIO
 
 `5`
 
 I/O error
 
-## SystemError.Errno.EISCONN
+### Exception.SystemError.Errno.EIOCBQUEUED
 
-`127`
+`529`
 
-Socket is already connected
+iocb queued, will get completion event
 
-## SystemError.Errno.EISDIR
+### Exception.SystemError.Errno.EIOCBRETRY
+
+`530`
+
+iocb queued, will trigger a retry
+
+### Exception.SystemError.Errno.EISCONN
+
+`106`
+
+Transport endpoint is already connected
+
+### Exception.SystemError.Errno.EISDIR
 
 `21`
 
 Is a directory
 
-## SystemError.Errno.EL2HLT
+### Exception.SystemError.Errno.EISNAM
 
-`44`
+`120`
+
+Is a named type file
+
+### Exception.SystemError.Errno.EJUKEBOX
+
+`528`
+
+Request initiated, but will not complete before timeout
+
+### Exception.SystemError.Errno.EKEYEXPIRED
+
+`127`
+
+Key has expired
+
+### Exception.SystemError.Errno.EKEYREJECTED
+
+`129`
+
+Key was rejected by service
+
+### Exception.SystemError.Errno.EKEYREVOKED
+
+`128`
+
+Key has been revoked
+
+### Exception.SystemError.Errno.EL2HLT
+
+`51`
 
 Level 2 halted
 
-## SystemError.Errno.EL2NSYNC
+### Exception.SystemError.Errno.EL2NSYNC
 
-`38`
+`45`
 
 Level 2 not synchronized
 
-## SystemError.Errno.EL3HLT
+### Exception.SystemError.Errno.EL3HLT
 
-`39`
+`46`
 
 Level 3 halted
 
-## SystemError.Errno.EL3RST
+### Exception.SystemError.Errno.EL3RST
 
-`40`
+`47`
 
 Level 3 reset
 
-## SystemError.Errno.ELBIN
+### Exception.SystemError.Errno.ELIBACC
 
-`75`
+`79`
 
-Inode is remote (not really error)
+Can not access a needed shared library
 
-## SystemError.Errno.ELIBACC
+### Exception.SystemError.Errno.ELIBBAD
+
+`80`
+
+Accessing a corrupted shared library
+
+### Exception.SystemError.Errno.ELIBEXEC
 
 `83`
 
-Can't access a needed shared lib
+Cannot exec a shared library directly
 
-## SystemError.Errno.ELIBBAD
+### Exception.SystemError.Errno.ELIBMAX
 
-`84`
+`82`
 
-Accessing a corrupted shared lib
+Attempting to link in too many shared libraries
 
-## SystemError.Errno.ELIBEXEC
+### Exception.SystemError.Errno.ELIBSCN
 
-`87`
+`81`
 
-Attempting to exec a shared library
+lib section in a.out corrupted
 
-## SystemError.Errno.ELIBMAX
+### Exception.SystemError.Errno.ELNRNG
 
-`86`
-
-Attempting to link in too many libs
-
-## SystemError.Errno.ELIBSCN
-
-`85`
-
-.lib section in a.out corrupted
-
-## SystemError.Errno.ELNRNG
-
-`41`
+`48`
 
 Link number out of range
 
-## SystemError.Errno.ELOOP
+### Exception.SystemError.Errno.ELOOP
 
-`92`
+`40`
 
-Too many symbolic links
+Too many symbolic links encountered
 
-## SystemError.Errno.EMFILE
+### Exception.SystemError.Errno.EMEDIUMTYPE
+
+`124`
+
+Wrong medium type
+
+### Exception.SystemError.Errno.EMFILE
 
 `24`
 
 Too many open files
 
-## SystemError.Errno.EMLINK
+### Exception.SystemError.Errno.EMLINK
 
 `31`
 
 Too many links
 
-## SystemError.Errno.EMSGSIZE
+### Exception.SystemError.Errno.EMSGSIZE
 
-`122`
+`90`
 
 Message too long
 
-## SystemError.Errno.EMULTIHOP
+### Exception.SystemError.Errno.EMULTIHOP
 
-`74`
+`72`
 
 Multihop attempted
 
-## SystemError.Errno.ENAMETOOLONG
+### Exception.SystemError.Errno.ENAMETOOLONG
 
-`91`
+`36`
 
-File or path name too long
+File name too long
 
-## SystemError.Errno.ENETDOWN
+### Exception.SystemError.Errno.ENAVAIL
 
-`115`
+`119`
 
-Network interface is not configured
+No XENIX semaphores available
 
-## SystemError.Errno.ENETRESET
+### Exception.SystemError.Errno.ENETDOWN
 
-`126`
+`100`
 
+Network is down
 
+### Exception.SystemError.Errno.ENETRESET
 
-## SystemError.Errno.ENETUNREACH
+`102`
 
-`114`
+Network dropped connection because of reset
+
+### Exception.SystemError.Errno.ENETUNREACH
+
+`101`
 
 Network is unreachable
 
-## SystemError.Errno.ENFILE
+### Exception.SystemError.Errno.ENFILE
 
 `23`
 
-Too many open files in system
+File table overflow
 
-## SystemError.Errno.ENMFILE
+### Exception.SystemError.Errno.ENOANO
 
-`89`
-
-No more files
-
-## SystemError.Errno.ENOANO
-
-`53`
+`55`
 
 No anode
 
-## SystemError.Errno.ENOBUFS
+### Exception.SystemError.Errno.ENOBUFS
 
 `105`
 
 No buffer space available
 
-## SystemError.Errno.ENOCSI
+### Exception.SystemError.Errno.ENOCSI
 
-`43`
+`50`
 
 No CSI structure available
 
-## SystemError.Errno.ENODATA
+### Exception.SystemError.Errno.ENODATA
 
 `61`
 
-No data (for no delay io)
+No data available
 
-## SystemError.Errno.ENODEV
+### Exception.SystemError.Errno.ENODEV
 
 `19`
 
 No such device
 
-## SystemError.Errno.ENOENT
+### Exception.SystemError.Errno.ENOENT
 
 `2`
 
 No such file or directory
 
-## SystemError.Errno.ENOEXEC
+### Exception.SystemError.Errno.ENOEXEC
 
 `8`
 
 Exec format error
 
-## SystemError.Errno.ENOLCK
+### Exception.SystemError.Errno.ENOIOCTLCMD
 
-`46`
+`515`
+
+No ioctl command
+
+### Exception.SystemError.Errno.ENOKEY
+
+`126`
+
+Required key not available
+
+### Exception.SystemError.Errno.ENOLCK
+
+`37`
 
 No record locks available
 
-## SystemError.Errno.ENOLINK
+### Exception.SystemError.Errno.ENOLINK
 
 `67`
 
-The link has been severed
+Link has been severed
 
-## SystemError.Errno.ENOMEDIUM
+### Exception.SystemError.Errno.ENOMEDIUM
 
-`135`
+`123`
 
-No medium (in tape drive)
+No medium found
 
-## SystemError.Errno.ENOMEM
+### Exception.SystemError.Errno.ENOMEM
 
 `12`
 
-Not enough core
+Out of memory
 
-## SystemError.Errno.ENOMSG
+### Exception.SystemError.Errno.ENOMSG
 
-`35`
+`42`
 
 No message of desired type
 
-## SystemError.Errno.ENONET
+### Exception.SystemError.Errno.ENONET
 
 `64`
 
 Machine is not on the network
 
-## SystemError.Errno.ENOPKG
+### Exception.SystemError.Errno.ENOPKG
 
 `65`
 
 Package not installed
 
-## SystemError.Errno.ENOPROTOOPT
+### Exception.SystemError.Errno.ENOPROTOOPT
 
-`109`
+`92`
 
 Protocol not available
 
-## SystemError.Errno.ENOSHARE
-
-`136`
-
-No such host or network path
-
-## SystemError.Errno.ENOSPC
+### Exception.SystemError.Errno.ENOSPC
 
 `28`
 
 No space left on device
 
-## SystemError.Errno.ENOSR
+### Exception.SystemError.Errno.ENOSR
 
 `63`
 
 Out of streams resources
 
-## SystemError.Errno.ENOSTR
+### Exception.SystemError.Errno.ENOSTR
 
 `60`
 
 Device not a stream
 
-## SystemError.Errno.ENOSYS
+### Exception.SystemError.Errno.ENOSYS
 
-`88`
+`38`
 
 Function not implemented
 
-## SystemError.Errno.ENOTBLK
+### Exception.SystemError.Errno.ENOTBLK
 
 `15`
 
 Block device required
 
-## SystemError.Errno.ENOTCONN
+### Exception.SystemError.Errno.ENOTCONN
 
-`128`
+`107`
 
-Socket is not connected
+Transport endpoint is not connected
 
-## SystemError.Errno.ENOTDIR
+### Exception.SystemError.Errno.ENOTDIR
 
 `20`
 
 Not a directory
 
-## SystemError.Errno.ENOTEMPTY
+### Exception.SystemError.Errno.ENOTEMPTY
 
-`90`
+`39`
 
 Directory not empty
 
-## SystemError.Errno.ENOTSOCK
+### Exception.SystemError.Errno.ENOTNAM
 
-`108`
+`118`
+
+Not a XENIX named type file
+
+### Exception.SystemError.Errno.ENOTRECOVERABLE
+
+`131`
+
+State not recoverable
+
+### Exception.SystemError.Errno.ENOTSOCK
+
+`88`
 
 Socket operation on non-socket
 
-## SystemError.Errno.ENOTSUP
+### Exception.SystemError.Errno.ENOTSUPP
 
-`134`
+`524`
 
-Not supported
+Operation is not supported
 
-## SystemError.Errno.ENOTTY
+### Exception.SystemError.Errno.ENOTSYNC
+
+`522`
+
+Update synchronization mismatch
+
+### Exception.SystemError.Errno.ENOTTY
 
 `25`
 
 Not a typewriter
 
-## SystemError.Errno.ENOTUNIQ
+### Exception.SystemError.Errno.ENOTUNIQ
 
-`80`
+`76`
 
-Given log. name not unique
+Name not unique on network
 
-## SystemError.Errno.ENXIO
+### Exception.SystemError.Errno.ENXIO
 
 `6`
 
 No such device or address
 
-## SystemError.Errno.EOPNOTSUPP
+### Exception.SystemError.Errno.EOPNOTSUPP
 
 `95`
 
 Operation not supported on transport endpoint
 
-## SystemError.Errno.EOVERFLOW
+### Exception.SystemError.Errno.EOVERFLOW
 
-`139`
+`75`
 
 Value too large for defined data type
 
-## SystemError.Errno.EPERM
+### Exception.SystemError.Errno.EOWNERDEAD
+
+`130`
+
+Owner died
+
+### Exception.SystemError.Errno.EPERM
 
 `1`
 
-Not super-user
+Operation not permitted
 
-## SystemError.Errno.EPFNOSUPPORT
+### Exception.SystemError.Errno.EPFNOSUPPORT
 
 `96`
 
 Protocol family not supported
 
-## SystemError.Errno.EPIPE
+### Exception.SystemError.Errno.EPIPE
 
 `32`
 
 Broken pipe
 
-## SystemError.Errno.EPROCLIM
-
-`130`
-
-
-
-## SystemError.Errno.EPROTO
+### Exception.SystemError.Errno.EPROTO
 
 `71`
 
 Protocol error
 
-## SystemError.Errno.EPROTONOSUPPORT
+### Exception.SystemError.Errno.EPROTONOSUPPORT
 
-`123`
+`93`
 
-Unknown protocol
+Protocol not supported
 
-## SystemError.Errno.EPROTOTYPE
+### Exception.SystemError.Errno.EPROTOTYPE
 
-`107`
+`91`
 
 Protocol wrong type for socket
 
-## SystemError.Errno.ERANGE
+### Exception.SystemError.Errno.ERANGE
 
 `34`
 
 Math result not representable
 
-## SystemError.Errno.EREMCHG
+### Exception.SystemError.Errno.EREMCHG
 
-`82`
+`78`
 
 Remote address changed
 
-## SystemError.Errno.EREMOTE
+### Exception.SystemError.Errno.EREMOTE
 
 `66`
 
-The object is remote
+Object is remote
 
-## SystemError.Errno.EROFS
+### Exception.SystemError.Errno.EREMOTEIO
+
+`121`
+
+Remote I/O error
+
+### Exception.SystemError.Errno.ERESTART
+
+`85`
+
+Interrupted system call should be restarted
+
+### Exception.SystemError.Errno.ERESTARTNOHAND
+
+`514`
+
+restart if no handler..
+
+### Exception.SystemError.Errno.ERESTARTNOINTR
+
+`513`
+
+ 
+
+### Exception.SystemError.Errno.ERESTARTSYS
+
+`512`
+
+ 
+
+### Exception.SystemError.Errno.ERESTART_RESTARTBLOCK
+
+`516`
+
+restart by calling sys_restart_syscall
+
+### Exception.SystemError.Errno.ERFKILL
+
+`132`
+
+Operation not possible due to RF-kill
+
+### Exception.SystemError.Errno.EROFS
 
 `30`
 
-Read only file system
+Read-only file system
 
-## SystemError.Errno.ESHUTDOWN
+### Exception.SystemError.Errno.ESERVERFAULT
 
-`110`
+`526`
 
-Can't send after socket shutdown
+An untranslatable error occurred
 
-## SystemError.Errno.ESOCKTNOSUPPORT
+### Exception.SystemError.Errno.ESHUTDOWN
 
-`124`
+`108`
+
+Cannot send after transport endpoint shutdown
+
+### Exception.SystemError.Errno.ESOCKTNOSUPPORT
+
+`94`
 
 Socket type not supported
 
-## SystemError.Errno.ESPIPE
+### Exception.SystemError.Errno.ESPIPE
 
 `29`
 
 Illegal seek
 
-## SystemError.Errno.ESRCH
+### Exception.SystemError.Errno.ESRCH
 
 `3`
 
 No such process
 
-## SystemError.Errno.ESRMNT
+### Exception.SystemError.Errno.ESRMNT
 
 `69`
 
 Srmount error
 
-## SystemError.Errno.ESTALE
+### Exception.SystemError.Errno.ESTALE
 
-`133`
+`116`
 
+Stale NFS file handle
 
+### Exception.SystemError.Errno.ESTRPIPE
 
-## SystemError.Errno.ETIME
+`86`
+
+Streams pipe error
+
+### Exception.SystemError.Errno.ETIME
 
 `62`
 
 Timer expired
 
-## SystemError.Errno.ETIMEDOUT
+### Exception.SystemError.Errno.ETIMEDOUT
 
-`116`
+`110`
 
 Connection timed out
 
-## SystemError.Errno.ETOOMANYREFS
+### Exception.SystemError.Errno.ETOOMANYREFS
 
-`129`
+`109`
 
+Too many references: cannot splice
 
+### Exception.SystemError.Errno.ETOOSMALL
 
-## SystemError.Errno.ETXTBSY
+`525`
+
+Buffer or request is too small
+
+### Exception.SystemError.Errno.ETXTBSY
 
 `26`
 
 Text file busy
 
-## SystemError.Errno.EUNATCH
+### Exception.SystemError.Errno.EUCLEAN
 
-`42`
+`117`
+
+Structure needs cleaning
+
+### Exception.SystemError.Errno.EUNATCH
+
+`49`
 
 Protocol driver not attached
 
-## SystemError.Errno.EUSERS
+### Exception.SystemError.Errno.EUSERS
 
-`131`
+`87`
 
+Too many users
 
+### Exception.SystemError.Errno.EWOULDBLOCK
 
-## SystemError.Errno.EXDEV
+`11`
+
+Operation would block
+
+### Exception.SystemError.Errno.EXDEV
 
 `18`
 
 Cross-device link
 
-## SystemError.Errno.EXFULL
+### Exception.SystemError.Errno.EXFULL
 
-`52`
+`54`
 
 Exchange full
 
-## SystemError.errno
+### Exception.SystemError.errno
 
 `none`
 
 Internal error identifier.
 
-## SystemError.g_lib
+### Exception.SystemError.g_lib
 
 `lib ('libmint-system')`
 
 Global library handle.
 
-## SystemError.getDescription
+### Exception.SystemError.getDescription
 
 `def (const self)`
-
 
 Returns the error description.
 
-
-## SystemError.getErrno
+### Exception.SystemError.getErrno
 
 `def (const self)`
-
 
 Returns the error identifier.
 
-
-## SystemError.getObject
+### Exception.SystemError.getObject
 
 `def (const self)`
 
-
 Returns the object that raised the error or `none` if not specified.
 
-
-## SystemError.new
+### Exception.SystemError.new
 
 `def (self)`
 
-
 Creates a new context initialized to the last encountred error.
-
 
 `def (self, errno)`
 
+Creates a new context. The `errno` parameter must be an instance of
+[Exception.SystemError.Errno](exception.system#ExceptionSystemErrorErrno) describing the error.
+
+`def (self, errno, % object)`
 
 Creates a new context. The `errno` parameter must be an instance of
-[SystemError.Errno](exception.system#SystemErrorErrno) describing the error.
+[Exception.SystemError.Errno](exception.system#ExceptionSystemErrorErrno) describing the error. The `object` parameter
+is the object that raised the error.
 
-
-`def (self, errno, object)`
-
-
-Creates a new context. The `errno` parameter must be an instance of
-[SystemError.Errno](exception.system#SystemErrorErrno) describing the error. The `object` parameter is the
-object that raised the error.
-
-
-## SystemError.object
+### Exception.SystemError.object
 
 `none`
 
 Internal involved object.
 
-## SystemError.show
-
-`def (self)`
-
-
-Prints the exception informations on the error output.
-
-
-## SystemError.toString
+### Exception.SystemError.toString
 
 `def (const self)`
 
-
-Returns the error description.
-
+Returns the exception informations as a string.
 
